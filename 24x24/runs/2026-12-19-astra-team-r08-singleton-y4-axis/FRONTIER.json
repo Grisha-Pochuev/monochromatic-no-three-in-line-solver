@@ -1,0 +1,83 @@
+{
+  "complete_target": true,
+  "moment_nodes_verified": 20,
+  "prior_commit": "56d322055229f00875b1f857f878822db64001aa",
+  "profile": 187,
+  "remaining_moment_nodes": [
+    [
+      4,
+      2124
+    ],
+    [
+      6,
+      2118
+    ],
+    [
+      6,
+      2122
+    ],
+    [
+      6,
+      2126
+    ]
+  ],
+  "results": [
+    {
+      "broad": "DRAT",
+      "leaves": [],
+      "line": null,
+      "tag": [
+        3,
+        4,
+        3,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        10,
+        15,
+        12,
+        12,
+        13,
+        12
+      ],
+      "unexcluded": []
+    },
+    {
+      "broad": "DRAT",
+      "leaves": [],
+      "line": null,
+      "tag": [
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        13,
+        12,
+        12,
+        12,
+        13,
+        12
+      ],
+      "unexcluded": []
+    }
+  ],
+  "stage": "complete prescribed R08 target sweep",
+  "target": [
+    6,
+    2138
+  ],
+  "weighted_integer_tag_cuts": 1,
+  "whole_board_maximum_interval": [
+    36,
+    37
+  ],
+  "y": 4
+}

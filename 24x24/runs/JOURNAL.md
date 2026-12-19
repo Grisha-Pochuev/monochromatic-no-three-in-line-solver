@@ -102,3 +102,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Replay archives](2026-12-19-astra-team-r07-recovery-singleton-y4/README.md) · [report](2026-12-19-astra-team-r07-recovery-singleton-y4/REPORT.md) · [continuation frontier](2026-12-19-astra-team-r07-recovery-singleton-y4/FRONTIER.json).
 - Seven lost moment certificates for profile #187 were reconstructed and independently checked. Eleven exact integer tag cuts and 15 checked DRAT traces exclude all tags of those seven nodes; 19 of 24 moment nodes are now independently supported by durable files.
 - The five remaining moment nodes are listed in the continuation frontier. The y=4 frontier is still 62 full diagonal profiles, and the whole board remains bounded by 36 and 37.
+
+## 2026-12-20 · singleton y=4 R08 axis occupancy
+
+- [Replay archive](2026-12-19-astra-team-r08-singleton-y4-axis/README.md) · [report](2026-12-19-astra-team-r08-singleton-y4-axis/REPORT.md) · [continuation frontier](2026-12-19-astra-team-r08-singleton-y4-axis/FRONTIER.json).
+- Exact axis occupancy recovered the full three-tag cover for (6,2138) in profile #187: one strict integer cut and two independently checked DRAT traces. The separate cold replay from the archive passed. The profile now has 20 of 24 moment cases excluded.
+- Four moment cases in this profile remain open. The y=4 frontier is still 62 diagonal profiles, and the full-board maximum remains 36 or 37.
