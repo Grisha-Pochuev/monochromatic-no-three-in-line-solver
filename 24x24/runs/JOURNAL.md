@@ -56,3 +56,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Replay and proof archive](2026-12-19-astra-team-r03-singleton-y4/README.md) · [report](2026-12-19-astra-team-r03-singleton-y4/REPORT.md) · [exact frontier](2026-12-19-astra-team-r03-singleton-y4/FRONTIER.json).
 - The checked integer cuts and gated DRAT proofs ruled out eight profiles (19, 41, 53, 161, 230, 233, 265, 356). Exactly 62 of the previously open 70 y=4 profiles remain.
 - A further round will use the frozen remainder with conditional moment bounds, not repeat the narrow pilot. This does not alter the full-board interval 36–37.
+
+## 2026-12-19 · Astra Team R08 · tenth repair shell
+
+- [Report](2026-12-19-astra-team-r08-construction/REPORT.md) · [replay](2026-12-19-astra-team-r08-construction/REPLAY.md) · [scope and checked results](2026-12-19-astra-team-r08-construction/replay.audit.json).
+- Extending R07 without redoing the lower shells, a packed exterior-first exact solver covered all 251 disjoint first-cell cases of the tenth shell (238 exhausted and 13 ruled out at entry). It found no 37. The independent small fixtures check the packing and cover routine, not the full shell with a second algorithm.
+- Combined with R07, the new local limit is 26 cells in common with the diagnostic anchor or an isometric image. The next local shell is eleven replacements; the full board remains 36–37.

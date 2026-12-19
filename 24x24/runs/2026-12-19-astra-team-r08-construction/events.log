@@ -1,0 +1,4 @@
+2026-12-19T19:01:52Z R08 pinned startup
+2026-12-19T19:01:55Z R08 fixture passed; begin exact d=10 only
+2026-12-19T19:03:25Z R08 bounded guarded shard pass complete; code 0
+2026-12-19T19:03:27Z R08 forward skipped: complete original partition

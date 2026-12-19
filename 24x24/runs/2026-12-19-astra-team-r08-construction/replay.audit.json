@@ -1,0 +1,3285 @@
+{
+  "radius_only": 10,
+  "seed_hash": "b9a60c270076d68aa49e5b8e96db5a0b45fc8e6f32354784a1c9af61a6f33619",
+  "upstream_reverse_source_hash": "3bf73e68d1bffb7c28ef31a7244825e3f220441fbacdba423ce172459bc8a645",
+  "fixture_cases": 9598,
+  "fixture_partitions": 56,
+  "eligible_exteriors": 251,
+  "compatible_pairs": 25112,
+  "first_shards_closed_by_packed": 251,
+  "unknown_or_unrun_by_packed": [],
+  "unresolved_first_indices_after_both": [],
+  "summed_prefix_nodes": 2435477,
+  "memo_hits_excluding_presolve": 572254,
+  "packing_drops_excluding_presolve": 67698402,
+  "first_complete_log": "END nodes 2435477 vc 191556866 memo 572318 packing 67700804 forced 3398574 elapsed 90.4018",
+  "forward_verify": {},
+  "fully_exhausted_d10": true,
+  "actual_37": {},
+  "source_log_sha256": "bcc6e56cc71b513748a393099cf23eaac67fb0fa34fbea889205efd3a73ed0e6",
+  "shards": [
+    {
+      "i": 0,
+      "xy": [
+        0,
+        0
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 50585,
+      "vc": 4823515,
+      "cache_hits": 14876,
+      "packing_prunes": 2152787,
+      "forced_added": 117513
+    },
+    {
+      "i": 1,
+      "xy": [
+        0,
+        2
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 115130,
+      "vc": 11433627,
+      "cache_hits": 36129,
+      "packing_prunes": 3813624,
+      "forced_added": 211183
+    },
+    {
+      "i": 2,
+      "xy": [
+        0,
+        4
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 28917,
+      "vc": 3874637,
+      "cache_hits": 11023,
+      "packing_prunes": 699582,
+      "forced_added": 23941
+    },
+    {
+      "i": 3,
+      "xy": [
+        0,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 276248,
+      "vc": 23431012,
+      "cache_hits": 68821,
+      "packing_prunes": 8342458,
+      "forced_added": 460919
+    },
+    {
+      "i": 4,
+      "xy": [
+        0,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 13435,
+      "vc": 1819819,
+      "cache_hits": 8807,
+      "packing_prunes": 415260,
+      "forced_added": 19205
+    },
+    {
+      "i": 5,
+      "xy": [
+        0,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7174,
+      "vc": 700384,
+      "cache_hits": 1980,
+      "packing_prunes": 155316,
+      "forced_added": 3090
+    },
+    {
+      "i": 6,
+      "xy": [
+        0,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 75342,
+      "vc": 8290078,
+      "cache_hits": 36615,
+      "packing_prunes": 2922958,
+      "forced_added": 132027
+    },
+    {
+      "i": 7,
+      "xy": [
+        0,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 4109,
+      "vc": 442010,
+      "cache_hits": 1723,
+      "packing_prunes": 98944,
+      "forced_added": 2144
+    },
+    {
+      "i": 8,
+      "xy": [
+        0,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 59333,
+      "vc": 7336515,
+      "cache_hits": 35656,
+      "packing_prunes": 2125798,
+      "forced_added": 152332
+    },
+    {
+      "i": 9,
+      "xy": [
+        0,
+        22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 13038,
+      "vc": 1136808,
+      "cache_hits": 3265,
+      "packing_prunes": 354401,
+      "forced_added": 13409
+    },
+    {
+      "i": 10,
+      "xy": [
+        1,
+        1
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 35953,
+      "vc": 3060161,
+      "cache_hits": 9840,
+      "packing_prunes": 1056803,
+      "forced_added": 35392
+    },
+    {
+      "i": 11,
+      "xy": [
+        1,
+        3
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 144613,
+      "vc": 11353497,
+      "cache_hits": 33187,
+      "packing_prunes": 4551317,
+      "forced_added": 286566
+    },
+    {
+      "i": 12,
+      "xy": [
+        1,
+        5
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 49530,
+      "vc": 3756120,
+      "cache_hits": 9113,
+      "packing_prunes": 1790400,
+      "forced_added": 65763
+    },
+    {
+      "i": 13,
+      "xy": [
+        1,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 95897,
+      "vc": 6749778,
+      "cache_hits": 14509,
+      "packing_prunes": 3336985,
+      "forced_added": 161266
+    },
+    {
+      "i": 14,
+      "xy": [
+        1,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9538,
+      "vc": 1301122,
+      "cache_hits": 5645,
+      "packing_prunes": 275620,
+      "forced_added": 6469
+    },
+    {
+      "i": 15,
+      "xy": [
+        1,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 26634,
+      "vc": 2301881,
+      "cache_hits": 4692,
+      "packing_prunes": 898910,
+      "forced_added": 34866
+    },
+    {
+      "i": 16,
+      "xy": [
+        1,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 68805,
+      "vc": 7110124,
+      "cache_hits": 45293,
+      "packing_prunes": 2069318,
+      "forced_added": 71954
+    },
+    {
+      "i": 17,
+      "xy": [
+        1,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 71119,
+      "vc": 6074943,
+      "cache_hits": 16436,
+      "packing_prunes": 2034873,
+      "forced_added": 134478
+    },
+    {
+      "i": 18,
+      "xy": [
+        1,
+        21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 49421,
+      "vc": 3658409,
+      "cache_hits": 7288,
+      "packing_prunes": 1497916,
+      "forced_added": 47583
+    },
+    {
+      "i": 19,
+      "xy": [
+        1,
+        23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 58541,
+      "vc": 5650465,
+      "cache_hits": 17986,
+      "packing_prunes": 1992901,
+      "forced_added": 113837
+    },
+    {
+      "i": 20,
+      "xy": [
+        2,
+        0
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 56039,
+      "vc": 3577741,
+      "cache_hits": 4288,
+      "packing_prunes": 1776356,
+      "forced_added": 68614
+    },
+    {
+      "i": 21,
+      "xy": [
+        2,
+        4
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 48025,
+      "vc": 2970059,
+      "cache_hits": 6166,
+      "packing_prunes": 1271072,
+      "forced_added": 108558
+    },
+    {
+      "i": 22,
+      "xy": [
+        2,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 13924,
+      "vc": 1093763,
+      "cache_hits": 1909,
+      "packing_prunes": 444556,
+      "forced_added": 7801
+    },
+    {
+      "i": 23,
+      "xy": [
+        2,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8718,
+      "vc": 1153880,
+      "cache_hits": 3901,
+      "packing_prunes": 287830,
+      "forced_added": 7338
+    },
+    {
+      "i": 24,
+      "xy": [
+        2,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11944,
+      "vc": 889400,
+      "cache_hits": 1913,
+      "packing_prunes": 355833,
+      "forced_added": 12077
+    },
+    {
+      "i": 25,
+      "xy": [
+        2,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 17899,
+      "vc": 2433907,
+      "cache_hits": 26191,
+      "packing_prunes": 586671,
+      "forced_added": 38212
+    },
+    {
+      "i": 26,
+      "xy": [
+        2,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 30191,
+      "vc": 3190379,
+      "cache_hits": 12733,
+      "packing_prunes": 767962,
+      "forced_added": 46418
+    },
+    {
+      "i": 27,
+      "xy": [
+        2,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 3125,
+      "vc": 447672,
+      "cache_hits": 3513,
+      "packing_prunes": 48767,
+      "forced_added": 992
+    },
+    {
+      "i": 28,
+      "xy": [
+        2,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 30225,
+      "vc": 2039534,
+      "cache_hits": 2292,
+      "packing_prunes": 835141,
+      "forced_added": 31085
+    },
+    {
+      "i": 29,
+      "xy": [
+        2,
+        22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6980,
+      "vc": 641418,
+      "cache_hits": 2043,
+      "packing_prunes": 236204,
+      "forced_added": 7379
+    },
+    {
+      "i": 30,
+      "xy": [
+        3,
+        1
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 31382,
+      "vc": 2307692,
+      "cache_hits": 3768,
+      "packing_prunes": 994422,
+      "forced_added": 22822
+    },
+    {
+      "i": 31,
+      "xy": [
+        3,
+        3
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 3115,
+      "vc": 222914,
+      "cache_hits": 148,
+      "packing_prunes": 82056,
+      "forced_added": 749
+    },
+    {
+      "i": 32,
+      "xy": [
+        3,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8830,
+      "vc": 691268,
+      "cache_hits": 767,
+      "packing_prunes": 267080,
+      "forced_added": 4343
+    },
+    {
+      "i": 33,
+      "xy": [
+        3,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 4112,
+      "vc": 450020,
+      "cache_hits": 870,
+      "packing_prunes": 78075,
+      "forced_added": 1650
+    },
+    {
+      "i": 34,
+      "xy": [
+        3,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6613,
+      "vc": 597656,
+      "cache_hits": 2255,
+      "packing_prunes": 174518,
+      "forced_added": 3269
+    },
+    {
+      "i": 35,
+      "xy": [
+        3,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2631,
+      "vc": 286124,
+      "cache_hits": 2530,
+      "packing_prunes": 47197,
+      "forced_added": 1280
+    },
+    {
+      "i": 36,
+      "xy": [
+        3,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 35595,
+      "vc": 2407852,
+      "cache_hits": 6397,
+      "packing_prunes": 1153622,
+      "forced_added": 48648
+    },
+    {
+      "i": 37,
+      "xy": [
+        3,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5336,
+      "vc": 526657,
+      "cache_hits": 2869,
+      "packing_prunes": 141059,
+      "forced_added": 4010
+    },
+    {
+      "i": 38,
+      "xy": [
+        3,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6786,
+      "vc": 436749,
+      "cache_hits": 849,
+      "packing_prunes": 166297,
+      "forced_added": 2053
+    },
+    {
+      "i": 39,
+      "xy": [
+        3,
+        23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 16365,
+      "vc": 926274,
+      "cache_hits": 689,
+      "packing_prunes": 586388,
+      "forced_added": 13493
+    },
+    {
+      "i": 40,
+      "xy": [
+        4,
+        0
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 3551,
+      "vc": 439422,
+      "cache_hits": 1717,
+      "packing_prunes": 82645,
+      "forced_added": 1314
+    },
+    {
+      "i": 41,
+      "xy": [
+        4,
+        2
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 23833,
+      "vc": 1490512,
+      "cache_hits": 2037,
+      "packing_prunes": 705002,
+      "forced_added": 27840
+    },
+    {
+      "i": 42,
+      "xy": [
+        4,
+        4
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 4607,
+      "vc": 374484,
+      "cache_hits": 1026,
+      "packing_prunes": 122606,
+      "forced_added": 3144
+    },
+    {
+      "i": 43,
+      "xy": [
+        4,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 18447,
+      "vc": 1765410,
+      "cache_hits": 5398,
+      "packing_prunes": 542243,
+      "forced_added": 25260
+    },
+    {
+      "i": 44,
+      "xy": [
+        4,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2906,
+      "vc": 157804,
+      "cache_hits": 28,
+      "packing_prunes": 66957,
+      "forced_added": 513
+    },
+    {
+      "i": 45,
+      "xy": [
+        4,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9328,
+      "vc": 706253,
+      "cache_hits": 1809,
+      "packing_prunes": 209993,
+      "forced_added": 18323
+    },
+    {
+      "i": 46,
+      "xy": [
+        4,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 20626,
+      "vc": 2244345,
+      "cache_hits": 19305,
+      "packing_prunes": 529878,
+      "forced_added": 25646
+    },
+    {
+      "i": 47,
+      "xy": [
+        4,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 13067,
+      "vc": 884721,
+      "cache_hits": 1714,
+      "packing_prunes": 385463,
+      "forced_added": 24104
+    },
+    {
+      "i": 48,
+      "xy": [
+        4,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2892,
+      "vc": 331042,
+      "cache_hits": 2291,
+      "packing_prunes": 38963,
+      "forced_added": 1586
+    },
+    {
+      "i": 49,
+      "xy": [
+        4,
+        22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 74258,
+      "vc": 3985378,
+      "cache_hits": 3961,
+      "packing_prunes": 1782303,
+      "forced_added": 101626
+    },
+    {
+      "i": 50,
+      "xy": [
+        5,
+        1
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 43979,
+      "vc": 2903445,
+      "cache_hits": 6718,
+      "packing_prunes": 865303,
+      "forced_added": 27333
+    },
+    {
+      "i": 51,
+      "xy": [
+        5,
+        3
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9757,
+      "vc": 607325,
+      "cache_hits": 519,
+      "packing_prunes": 240534,
+      "forced_added": 3832
+    },
+    {
+      "i": 52,
+      "xy": [
+        5,
+        5
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 13065,
+      "vc": 801852,
+      "cache_hits": 1002,
+      "packing_prunes": 365039,
+      "forced_added": 13876
+    },
+    {
+      "i": 53,
+      "xy": [
+        5,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 18135,
+      "vc": 1037769,
+      "cache_hits": 1151,
+      "packing_prunes": 388614,
+      "forced_added": 16457
+    },
+    {
+      "i": 54,
+      "xy": [
+        5,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 25483,
+      "vc": 1606325,
+      "cache_hits": 2520,
+      "packing_prunes": 536805,
+      "forced_added": 23827
+    },
+    {
+      "i": 55,
+      "xy": [
+        5,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11018,
+      "vc": 1212127,
+      "cache_hits": 10067,
+      "packing_prunes": 273747,
+      "forced_added": 18549
+    },
+    {
+      "i": 56,
+      "xy": [
+        5,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12198,
+      "vc": 647377,
+      "cache_hits": 433,
+      "packing_prunes": 324732,
+      "forced_added": 5633
+    },
+    {
+      "i": 57,
+      "xy": [
+        5,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 4603,
+      "vc": 301521,
+      "cache_hits": 241,
+      "packing_prunes": 115479,
+      "forced_added": 4735
+    },
+    {
+      "i": 58,
+      "xy": [
+        5,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 17650,
+      "vc": 1214219,
+      "cache_hits": 2303,
+      "packing_prunes": 393879,
+      "forced_added": 19151
+    },
+    {
+      "i": 59,
+      "xy": [
+        5,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 31734,
+      "vc": 2008047,
+      "cache_hits": 3433,
+      "packing_prunes": 683653,
+      "forced_added": 25980
+    },
+    {
+      "i": 60,
+      "xy": [
+        5,
+        21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 13184,
+      "vc": 852385,
+      "cache_hits": 1394,
+      "packing_prunes": 254004,
+      "forced_added": 7296
+    },
+    {
+      "i": 61,
+      "xy": [
+        5,
+        23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7204,
+      "vc": 449641,
+      "cache_hits": 202,
+      "packing_prunes": 183738,
+      "forced_added": 4896
+    },
+    {
+      "i": 62,
+      "xy": [
+        6,
+        2
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6558,
+      "vc": 316578,
+      "cache_hits": 124,
+      "packing_prunes": 125597,
+      "forced_added": 4101
+    },
+    {
+      "i": 63,
+      "xy": [
+        6,
+        4
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12061,
+      "vc": 718698,
+      "cache_hits": 913,
+      "packing_prunes": 267924,
+      "forced_added": 18462
+    },
+    {
+      "i": 64,
+      "xy": [
+        6,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 14483,
+      "vc": 934357,
+      "cache_hits": 1105,
+      "packing_prunes": 360291,
+      "forced_added": 12300
+    },
+    {
+      "i": 65,
+      "xy": [
+        6,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8466,
+      "vc": 663041,
+      "cache_hits": 1670,
+      "packing_prunes": 196821,
+      "forced_added": 8681
+    },
+    {
+      "i": 66,
+      "xy": [
+        6,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 3,
+      "vc": 58,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 67,
+      "xy": [
+        6,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 16352,
+      "vc": 706739,
+      "cache_hits": 888,
+      "packing_prunes": 386002,
+      "forced_added": 30874
+    },
+    {
+      "i": 68,
+      "xy": [
+        6,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2987,
+      "vc": 154803,
+      "cache_hits": 47,
+      "packing_prunes": 72711,
+      "forced_added": 419
+    },
+    {
+      "i": 69,
+      "xy": [
+        6,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 12480,
+      "vc": 873103,
+      "cache_hits": 2293,
+      "packing_prunes": 196140,
+      "forced_added": 11905
+    },
+    {
+      "i": 70,
+      "xy": [
+        6,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5636,
+      "vc": 373084,
+      "cache_hits": 622,
+      "packing_prunes": 122605,
+      "forced_added": 2356
+    },
+    {
+      "i": 71,
+      "xy": [
+        6,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 4099,
+      "vc": 262801,
+      "cache_hits": 206,
+      "packing_prunes": 100692,
+      "forced_added": 4732
+    },
+    {
+      "i": 72,
+      "xy": [
+        6,
+        22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 23792,
+      "vc": 1443940,
+      "cache_hits": 2442,
+      "packing_prunes": 465064,
+      "forced_added": 26972
+    },
+    {
+      "i": 73,
+      "xy": [
+        7,
+        1
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1222,
+      "vc": 63895,
+      "cache_hits": 41,
+      "packing_prunes": 19436,
+      "forced_added": 349
+    },
+    {
+      "i": 74,
+      "xy": [
+        7,
+        3
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 19862,
+      "vc": 1010453,
+      "cache_hits": 1002,
+      "packing_prunes": 380110,
+      "forced_added": 24266
+    },
+    {
+      "i": 75,
+      "xy": [
+        7,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 3745,
+      "vc": 247652,
+      "cache_hits": 254,
+      "packing_prunes": 69710,
+      "forced_added": 3012
+    },
+    {
+      "i": 76,
+      "xy": [
+        7,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 4513,
+      "vc": 329561,
+      "cache_hits": 651,
+      "packing_prunes": 96167,
+      "forced_added": 1523
+    },
+    {
+      "i": 77,
+      "xy": [
+        7,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6617,
+      "vc": 423711,
+      "cache_hits": 866,
+      "packing_prunes": 113020,
+      "forced_added": 4770
+    },
+    {
+      "i": 78,
+      "xy": [
+        7,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 4823,
+      "vc": 250348,
+      "cache_hits": 418,
+      "packing_prunes": 98064,
+      "forced_added": 2182
+    },
+    {
+      "i": 79,
+      "xy": [
+        7,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2781,
+      "vc": 186584,
+      "cache_hits": 596,
+      "packing_prunes": 41136,
+      "forced_added": 1509
+    },
+    {
+      "i": 80,
+      "xy": [
+        7,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 22618,
+      "vc": 959645,
+      "cache_hits": 1126,
+      "packing_prunes": 443824,
+      "forced_added": 39398
+    },
+    {
+      "i": 81,
+      "xy": [
+        7,
+        21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 14753,
+      "vc": 1116787,
+      "cache_hits": 2394,
+      "packing_prunes": 234584,
+      "forced_added": 13582
+    },
+    {
+      "i": 82,
+      "xy": [
+        7,
+        23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10565,
+      "vc": 760211,
+      "cache_hits": 1586,
+      "packing_prunes": 175831,
+      "forced_added": 9141
+    },
+    {
+      "i": 83,
+      "xy": [
+        8,
+        0
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 4134,
+      "vc": 230188,
+      "cache_hits": 74,
+      "packing_prunes": 109095,
+      "forced_added": 2700
+    },
+    {
+      "i": 84,
+      "xy": [
+        8,
+        2
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10578,
+      "vc": 492511,
+      "cache_hits": 332,
+      "packing_prunes": 208052,
+      "forced_added": 7801
+    },
+    {
+      "i": 85,
+      "xy": [
+        8,
+        4
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2838,
+      "vc": 157914,
+      "cache_hits": 58,
+      "packing_prunes": 44348,
+      "forced_added": 2492
+    },
+    {
+      "i": 86,
+      "xy": [
+        8,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2706,
+      "vc": 102385,
+      "cache_hits": 69,
+      "packing_prunes": 41392,
+      "forced_added": 3832
+    },
+    {
+      "i": 87,
+      "xy": [
+        8,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 355,
+      "vc": 28629,
+      "cache_hits": 78,
+      "packing_prunes": 2990,
+      "forced_added": 29
+    },
+    {
+      "i": 88,
+      "xy": [
+        8,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 4199,
+      "vc": 349272,
+      "cache_hits": 1128,
+      "packing_prunes": 70703,
+      "forced_added": 5984
+    },
+    {
+      "i": 89,
+      "xy": [
+        8,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8339,
+      "vc": 380009,
+      "cache_hits": 152,
+      "packing_prunes": 178253,
+      "forced_added": 8337
+    },
+    {
+      "i": 90,
+      "xy": [
+        8,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8646,
+      "vc": 435334,
+      "cache_hits": 367,
+      "packing_prunes": 148853,
+      "forced_added": 13204
+    },
+    {
+      "i": 91,
+      "xy": [
+        8,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2704,
+      "vc": 177970,
+      "cache_hits": 238,
+      "packing_prunes": 40251,
+      "forced_added": 801
+    },
+    {
+      "i": 92,
+      "xy": [
+        8,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2000,
+      "vc": 108749,
+      "cache_hits": 42,
+      "packing_prunes": 38572,
+      "forced_added": 1028
+    },
+    {
+      "i": 93,
+      "xy": [
+        8,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2098,
+      "vc": 130325,
+      "cache_hits": 113,
+      "packing_prunes": 43873,
+      "forced_added": 872
+    },
+    {
+      "i": 94,
+      "xy": [
+        9,
+        3
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5826,
+      "vc": 337128,
+      "cache_hits": 535,
+      "packing_prunes": 100552,
+      "forced_added": 12948
+    },
+    {
+      "i": 95,
+      "xy": [
+        9,
+        5
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2843,
+      "vc": 111521,
+      "cache_hits": 11,
+      "packing_prunes": 55385,
+      "forced_added": 1173
+    },
+    {
+      "i": 96,
+      "xy": [
+        9,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 799,
+      "vc": 75452,
+      "cache_hits": 444,
+      "packing_prunes": 11688,
+      "forced_added": 440
+    },
+    {
+      "i": 97,
+      "xy": [
+        9,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5697,
+      "vc": 281936,
+      "cache_hits": 600,
+      "packing_prunes": 109497,
+      "forced_added": 9967
+    },
+    {
+      "i": 98,
+      "xy": [
+        9,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 4215,
+      "vc": 204925,
+      "cache_hits": 221,
+      "packing_prunes": 72754,
+      "forced_added": 2904
+    },
+    {
+      "i": 99,
+      "xy": [
+        9,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 3364,
+      "vc": 134457,
+      "cache_hits": 46,
+      "packing_prunes": 55912,
+      "forced_added": 1042
+    },
+    {
+      "i": 100,
+      "xy": [
+        9,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1361,
+      "vc": 58172,
+      "cache_hits": 33,
+      "packing_prunes": 23475,
+      "forced_added": 360
+    },
+    {
+      "i": 101,
+      "xy": [
+        9,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 3177,
+      "vc": 154517,
+      "cache_hits": 144,
+      "packing_prunes": 53843,
+      "forced_added": 2738
+    },
+    {
+      "i": 102,
+      "xy": [
+        9,
+        21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 963,
+      "vc": 40912,
+      "cache_hits": 18,
+      "packing_prunes": 13783,
+      "forced_added": 281
+    },
+    {
+      "i": 103,
+      "xy": [
+        9,
+        23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2151,
+      "vc": 117093,
+      "cache_hits": 137,
+      "packing_prunes": 38082,
+      "forced_added": 479
+    },
+    {
+      "i": 104,
+      "xy": [
+        10,
+        0
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1549,
+      "vc": 121061,
+      "cache_hits": 318,
+      "packing_prunes": 24202,
+      "forced_added": 1169
+    },
+    {
+      "i": 105,
+      "xy": [
+        10,
+        2
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 11311,
+      "vc": 518306,
+      "cache_hits": 1073,
+      "packing_prunes": 174082,
+      "forced_added": 19111
+    },
+    {
+      "i": 106,
+      "xy": [
+        10,
+        4
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6650,
+      "vc": 344582,
+      "cache_hits": 228,
+      "packing_prunes": 121856,
+      "forced_added": 7603
+    },
+    {
+      "i": 107,
+      "xy": [
+        10,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2751,
+      "vc": 231720,
+      "cache_hits": 989,
+      "packing_prunes": 33872,
+      "forced_added": 2385
+    },
+    {
+      "i": 108,
+      "xy": [
+        10,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 718,
+      "vc": 29708,
+      "cache_hits": 8,
+      "packing_prunes": 8340,
+      "forced_added": 138
+    },
+    {
+      "i": 109,
+      "xy": [
+        10,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9536,
+      "vc": 428415,
+      "cache_hits": 327,
+      "packing_prunes": 158245,
+      "forced_added": 13918
+    },
+    {
+      "i": 110,
+      "xy": [
+        10,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2539,
+      "vc": 158883,
+      "cache_hits": 201,
+      "packing_prunes": 33768,
+      "forced_added": 1309
+    },
+    {
+      "i": 111,
+      "xy": [
+        10,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7013,
+      "vc": 325058,
+      "cache_hits": 146,
+      "packing_prunes": 117990,
+      "forced_added": 6092
+    },
+    {
+      "i": 112,
+      "xy": [
+        10,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7664,
+      "vc": 342583,
+      "cache_hits": 314,
+      "packing_prunes": 132662,
+      "forced_added": 9617
+    },
+    {
+      "i": 113,
+      "xy": [
+        10,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1418,
+      "vc": 79130,
+      "cache_hits": 57,
+      "packing_prunes": 20154,
+      "forced_added": 499
+    },
+    {
+      "i": 114,
+      "xy": [
+        10,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7439,
+      "vc": 343997,
+      "cache_hits": 298,
+      "packing_prunes": 124902,
+      "forced_added": 6213
+    },
+    {
+      "i": 115,
+      "xy": [
+        10,
+        22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1619,
+      "vc": 69666,
+      "cache_hits": 18,
+      "packing_prunes": 25466,
+      "forced_added": 804
+    },
+    {
+      "i": 116,
+      "xy": [
+        11,
+        1
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7279,
+      "vc": 398381,
+      "cache_hits": 681,
+      "packing_prunes": 103586,
+      "forced_added": 6646
+    },
+    {
+      "i": 117,
+      "xy": [
+        11,
+        5
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 804,
+      "vc": 47995,
+      "cache_hits": 185,
+      "packing_prunes": 7475,
+      "forced_added": 398
+    },
+    {
+      "i": 118,
+      "xy": [
+        11,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5256,
+      "vc": 214096,
+      "cache_hits": 223,
+      "packing_prunes": 68972,
+      "forced_added": 7309
+    },
+    {
+      "i": 119,
+      "xy": [
+        11,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6643,
+      "vc": 280517,
+      "cache_hits": 250,
+      "packing_prunes": 95925,
+      "forced_added": 9897
+    },
+    {
+      "i": 120,
+      "xy": [
+        11,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1396,
+      "vc": 60031,
+      "cache_hits": 37,
+      "packing_prunes": 22580,
+      "forced_added": 1141
+    },
+    {
+      "i": 121,
+      "xy": [
+        11,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 569,
+      "vc": 22712,
+      "cache_hits": 17,
+      "packing_prunes": 7895,
+      "forced_added": 88
+    },
+    {
+      "i": 122,
+      "xy": [
+        11,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2796,
+      "vc": 115723,
+      "cache_hits": 91,
+      "packing_prunes": 42648,
+      "forced_added": 2433
+    },
+    {
+      "i": 123,
+      "xy": [
+        11,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 338,
+      "vc": 15260,
+      "cache_hits": 6,
+      "packing_prunes": 3146,
+      "forced_added": 51
+    },
+    {
+      "i": 124,
+      "xy": [
+        11,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1645,
+      "vc": 68667,
+      "cache_hits": 19,
+      "packing_prunes": 22447,
+      "forced_added": 1250
+    },
+    {
+      "i": 125,
+      "xy": [
+        11,
+        21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6751,
+      "vc": 320817,
+      "cache_hits": 241,
+      "packing_prunes": 92090,
+      "forced_added": 7470
+    },
+    {
+      "i": 126,
+      "xy": [
+        11,
+        23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 4538,
+      "vc": 218307,
+      "cache_hits": 186,
+      "packing_prunes": 69811,
+      "forced_added": 2061
+    },
+    {
+      "i": 127,
+      "xy": [
+        12,
+        2
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 193,
+      "vc": 8255,
+      "cache_hits": 0,
+      "packing_prunes": 2449,
+      "forced_added": 10
+    },
+    {
+      "i": 128,
+      "xy": [
+        12,
+        4
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1550,
+      "vc": 122590,
+      "cache_hits": 704,
+      "packing_prunes": 15998,
+      "forced_added": 1040
+    },
+    {
+      "i": 129,
+      "xy": [
+        12,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2046,
+      "vc": 121471,
+      "cache_hits": 171,
+      "packing_prunes": 18837,
+      "forced_added": 1906
+    },
+    {
+      "i": 130,
+      "xy": [
+        12,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 273,
+      "vc": 12464,
+      "cache_hits": 9,
+      "packing_prunes": 3385,
+      "forced_added": 32
+    },
+    {
+      "i": 131,
+      "xy": [
+        12,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 987,
+      "vc": 33103,
+      "cache_hits": 35,
+      "packing_prunes": 11727,
+      "forced_added": 685
+    },
+    {
+      "i": 132,
+      "xy": [
+        12,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 15,
+      "vc": 584,
+      "cache_hits": 0,
+      "packing_prunes": 16,
+      "forced_added": 0
+    },
+    {
+      "i": 133,
+      "xy": [
+        12,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2220,
+      "vc": 120458,
+      "cache_hits": 255,
+      "packing_prunes": 23421,
+      "forced_added": 1751
+    },
+    {
+      "i": 134,
+      "xy": [
+        12,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 322,
+      "vc": 21457,
+      "cache_hits": 32,
+      "packing_prunes": 1972,
+      "forced_added": 4
+    },
+    {
+      "i": 135,
+      "xy": [
+        12,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2096,
+      "vc": 82444,
+      "cache_hits": 59,
+      "packing_prunes": 22239,
+      "forced_added": 1327
+    },
+    {
+      "i": 136,
+      "xy": [
+        12,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 867,
+      "vc": 44241,
+      "cache_hits": 19,
+      "packing_prunes": 12652,
+      "forced_added": 536
+    },
+    {
+      "i": 137,
+      "xy": [
+        13,
+        1
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2080,
+      "vc": 105654,
+      "cache_hits": 48,
+      "packing_prunes": 24164,
+      "forced_added": 1253
+    },
+    {
+      "i": 138,
+      "xy": [
+        13,
+        3
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1654,
+      "vc": 138424,
+      "cache_hits": 903,
+      "packing_prunes": 19051,
+      "forced_added": 1598
+    },
+    {
+      "i": 139,
+      "xy": [
+        13,
+        5
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2363,
+      "vc": 117445,
+      "cache_hits": 93,
+      "packing_prunes": 30531,
+      "forced_added": 2008
+    },
+    {
+      "i": 140,
+      "xy": [
+        13,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 618,
+      "vc": 21467,
+      "cache_hits": 23,
+      "packing_prunes": 6888,
+      "forced_added": 152
+    },
+    {
+      "i": 141,
+      "xy": [
+        13,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 3778,
+      "vc": 129306,
+      "cache_hits": 48,
+      "packing_prunes": 44163,
+      "forced_added": 3014
+    },
+    {
+      "i": 142,
+      "xy": [
+        13,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2180,
+      "vc": 78204,
+      "cache_hits": 13,
+      "packing_prunes": 26226,
+      "forced_added": 2190
+    },
+    {
+      "i": 143,
+      "xy": [
+        13,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1534,
+      "vc": 68718,
+      "cache_hits": 19,
+      "packing_prunes": 20638,
+      "forced_added": 956
+    },
+    {
+      "i": 144,
+      "xy": [
+        13,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5226,
+      "vc": 187692,
+      "cache_hits": 105,
+      "packing_prunes": 60214,
+      "forced_added": 6932
+    },
+    {
+      "i": 145,
+      "xy": [
+        13,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1596,
+      "vc": 59277,
+      "cache_hits": 83,
+      "packing_prunes": 15397,
+      "forced_added": 1022
+    },
+    {
+      "i": 146,
+      "xy": [
+        13,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 24,
+      "vc": 619,
+      "cache_hits": 0,
+      "packing_prunes": 44,
+      "forced_added": 0
+    },
+    {
+      "i": 147,
+      "xy": [
+        13,
+        21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1898,
+      "vc": 78669,
+      "cache_hits": 34,
+      "packing_prunes": 21621,
+      "forced_added": 1139
+    },
+    {
+      "i": 148,
+      "xy": [
+        13,
+        23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1106,
+      "vc": 45635,
+      "cache_hits": 9,
+      "packing_prunes": 11521,
+      "forced_added": 553
+    },
+    {
+      "i": 149,
+      "xy": [
+        14,
+        0
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2042,
+      "vc": 73663,
+      "cache_hits": 74,
+      "packing_prunes": 24979,
+      "forced_added": 1499
+    },
+    {
+      "i": 150,
+      "xy": [
+        14,
+        2
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 10,
+      "vc": 382,
+      "cache_hits": 3,
+      "packing_prunes": 11,
+      "forced_added": 0
+    },
+    {
+      "i": 151,
+      "xy": [
+        14,
+        4
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2176,
+      "vc": 83088,
+      "cache_hits": 176,
+      "packing_prunes": 26778,
+      "forced_added": 1393
+    },
+    {
+      "i": 152,
+      "xy": [
+        14,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 773,
+      "vc": 39746,
+      "cache_hits": 20,
+      "packing_prunes": 7108,
+      "forced_added": 502
+    },
+    {
+      "i": 153,
+      "xy": [
+        14,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 918,
+      "vc": 32275,
+      "cache_hits": 30,
+      "packing_prunes": 13709,
+      "forced_added": 681
+    },
+    {
+      "i": 154,
+      "xy": [
+        14,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1083,
+      "vc": 47744,
+      "cache_hits": 54,
+      "packing_prunes": 11692,
+      "forced_added": 1170
+    },
+    {
+      "i": 155,
+      "xy": [
+        14,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 675,
+      "vc": 34009,
+      "cache_hits": 28,
+      "packing_prunes": 6016,
+      "forced_added": 606
+    },
+    {
+      "i": 156,
+      "xy": [
+        14,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2357,
+      "vc": 83434,
+      "cache_hits": 80,
+      "packing_prunes": 25765,
+      "forced_added": 2983
+    },
+    {
+      "i": 157,
+      "xy": [
+        14,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2382,
+      "vc": 102788,
+      "cache_hits": 71,
+      "packing_prunes": 24257,
+      "forced_added": 2473
+    },
+    {
+      "i": 158,
+      "xy": [
+        14,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 764,
+      "vc": 29739,
+      "cache_hits": 4,
+      "packing_prunes": 7677,
+      "forced_added": 424
+    },
+    {
+      "i": 159,
+      "xy": [
+        14,
+        22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 431,
+      "vc": 14275,
+      "cache_hits": 0,
+      "packing_prunes": 5524,
+      "forced_added": 253
+    },
+    {
+      "i": 160,
+      "xy": [
+        15,
+        1
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 125,
+      "vc": 8994,
+      "cache_hits": 28,
+      "packing_prunes": 978,
+      "forced_added": 3
+    },
+    {
+      "i": 161,
+      "xy": [
+        15,
+        3
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1502,
+      "vc": 59595,
+      "cache_hits": 16,
+      "packing_prunes": 15701,
+      "forced_added": 844
+    },
+    {
+      "i": 162,
+      "xy": [
+        15,
+        5
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 853,
+      "vc": 27125,
+      "cache_hits": 14,
+      "packing_prunes": 9484,
+      "forced_added": 449
+    },
+    {
+      "i": 163,
+      "xy": [
+        15,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 365,
+      "vc": 14101,
+      "cache_hits": 20,
+      "packing_prunes": 2804,
+      "forced_added": 67
+    },
+    {
+      "i": 164,
+      "xy": [
+        15,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 560,
+      "vc": 21846,
+      "cache_hits": 1,
+      "packing_prunes": 5297,
+      "forced_added": 147
+    },
+    {
+      "i": 165,
+      "xy": [
+        15,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 3151,
+      "vc": 91551,
+      "cache_hits": 99,
+      "packing_prunes": 27246,
+      "forced_added": 3800
+    },
+    {
+      "i": 166,
+      "xy": [
+        15,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 205,
+      "vc": 7130,
+      "cache_hits": 4,
+      "packing_prunes": 1437,
+      "forced_added": 61
+    },
+    {
+      "i": 167,
+      "xy": [
+        15,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2417,
+      "vc": 77185,
+      "cache_hits": 91,
+      "packing_prunes": 22441,
+      "forced_added": 4297
+    },
+    {
+      "i": 168,
+      "xy": [
+        15,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 199,
+      "vc": 10077,
+      "cache_hits": 11,
+      "packing_prunes": 1162,
+      "forced_added": 29
+    },
+    {
+      "i": 169,
+      "xy": [
+        15,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2133,
+      "vc": 62449,
+      "cache_hits": 12,
+      "packing_prunes": 21333,
+      "forced_added": 3520
+    },
+    {
+      "i": 170,
+      "xy": [
+        15,
+        21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 932,
+      "vc": 37181,
+      "cache_hits": 16,
+      "packing_prunes": 8567,
+      "forced_added": 1292
+    },
+    {
+      "i": 171,
+      "xy": [
+        16,
+        0
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 197,
+      "vc": 11878,
+      "cache_hits": 28,
+      "packing_prunes": 1014,
+      "forced_added": 20
+    },
+    {
+      "i": 172,
+      "xy": [
+        16,
+        2
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1624,
+      "vc": 49022,
+      "cache_hits": 44,
+      "packing_prunes": 13596,
+      "forced_added": 1280
+    },
+    {
+      "i": 173,
+      "xy": [
+        16,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 1432,
+      "vc": 44370,
+      "cache_hits": 47,
+      "packing_prunes": 11994,
+      "forced_added": 1088
+    },
+    {
+      "i": 174,
+      "xy": [
+        16,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 64,
+      "vc": 2559,
+      "cache_hits": 0,
+      "packing_prunes": 381,
+      "forced_added": 6
+    },
+    {
+      "i": 175,
+      "xy": [
+        16,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 750,
+      "vc": 22453,
+      "cache_hits": 6,
+      "packing_prunes": 7209,
+      "forced_added": 714
+    },
+    {
+      "i": 176,
+      "xy": [
+        16,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 887,
+      "vc": 23756,
+      "cache_hits": 5,
+      "packing_prunes": 8281,
+      "forced_added": 634
+    },
+    {
+      "i": 177,
+      "xy": [
+        16,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 320,
+      "vc": 11201,
+      "cache_hits": 4,
+      "packing_prunes": 3037,
+      "forced_added": 274
+    },
+    {
+      "i": 178,
+      "xy": [
+        16,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 276,
+      "vc": 14463,
+      "cache_hits": 30,
+      "packing_prunes": 1870,
+      "forced_added": 154
+    },
+    {
+      "i": 179,
+      "xy": [
+        16,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 567,
+      "vc": 25790,
+      "cache_hits": 11,
+      "packing_prunes": 4488,
+      "forced_added": 363
+    },
+    {
+      "i": 180,
+      "xy": [
+        16,
+        22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 331,
+      "vc": 14211,
+      "cache_hits": 43,
+      "packing_prunes": 2281,
+      "forced_added": 188
+    },
+    {
+      "i": 181,
+      "xy": [
+        17,
+        3
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 480,
+      "vc": 12210,
+      "cache_hits": 4,
+      "packing_prunes": 4270,
+      "forced_added": 185
+    },
+    {
+      "i": 182,
+      "xy": [
+        17,
+        5
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 29,
+      "vc": 1285,
+      "cache_hits": 0,
+      "packing_prunes": 104,
+      "forced_added": 0
+    },
+    {
+      "i": 183,
+      "xy": [
+        17,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 195,
+      "vc": 4289,
+      "cache_hits": 0,
+      "packing_prunes": 1397,
+      "forced_added": 72
+    },
+    {
+      "i": 184,
+      "xy": [
+        17,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 543,
+      "vc": 16437,
+      "cache_hits": 6,
+      "packing_prunes": 3868,
+      "forced_added": 130
+    },
+    {
+      "i": 185,
+      "xy": [
+        17,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 199,
+      "vc": 7424,
+      "cache_hits": 14,
+      "packing_prunes": 1081,
+      "forced_added": 45
+    },
+    {
+      "i": 186,
+      "xy": [
+        17,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 64,
+      "vc": 2522,
+      "cache_hits": 0,
+      "packing_prunes": 206,
+      "forced_added": 3
+    },
+    {
+      "i": 187,
+      "xy": [
+        17,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 816,
+      "vc": 22903,
+      "cache_hits": 11,
+      "packing_prunes": 6483,
+      "forced_added": 1338
+    },
+    {
+      "i": 188,
+      "xy": [
+        17,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 824,
+      "vc": 23488,
+      "cache_hits": 9,
+      "packing_prunes": 6788,
+      "forced_added": 845
+    },
+    {
+      "i": 189,
+      "xy": [
+        17,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 397,
+      "vc": 14686,
+      "cache_hits": 116,
+      "packing_prunes": 2306,
+      "forced_added": 241
+    },
+    {
+      "i": 190,
+      "xy": [
+        17,
+        23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 322,
+      "vc": 12640,
+      "cache_hits": 9,
+      "packing_prunes": 2045,
+      "forced_added": 104
+    },
+    {
+      "i": 191,
+      "xy": [
+        18,
+        0
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 823,
+      "vc": 19245,
+      "cache_hits": 14,
+      "packing_prunes": 5314,
+      "forced_added": 603
+    },
+    {
+      "i": 192,
+      "xy": [
+        18,
+        2
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 505,
+      "vc": 13618,
+      "cache_hits": 8,
+      "packing_prunes": 3682,
+      "forced_added": 255
+    },
+    {
+      "i": 193,
+      "xy": [
+        18,
+        4
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 254,
+      "vc": 8213,
+      "cache_hits": 8,
+      "packing_prunes": 1551,
+      "forced_added": 84
+    },
+    {
+      "i": 194,
+      "xy": [
+        18,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 422,
+      "vc": 9126,
+      "cache_hits": 3,
+      "packing_prunes": 3031,
+      "forced_added": 170
+    },
+    {
+      "i": 195,
+      "xy": [
+        18,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 58,
+      "vc": 1130,
+      "cache_hits": 0,
+      "packing_prunes": 405,
+      "forced_added": 1
+    },
+    {
+      "i": 196,
+      "xy": [
+        18,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 314,
+      "vc": 8299,
+      "cache_hits": 1,
+      "packing_prunes": 2411,
+      "forced_added": 275
+    },
+    {
+      "i": 197,
+      "xy": [
+        18,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 87,
+      "vc": 2742,
+      "cache_hits": 13,
+      "packing_prunes": 185,
+      "forced_added": 6
+    },
+    {
+      "i": 198,
+      "xy": [
+        18,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7,
+      "vc": 162,
+      "cache_hits": 1,
+      "packing_prunes": 2,
+      "forced_added": 0
+    },
+    {
+      "i": 199,
+      "xy": [
+        18,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 392,
+      "vc": 7903,
+      "cache_hits": 0,
+      "packing_prunes": 2602,
+      "forced_added": 432
+    },
+    {
+      "i": 200,
+      "xy": [
+        18,
+        22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 493,
+      "vc": 9952,
+      "cache_hits": 6,
+      "packing_prunes": 2826,
+      "forced_added": 256
+    },
+    {
+      "i": 201,
+      "xy": [
+        19,
+        1
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 16,
+      "vc": 444,
+      "cache_hits": 0,
+      "packing_prunes": 21,
+      "forced_added": 0
+    },
+    {
+      "i": 202,
+      "xy": [
+        19,
+        5
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 55,
+      "vc": 1113,
+      "cache_hits": 0,
+      "packing_prunes": 294,
+      "forced_added": 3
+    },
+    {
+      "i": 203,
+      "xy": [
+        19,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 203,
+      "vc": 5112,
+      "cache_hits": 8,
+      "packing_prunes": 1032,
+      "forced_added": 57
+    },
+    {
+      "i": 204,
+      "xy": [
+        19,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 262,
+      "vc": 5772,
+      "cache_hits": 6,
+      "packing_prunes": 1529,
+      "forced_added": 185
+    },
+    {
+      "i": 205,
+      "xy": [
+        19,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 83,
+      "vc": 2001,
+      "cache_hits": 0,
+      "packing_prunes": 446,
+      "forced_added": 10
+    },
+    {
+      "i": 206,
+      "xy": [
+        19,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 76,
+      "vc": 2111,
+      "cache_hits": 27,
+      "packing_prunes": 173,
+      "forced_added": 6
+    },
+    {
+      "i": 207,
+      "xy": [
+        19,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 266,
+      "vc": 4421,
+      "cache_hits": 3,
+      "packing_prunes": 1357,
+      "forced_added": 148
+    },
+    {
+      "i": 208,
+      "xy": [
+        19,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 195,
+      "vc": 2723,
+      "cache_hits": 0,
+      "packing_prunes": 1063,
+      "forced_added": 75
+    },
+    {
+      "i": 209,
+      "xy": [
+        19,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 131,
+      "vc": 2845,
+      "cache_hits": 0,
+      "packing_prunes": 844,
+      "forced_added": 80
+    },
+    {
+      "i": 210,
+      "xy": [
+        19,
+        21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 42,
+      "vc": 1376,
+      "cache_hits": 1,
+      "packing_prunes": 147,
+      "forced_added": 0
+    },
+    {
+      "i": 211,
+      "xy": [
+        20,
+        0
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 114,
+      "vc": 1427,
+      "cache_hits": 0,
+      "packing_prunes": 544,
+      "forced_added": 6
+    },
+    {
+      "i": 212,
+      "xy": [
+        20,
+        4
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 37,
+      "vc": 747,
+      "cache_hits": 0,
+      "packing_prunes": 249,
+      "forced_added": 1
+    },
+    {
+      "i": 213,
+      "xy": [
+        20,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 337,
+      "vc": 3124,
+      "cache_hits": 0,
+      "packing_prunes": 1379,
+      "forced_added": 161
+    },
+    {
+      "i": 214,
+      "xy": [
+        20,
+        8
+      ],
+      "status": "PRUNED",
+      "nodes": 0,
+      "vc": 0,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 215,
+      "xy": [
+        20,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 129,
+      "vc": 1634,
+      "cache_hits": 0,
+      "packing_prunes": 661,
+      "forced_added": 93
+    },
+    {
+      "i": 216,
+      "xy": [
+        20,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 168,
+      "vc": 1688,
+      "cache_hits": 0,
+      "packing_prunes": 715,
+      "forced_added": 59
+    },
+    {
+      "i": 217,
+      "xy": [
+        20,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 127,
+      "vc": 1343,
+      "cache_hits": 1,
+      "packing_prunes": 523,
+      "forced_added": 85
+    },
+    {
+      "i": 218,
+      "xy": [
+        20,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 55,
+      "vc": 677,
+      "cache_hits": 0,
+      "packing_prunes": 264,
+      "forced_added": 33
+    },
+    {
+      "i": 219,
+      "xy": [
+        20,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 95,
+      "vc": 1063,
+      "cache_hits": 6,
+      "packing_prunes": 396,
+      "forced_added": 0
+    },
+    {
+      "i": 220,
+      "xy": [
+        20,
+        22
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 75,
+      "vc": 1247,
+      "cache_hits": 6,
+      "packing_prunes": 265,
+      "forced_added": 2
+    },
+    {
+      "i": 221,
+      "xy": [
+        21,
+        1
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 41,
+      "vc": 352,
+      "cache_hits": 0,
+      "packing_prunes": 130,
+      "forced_added": 0
+    },
+    {
+      "i": 222,
+      "xy": [
+        21,
+        3
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 60,
+      "vc": 470,
+      "cache_hits": 0,
+      "packing_prunes": 163,
+      "forced_added": 0
+    },
+    {
+      "i": 223,
+      "xy": [
+        21,
+        5
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6,
+      "vc": 43,
+      "cache_hits": 0,
+      "packing_prunes": 5,
+      "forced_added": 0
+    },
+    {
+      "i": 224,
+      "xy": [
+        21,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9,
+      "vc": 101,
+      "cache_hits": 0,
+      "packing_prunes": 21,
+      "forced_added": 0
+    },
+    {
+      "i": 225,
+      "xy": [
+        21,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 52,
+      "vc": 543,
+      "cache_hits": 0,
+      "packing_prunes": 118,
+      "forced_added": 3
+    },
+    {
+      "i": 226,
+      "xy": [
+        21,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 3,
+      "vc": 26,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 227,
+      "xy": [
+        21,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 27,
+      "vc": 205,
+      "cache_hits": 0,
+      "packing_prunes": 93,
+      "forced_added": 3
+    },
+    {
+      "i": 228,
+      "xy": [
+        21,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 35,
+      "vc": 286,
+      "cache_hits": 0,
+      "packing_prunes": 55,
+      "forced_added": 0
+    },
+    {
+      "i": 229,
+      "xy": [
+        21,
+        21
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 25,
+      "vc": 237,
+      "cache_hits": 0,
+      "packing_prunes": 24,
+      "forced_added": 0
+    },
+    {
+      "i": 230,
+      "xy": [
+        21,
+        23
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8,
+      "vc": 75,
+      "cache_hits": 0,
+      "packing_prunes": 10,
+      "forced_added": 0
+    },
+    {
+      "i": 231,
+      "xy": [
+        22,
+        0
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 9,
+      "vc": 54,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 232,
+      "xy": [
+        22,
+        2
+      ],
+      "status": "PRUNED",
+      "nodes": 0,
+      "vc": 0,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 233,
+      "xy": [
+        22,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 8,
+      "vc": 53,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 234,
+      "xy": [
+        22,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 7,
+      "vc": 46,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 235,
+      "xy": [
+        22,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 6,
+      "vc": 38,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 236,
+      "xy": [
+        22,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 5,
+      "vc": 32,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 237,
+      "xy": [
+        22,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2,
+      "vc": 7,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 238,
+      "xy": [
+        22,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2,
+      "vc": 6,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 239,
+      "xy": [
+        22,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "nodes": 2,
+      "vc": 7,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 240,
+      "xy": [
+        22,
+        22
+      ],
+      "status": "PRUNED",
+      "nodes": 0,
+      "vc": 0,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 241,
+      "xy": [
+        23,
+        1
+      ],
+      "status": "PRUNED",
+      "nodes": 0,
+      "vc": 0,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 242,
+      "xy": [
+        23,
+        3
+      ],
+      "status": "PRUNED",
+      "nodes": 0,
+      "vc": 0,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 243,
+      "xy": [
+        23,
+        5
+      ],
+      "status": "PRUNED",
+      "nodes": 0,
+      "vc": 0,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 244,
+      "xy": [
+        23,
+        7
+      ],
+      "status": "PRUNED",
+      "nodes": 0,
+      "vc": 0,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 245,
+      "xy": [
+        23,
+        11
+      ],
+      "status": "PRUNED",
+      "nodes": 0,
+      "vc": 0,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 246,
+      "xy": [
+        23,
+        15
+      ],
+      "status": "PRUNED",
+      "nodes": 0,
+      "vc": 0,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 247,
+      "xy": [
+        23,
+        17
+      ],
+      "status": "PRUNED",
+      "nodes": 0,
+      "vc": 0,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 248,
+      "xy": [
+        23,
+        19
+      ],
+      "status": "PRUNED",
+      "nodes": 0,
+      "vc": 0,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 249,
+      "xy": [
+        23,
+        21
+      ],
+      "status": "PRUNED",
+      "nodes": 0,
+      "vc": 0,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    },
+    {
+      "i": 250,
+      "xy": [
+        23,
+        23
+      ],
+      "status": "PRUNED",
+      "nodes": 0,
+      "vc": 0,
+      "cache_hits": 0,
+      "packing_prunes": 0,
+      "forced_added": 0
+    }
+  ]
+}
