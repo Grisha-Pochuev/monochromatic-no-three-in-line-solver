@@ -74,3 +74,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Replay archive](2026-12-19-astra-team-r05-singleton-y4-tags/README.md) · [report](2026-12-19-astra-team-r05-singleton-y4-tags/REPORT.md) · [exact frontier](2026-12-19-astra-team-r05-singleton-y4-tags/FRONTIER.json).
 - Exact residue tags and verified DRAT close (6,2106) and (6,2142) in profile #187. Three tags were excluded by integer certificates and four by the checked proofs. The total is 10/24; the earlier timed-out combined formula still serves only as a diagnostic.
 - Continue from the 14 open moment nodes without touching R03–R05. The 62 open profiles at y=4 and the full-board interval 36–37 have not changed.
+
+## 2026-12-19 · Astra singleton R06 · weighted bounds for y=4
+
+- [Replay archive](2026-12-19-astra-team-r06-singleton-y4-weighted/README.md) · [report](2026-12-19-astra-team-r06-singleton-y4-weighted/REPORT.md) · [frontier](2026-12-19-astra-team-r06-singleton-y4-weighted/FRONTIER.json).
+- Weighted integer envelopes and independently checked gated DRAT exclude (4,2116) and (4,2128) in profile #187. The cover is 12/24; the profile is not closed. The 62-profile y=4 frontier and whole-board interval 36–37 are unchanged.
+- Follow the pinned residual ranking for the 12 remaining nodes; keep timed-out branches open and do not modify R03–R06.
