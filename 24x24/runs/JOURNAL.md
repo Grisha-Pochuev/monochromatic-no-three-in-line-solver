@@ -90,3 +90,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 
 - [Proof and replay](2026-12-20-astra-no-corner-r09-independent/REPORT.md) · [exact ledger](2026-12-20-astra-no-corner-r09-independent/independent-ledger.json).
 - One explicitly named diagonal pair in the no-corner all-two case was independently excluded by exact geometric residue branches and 30 verified integer dual leaves. The candidate list selected the pair, but no external blacklist or historic exclusion is used in its proof. This does not establish a total residual count or alter the 36–37 bound.
+
+## 2026-12-20 · R10 · independent no-corner proof
+
+- [Report and replay](2026-12-20-astra-no-corner-r10-independent/REPORT.md) · [exact five profiles](2026-12-20-astra-no-corner-r10-independent/ROOTS.json).
+- Five more complete diagonal pairs in the no-corner all-two case are independently excluded, with exact residue splits and integer dual witnesses. The candidate list is not a premise of the proofs. This is distinct from the previous single-profile certificate and not a global residual count.
+- Whole-board maximum remains 36–37. Retain the explicitly proved profile list; the legacy frontier without its proof bytes is not a certified exclusion.
