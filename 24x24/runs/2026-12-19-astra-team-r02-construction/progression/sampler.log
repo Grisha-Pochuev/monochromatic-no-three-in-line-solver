@@ -1,0 +1,18 @@
+SAMPLE START 4 blocked profile orbits 299 line constraints seed 20261324
+sampler.pool.1.txt bad triples 17 active lines 303 total distinct profiles 5
+sampler.pool.2.txt bad triples 25 active lines 307 total distinct profiles 6
+sampler.pool.3.txt bad triples 33 active lines 311 total distinct profiles 7
+sampler.pool.4.txt bad triples 22 active lines 315 total distinct profiles 8
+sampler.pool.5.txt bad triples 27 active lines 319 total distinct profiles 9
+sampler.pool.6.txt bad triples 23 active lines 323 total distinct profiles 10
+sampler.pool.7.txt bad triples 26 active lines 327 total distinct profiles 11
+sampler.pool.8.txt bad triples 33 active lines 331 total distinct profiles 12
+sampler.pool.9.txt bad triples 47 active lines 335 total distinct profiles 13
+sampler.pool.10.txt bad triples 36 active lines 339 total distinct profiles 14
+sampler.pool.11.txt bad triples 31 active lines 343 total distinct profiles 15
+sampler.pool.12.txt bad triples 31 active lines 347 total distinct profiles 16
+sampler.pool.13.txt bad triples 20 active lines 351 total distinct profiles 17
+sampler.pool.14.txt bad triples 20 active lines 355 total distinct profiles 18
+sampler.pool.15.txt bad triples 30 active lines 359 total distinct profiles 19
+UNKNOWN:timeout after 360.0 models 15
+SAMPLE END 15 new profiles; no complete valid 37 in this restricted sampling run

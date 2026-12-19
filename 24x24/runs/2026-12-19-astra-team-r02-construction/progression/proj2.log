@@ -1,0 +1,50 @@
+all four-direction 4-exchanges loaded 2420
+compound four-direction 6-exchanges loaded 114418
+NEW minimum triples 118 moves 0 cycle 1
+NEW minimum triples 105 moves 1 cycle 1
+NEW minimum triples 92 moves 2 cycle 1
+NEW minimum triples 76 moves 3 cycle 1
+NEW minimum triples 70 moves 4 cycle 1
+NEW minimum triples 62 moves 5 cycle 1
+NEW minimum triples 58 moves 6 cycle 1
+NEW minimum triples 52 moves 7 cycle 1
+NEW minimum triples 51 moves 8 cycle 1
+NEW minimum triples 42 moves 9 cycle 1
+NEW minimum triples 38 moves 10 cycle 1
+NEW minimum triples 36 moves 11 cycle 1
+NEW minimum triples 35 moves 13 cycle 1
+NEW minimum triples 33 moves 14 cycle 1
+NEW minimum triples 32 moves 15 cycle 1
+NEW minimum triples 27 moves 16 cycle 1
+NEW minimum triples 26 moves 20 cycle 1
+NEW minimum triples 22 moves 21 cycle 1
+NEW minimum triples 20 moves 23 cycle 1
+NEW minimum triples 19 moves 24 cycle 1
+NEW minimum triples 18 moves 35 cycle 1
+NEW minimum triples 17 moves 36 cycle 1
+NEW minimum triples 14 moves 51 cycle 1
+NEW minimum triples 13 moves 53 cycle 1
+NEW minimum triples 12 moves 54 cycle 1
+NEW minimum triples 11 moves 152 cycle 1
+NEW minimum triples 10 moves 153 cycle 1
+NEW minimum triples 9 moves 4162 cycle 1
+NEW minimum triples 8 moves 9943 cycle 1
+NEW minimum triples 7 moves 10478 cycle 1
+NEW minimum triples 6 moves 65063 cycle 4
+NEW minimum triples 5 moves 127603 cycle 6
+NEW minimum triples 4 moves 130501 cycle 7
+NEW four-direction candidate triples 18 moves 151792
+NEW four-direction candidate triples 12 moves 291195
+NEW minimum triples 2 moves 1129106 cycle 57
+NEW four-direction candidate triples 8 moves 2695267
+progress seconds 60.011 moves 5602304 cycle 268 best 2 36-bank 5 repair-attempted 12 repair-tree-nodes 10 repair-trees-exhausted 10 repair-trees-capped 0 repair-max-eligible 46 trade-calls 891 trade-feasible 99 trade-accepted 2 trade-improving 2 compound-calls 1131 compound-feasible 169 compound-accepted 1
+progress seconds 120.019 moves 11090944 cycle 530 best 2 36-bank 5 repair-attempted 20 repair-tree-nodes 18 repair-trees-exhausted 16 repair-trees-capped 0 repair-max-eligible 47 trade-calls 1772 trade-feasible 218 trade-accepted 3 trade-improving 3 compound-calls 2234 compound-feasible 327 compound-accepted 1
+progress seconds 180.028 moves 16824320 cycle 809 best 2 36-bank 5 repair-attempted 37 repair-tree-nodes 33 repair-trees-exhausted 27 repair-trees-capped 0 repair-max-eligible 47 trade-calls 2701 trade-feasible 345 trade-accepted 5 trade-improving 4 compound-calls 3389 compound-feasible 489 compound-accepted 4
+progress seconds 240.033 moves 22782976 cycle 1095 best 2 36-bank 5 repair-attempted 51 repair-tree-nodes 44 repair-trees-exhausted 38 repair-trees-capped 0 repair-max-eligible 47 trade-calls 3607 trade-feasible 477 trade-accepted 9 trade-improving 7 compound-calls 4566 compound-feasible 659 compound-accepted 6
+progress seconds 300.037 moves 28649472 cycle 1369 best 2 36-bank 5 repair-attempted 60 repair-tree-nodes 50 repair-trees-exhausted 44 repair-trees-capped 0 repair-max-eligible 47 trade-calls 4522 trade-feasible 609 trade-accepted 9 trade-improving 7 compound-calls 5729 compound-feasible 826 compound-accepted 6
+progress seconds 360.047 moves 34367488 cycle 1641 best 2 36-bank 5 repair-attempted 68 repair-tree-nodes 57 repair-trees-exhausted 51 repair-trees-capped 0 repair-max-eligible 47 trade-calls 5443 trade-feasible 758 trade-accepted 13 trade-improving 10 compound-calls 6840 compound-feasible 1002 compound-accepted 8
+progress seconds 420.047 moves 40013824 cycle 1912 best 2 36-bank 5 repair-attempted 78 repair-tree-nodes 65 repair-trees-exhausted 59 repair-trees-capped 0 repair-max-eligible 58 trade-calls 6281 trade-feasible 869 trade-accepted 17 trade-improving 12 compound-calls 7912 compound-feasible 1169 compound-accepted 8
+progress seconds 480.054 moves 45921280 cycle 2198 best 2 36-bank 5 repair-attempted 88 repair-tree-nodes 77 repair-trees-exhausted 69 repair-trees-capped 0 repair-max-eligible 58 trade-calls 7242 trade-feasible 994 trade-accepted 17 trade-improving 12 compound-calls 9040 compound-feasible 1330 compound-accepted 10
+progress seconds 540.059 moves 51616768 cycle 2471 best 2 36-bank 5 repair-attempted 99 repair-tree-nodes 89 repair-trees-exhausted 77 repair-trees-capped 0 repair-max-eligible 58 trade-calls 8115 trade-feasible 1123 trade-accepted 23 trade-improving 17 compound-calls 10165 compound-feasible 1490 compound-accepted 11
+progress seconds 600.06 moves 57404416 cycle 2752 best 2 36-bank 5 repair-attempted 109 repair-tree-nodes 100 repair-trees-exhausted 86 repair-trees-capped 0 repair-max-eligible 58 trade-calls 9044 trade-feasible 1231 trade-accepted 26 trade-improving 18 compound-calls 11254 compound-feasible 1621 compound-accepted 12
+END moves 63021056 best 2 36-bank 5 repair-attempted 123 repair-tree-nodes 110 repair-trees-exhausted 96 repair-trees-capped 0 repair-max-eligible 58 trade-calls 9977 trade-feasible 1356 trade-accepted 27 trade-improving 18 compound-calls 12377 compound-feasible 1785 compound-accepted 13

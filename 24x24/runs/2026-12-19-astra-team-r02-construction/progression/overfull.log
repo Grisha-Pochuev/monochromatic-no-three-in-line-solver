@@ -1,0 +1,41 @@
+all four-direction 4-exchanges loaded 2420
+compound four-direction 6-exchanges loaded 114418
+COMPOUND-COMPONENT 1 status UNKNOWN reached 984 visited 600 best 5 directed-edges 2918 hist 5:1 12:1 15:1 16:1 18:4 19:14 20:9 21:13 22:16 23:13 24:25 25:25 26:36 27:37 28:35 29:53 30:46 31:33 32:30 33:31 34:25 35:22 36:17 37:11 38:14 39:12 40:11 41:12 42:8 43:10 44:6 45:4 46:6 47:2 48:5 49:3 50:2 52:2 53:2 54:1 60:1
+COMPOUND-COMPONENT 2 status EXHAUSTED reached 7 visited 7 best 8 directed-edges 18 hist 8:1 12:1 14:1 16:1 17:1 19:1 23:1
+NEW overfull triple count 90 moves 0 cycle 1
+NEW overfull triple count 85 moves 1 cycle 1
+NEW overfull triple count 76 moves 2 cycle 1
+NEW overfull triple count 70 moves 3 cycle 1
+NEW overfull triple count 65 moves 4 cycle 1
+NEW overfull triple count 64 moves 5 cycle 1
+NEW overfull triple count 60 moves 6 cycle 1
+NEW overfull triple count 56 moves 7 cycle 1
+NEW overfull triple count 44 moves 8 cycle 1
+NEW overfull triple count 40 moves 9 cycle 1
+NEW overfull triple count 37 moves 10 cycle 1
+NEW overfull triple count 36 moves 11 cycle 1
+NEW overfull triple count 30 moves 14 cycle 1
+NEW overfull triple count 28 moves 16 cycle 1
+NEW overfull triple count 27 moves 17 cycle 1
+NEW overfull triple count 25 moves 18 cycle 1
+NEW overfull triple count 24 moves 19 cycle 1
+NEW overfull triple count 22 moves 20 cycle 1
+NEW overfull triple count 21 moves 22 cycle 1
+NEW overfull triple count 20 moves 23 cycle 1
+NEW overfull triple count 18 moves 24 cycle 1
+NEW overfull triple count 16 moves 25 cycle 1
+NEW overfull triple count 15 moves 27 cycle 1
+NEW overfull triple count 14 moves 41 cycle 1
+NEW overfull triple count 13 moves 124 cycle 1
+NEW overfull triple count 12 moves 125 cycle 1
+NEW overfull triple count 11 moves 144 cycle 1
+NEW overfull triple count 10 moves 2667 cycle 1
+NEW overfull triple count 9 moves 4198 cycle 1
+NEW overfull triple count 7 moves 63075 cycle 4
+NEW overfull triple count 6 moves 154426 cycle 8
+NEW overfull triple count 4 moves 248726 cycle 13
+progress seconds 60.0082 moves 5387264 cycle 262 best 4 36-bank 4 repair-attempted 169 repair-tree-nodes 11879 repair-trees-exhausted 161 repair-trees-capped 6 repair-max-eligible 144 trade-calls 78 trade-feasible 12 trade-accepted 0 trade-improving 0 compound-calls 0 compound-feasible 0 compound-accepted 0
+progress seconds 120.012 moves 10830848 cycle 516 best 4 36-bank 4 repair-attempted 329 repair-tree-nodes 18214 repair-trees-exhausted 320 repair-trees-capped 6 repair-max-eligible 144 trade-calls 163 trade-feasible 24 trade-accepted 0 trade-improving 0 compound-calls 0 compound-feasible 0 compound-accepted 0
+progress seconds 180.018 moves 16350208 cycle 783 best 4 36-bank 4 repair-attempted 502 repair-tree-nodes 32870 repair-trees-exhausted 483 repair-trees-capped 13 repair-max-eligible 145 trade-calls 251 trade-feasible 39 trade-accepted 0 trade-improving 0 compound-calls 0 compound-feasible 0 compound-accepted 0
+progress seconds 240.018 moves 21468160 cycle 1028 best 4 36-bank 4 repair-attempted 658 repair-tree-nodes 39334 repair-trees-exhausted 631 repair-trees-capped 17 repair-max-eligible 152 trade-calls 341 trade-feasible 47 trade-accepted 0 trade-improving 0 compound-calls 0 compound-feasible 0 compound-accepted 0
+END moves 26919936 best 4 36-bank 5 repair-attempted 845 repair-tree-nodes 49909 repair-trees-exhausted 807 repair-trees-capped 22 repair-max-eligible 152 trade-calls 425 trade-feasible 60 trade-accepted 0 trade-improving 0 compound-calls 0 compound-feasible 0 compound-accepted 0

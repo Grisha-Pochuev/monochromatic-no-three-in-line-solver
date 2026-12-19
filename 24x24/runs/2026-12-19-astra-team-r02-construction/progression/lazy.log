@@ -1,0 +1,7 @@
+{"seed": 20261224, "active": 91, "prior_models": 0, "prior_best": 7771}
+new best 24 models 1 active 91
+models 10 active 325 best 24
+new best 23 models 12 active 345
+new best 19 models 15 active 411
+UNKNOWN:timeout active 430 after 660 models 15
+END 15 models 430 active lines 19 best exact triple count

@@ -1,0 +1,26 @@
+CANDIDATES 15
+progression/sampler.pool.1.txt bad 17 EXHAUSTED nodes 1433543 leaves 931663 forced 3620677 seconds 2.6884
+PB True {"seed": 20261301, "active": 3519, "prior_models": 0, "prior_best": 7771} | UNSAT active 3519 after 6 models 0 | END 0 models 3519 active lines 7771 best exact triple count
+progression/sampler.pool.13.txt bad 20 EXHAUSTED nodes 1076591 leaves 681640 forced 2997632 seconds 2.65196
+PB True {"seed": 20261302, "active": 3519, "prior_models": 0, "prior_best": 7771} | UNSAT active 3519 after 9 models 0 | END 0 models 3519 active lines 7771 best exact triple count
+progression/sampler.pool.14.txt bad 20 EXHAUSTED nodes 643324 leaves 420726 forced 1899784 seconds 1.38228
+PB True {"seed": 20261303, "active": 3519, "prior_models": 0, "prior_best": 7771} | UNSAT active 3519 after 2 models 0 | END 0 models 3519 active lines 7771 best exact triple count
+progression/sampler.pool.4.txt bad 22 EXHAUSTED nodes 96812 leaves 60484 forced 260644 seconds 0.154365
+PB True {"seed": 20261304, "active": 3519, "prior_models": 0, "prior_best": 7771} | UNSAT active 3519 after 2 models 0 | END 0 models 3519 active lines 7771 best exact triple count
+progression/sampler.pool.6.txt bad 23 EXHAUSTED nodes 1403671 leaves 917754 forced 3594376 seconds 2.48751
+PB True {"seed": 20261305, "active": 3519, "prior_models": 0, "prior_best": 7771} | UNSAT active 3519 after 15 models 0 | END 0 models 3519 active lines 7771 best exact triple count
+progression/sampler.pool.2.txt bad 25 EXHAUSTED nodes 1144623 leaves 726613 forced 3071322 seconds 2.11903
+PB True {"seed": 20261306, "active": 3519, "prior_models": 0, "prior_best": 7771} | UNSAT active 3519 after 8 models 0 | END 0 models 3519 active lines 7771 best exact triple count
+progression/sampler.pool.7.txt bad 26 EXHAUSTED nodes 541956 leaves 346057 forced 1399962 seconds 1.12278
+PB True {"seed": 20261307, "active": 3519, "prior_models": 0, "prior_best": 7771} | UNSAT active 3519 after 4 models 0 | END 0 models 3519 active lines 7771 best exact triple count
+progression/sampler.pool.5.txt bad 27 EXHAUSTED nodes 1046633 leaves 668498 forced 2463487 seconds 1.90191
+PB True {"seed": 20261308, "active": 3519, "prior_models": 0, "prior_best": 7771} | UNSAT active 3519 after 11 models 0 | END 0 models 3519 active lines 7771 best exact triple count
+progression/sampler.pool.15.txt bad 30 EXHAUSTED nodes 742029 leaves 480482 forced 1877644 seconds 1.17983
+PB True {"seed": 20261309, "active": 3519, "prior_models": 0, "prior_best": 7771} | UNSAT active 3519 after 7 models 0 | END 0 models 3519 active lines 7771 best exact triple count
+progression/sampler.pool.11.txt bad 31 EXHAUSTED nodes 520425 leaves 333520 forced 1293903 seconds 0.898629
+PB True {"seed": 20261310, "active": 3519, "prior_models": 0, "prior_best": 7771} | UNSAT active 3519 after 3 models 0 | END 0 models 3519 active lines 7771 best exact triple count
+progression/sampler.pool.12.txt bad 31 EXHAUSTED nodes 1257520 leaves 805223 forced 3372234 seconds 2.09155
+progression/sampler.pool.3.txt bad 33 EXHAUSTED nodes 1424837 leaves 898116 forced 3806131 seconds 2.48039
+progression/sampler.pool.8.txt bad 33 EXHAUSTED nodes 1510489 leaves 952849 forced 4169541 seconds 2.73562
+progression/sampler.pool.10.txt bad 36 EXHAUSTED nodes 182735 leaves 115135 forced 470127 seconds 0.337146
+SCOUT END 14 unique profiles; 10 cross-checks started

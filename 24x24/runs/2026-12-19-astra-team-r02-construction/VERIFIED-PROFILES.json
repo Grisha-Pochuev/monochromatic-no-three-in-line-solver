@@ -1,0 +1,811 @@
+{
+  "profile_count": 19,
+  "global_interval": [
+    36,
+    37
+  ],
+  "confirmed_valid_37": false,
+  "total_native_nodes": 20043196,
+  "total_native_leaves": 12891047,
+  "total_pb_reported_seconds": 168,
+  "records": [
+    {
+      "input": "progression/proj.profile.txt",
+      "input_sha256": "296a5511300411cb3b8a5b1a77ff7a6714846141774eba8ac64ccd4031da8751",
+      "canonical_profile": [
+        "212221220121011122222222",
+        "222221122101122011222222",
+        "000222222222222222222100",
+        "00122222222222222222200"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 5,
+      "literal_edges": [
+        [
+          10,
+          12
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 4808640,
+      "method": "initial exact fibres",
+      "native_nodes": 2023206,
+      "native_leaves": 1319818,
+      "native_seconds": 3.65314,
+      "native_log": "progression/fibre1.native.log",
+      "native_log_sha256": "5ff50bc5b9ca10a6ca7111d126c594b487d03e848cb1237f0cbc60194a550a3a",
+      "pb_seconds": 17,
+      "pb_log": "progression/fibre1.log",
+      "pb_log_sha256": "ee38c0ab63b7e19b3c04a34dc95f409d785a9e063422af7239444fd67b3c6bd9"
+    },
+    {
+      "input": "progression/proj2.profile.txt",
+      "input_sha256": "fc565bc65b55e480c003a21024955e078ed642b1d2bdf8b58e42a50a22c880fb",
+      "canonical_profile": [
+        "222122122111102201222222",
+        "222211121111112022222222",
+        "000222222222222222222100",
+        "00222222222222222222100"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 8,
+      "literal_edges": [
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          9,
+          15
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 3598366,
+      "method": "initial exact fibres",
+      "native_nodes": 1909483,
+      "native_leaves": 1238367,
+      "native_seconds": 3.31785,
+      "native_log": "progression/fibre2.native.log",
+      "native_log_sha256": "214552f5c60013a3be6ccf010a2a3b7db52e130e528e5b4cc067af21ed6d34a5",
+      "pb_seconds": 15,
+      "pb_log": "progression/fibre2.log",
+      "pb_log_sha256": "d772264a55f6aa3f8b1f8b29a44c8c505918f32975ea8bdb498a0f905be80c9f"
+    },
+    {
+      "input": "progression/lazy/best-trial.txt",
+      "input_sha256": "c782375bbad9820f43ea36461c616a663e987f9f8e69ffe373a4202d5c82c18a",
+      "canonical_profile": [
+        "222221212201011112222222",
+        "222222221111111101222222",
+        "001222222222222222212010",
+        "00212222222222222222200"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 19,
+      "literal_edges": [
+        [
+          4,
+          8
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          7,
+          21
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 1066681,
+      "method": "initial exact fibres",
+      "native_nodes": 2602959,
+      "native_leaves": 1682368,
+      "native_seconds": 4.26685,
+      "native_log": "progression/fibre3.native.log",
+      "native_log_sha256": "dc72ed7250cfeae3906ba005fde82c3404ef19f0a06063b4dd9958b7a02e8c6a",
+      "pb_seconds": 27,
+      "pb_log": "progression/fibre3.log",
+      "pb_log_sha256": "25b13a21acb24be741c1fe038853d7a1751488462bef3a932c76268d33775e8e"
+    },
+    {
+      "input": "progression/scout.pool.3.txt",
+      "input_sha256": "56b8fd7496b313ea198ecb2fda43213c94335f53eff0e03ae94e057d414dc715",
+      "canonical_profile": [
+        "222221120002112222122222",
+        "222222012221010112222222",
+        "001122222222222222222010",
+        "00122222222222222222200"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 11,
+      "literal_edges": [
+        [
+          2,
+          10
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          5,
+          9
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 583101,
+      "method": "scout fixed fibre",
+      "native_nodes": 292887,
+      "native_leaves": 189599,
+      "native_seconds": 0.611175,
+      "native_log": "progression/scout-fibres/scout-candidate-3.native.log",
+      "native_log_sha256": "41f8246575a9aff6187a0c89c3f51179899b2ce1c0056a0927c4aa5a1b8af01a",
+      "pb_seconds": 2,
+      "pb_log": "progression/scout-fibres/scout-candidate-3.pb.log",
+      "pb_log_sha256": "29a421cc761619ed926dfc77a2553d89200945c6cd1b4b70e6eb51626a7489c2"
+    },
+    {
+      "input": "progression/sampler.pool.1.txt",
+      "input_sha256": "98dc0a7542f0b4594fefd59bf2c89f6f12fa2202d4403b0ba894904f2a784b76",
+      "canonical_profile": [
+        "222202202110121222122222",
+        "222222201210121102222222",
+        "000222222222222222222100",
+        "00122222222222222222110"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 17,
+      "literal_edges": [
+        [
+          8,
+          20
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          9,
+          13
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 3259884,
+      "method": "explicitly diverse sampler fixed fibre",
+      "native_nodes": 1433543,
+      "native_leaves": 931663,
+      "native_seconds": 2.6884,
+      "native_log": "progression/scout-fibres/sampler-candidate-1.native.log",
+      "native_log_sha256": "3dab73126223a9a2cedb2c66a5cb3de3c965dd28171d05c3f5dea1bbd93b214d",
+      "pb_seconds": 6,
+      "pb_log": "progression/scout-fibres/sampler-candidate-1.pb.log",
+      "pb_log_sha256": "ce65bd26be841bdc5f7975d107ba3a81c92fb8cfc5c005fe459c1493c2320c33"
+    },
+    {
+      "input": "progression/sampler.pool.13.txt",
+      "input_sha256": "711b9f82f4699862c1b069789c84392618a0d3516669e296504ab3c7ceee8abe",
+      "canonical_profile": [
+        "222211021212102112222222",
+        "222222211200012202222222",
+        "000222222222222222222100",
+        "00212222222222222222110"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 20,
+      "literal_edges": [
+        [
+          6,
+          14
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          5,
+          17
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 3798489,
+      "method": "explicitly diverse sampler fixed fibre",
+      "native_nodes": 1076591,
+      "native_leaves": 681640,
+      "native_seconds": 2.65196,
+      "native_log": "progression/scout-fibres/sampler-candidate-13.native.log",
+      "native_log_sha256": "e1aaa1aadfe341588934237264314aed276069ac2114f50696cb5a02e1d8da66",
+      "pb_seconds": 9,
+      "pb_log": "progression/scout-fibres/sampler-candidate-13.pb.log",
+      "pb_log_sha256": "03b890b69ec06d380eb0a43ed157e4692332c24f82d37804c882a1680359716a"
+    },
+    {
+      "input": "progression/sampler.pool.14.txt",
+      "input_sha256": "04a6473f0398278851c7c12173d489535f0e6c1923cf78f6059dae0fb86110ea",
+      "canonical_profile": [
+        "222211021122200122222222",
+        "222222121100222002222222",
+        "000222222222222222222100",
+        "00122222222222222222110"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 20,
+      "literal_edges": [
+        [
+          8,
+          14
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          17,
+          19
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 1781204,
+      "method": "explicitly diverse sampler fixed fibre",
+      "native_nodes": 643324,
+      "native_leaves": 420726,
+      "native_seconds": 1.38228,
+      "native_log": "progression/scout-fibres/sampler-candidate-14.native.log",
+      "native_log_sha256": "5c8b4bca7091794d7496cd5fd98aab8788d74ce20562da59d7760e82429d9734",
+      "pb_seconds": 2,
+      "pb_log": "progression/scout-fibres/sampler-candidate-14.pb.log",
+      "pb_log_sha256": "3484f6a44e0b5bfc774c9fb79b348429fdbdc79bce3a86382bde149249051c80"
+    },
+    {
+      "input": "progression/sampler.pool.4.txt",
+      "input_sha256": "014d3ef5a2ba906bddc4fffa0551c4071d16f8bb4c821c502947845916c0d350",
+      "canonical_profile": [
+        "222121112210112022222222",
+        "222222101220122020222222",
+        "000222222222222222222100",
+        "00122222222222222222200"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 22,
+      "literal_edges": [
+        [
+          14,
+          18
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 3783821,
+      "method": "explicitly diverse sampler fixed fibre",
+      "native_nodes": 96812,
+      "native_leaves": 60484,
+      "native_seconds": 0.154365,
+      "native_log": "progression/scout-fibres/sampler-candidate-4.native.log",
+      "native_log_sha256": "82450cf184488e43f554ebf61217e756bec2f9b29bffd14e7185efcb9190ee3e",
+      "pb_seconds": 2,
+      "pb_log": "progression/scout-fibres/sampler-candidate-4.pb.log",
+      "pb_log_sha256": "89ab020ef7f277f97027f0736dc75f6312094b7e07e9da7d97cf136387c3bb65"
+    },
+    {
+      "input": "progression/sampler.pool.6.txt",
+      "input_sha256": "4b21b0bf4fb9c2dcd983ea423ad74de03e37ccadf493a3015104b47bc3ed1692",
+      "canonical_profile": [
+        "222211201212011212222222",
+        "222212221210100212222222",
+        "000222222222222222222100",
+        "00212222222222222222110"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 23,
+      "literal_edges": [
+        [
+          6,
+          14
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          11,
+          13
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 1934223,
+      "method": "explicitly diverse sampler fixed fibre",
+      "native_nodes": 1403671,
+      "native_leaves": 917754,
+      "native_seconds": 2.48751,
+      "native_log": "progression/scout-fibres/sampler-candidate-6.native.log",
+      "native_log_sha256": "7d1af61dfe60cf08db0c368757aff9b7a125fad10d09b4789e7b00a85967f68e",
+      "pb_seconds": 15,
+      "pb_log": "progression/scout-fibres/sampler-candidate-6.pb.log",
+      "pb_log_sha256": "5f2b938390c1f0321e0293cba97ed0c819c93567a4a8690cbbcdf974c6ddfca5"
+    },
+    {
+      "input": "progression/sampler.pool.2.txt",
+      "input_sha256": "ee1083729d4dcdcc40ce67e32b99526795f309e57088b603ff91fc76ae2f0497",
+      "canonical_profile": [
+        "222112211210111122222222",
+        "222222201100222221022222",
+        "000222222222222222222100",
+        "00122222222222222222200"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 25,
+      "literal_edges": [
+        [
+          10,
+          18
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 4642425,
+      "method": "explicitly diverse sampler fixed fibre",
+      "native_nodes": 1144623,
+      "native_leaves": 726613,
+      "native_seconds": 2.11903,
+      "native_log": "progression/scout-fibres/sampler-candidate-2.native.log",
+      "native_log_sha256": "f11d0f0fd05de31fe064190d716a94202ff6827f58142f3cf07e798000fc9569",
+      "pb_seconds": 8,
+      "pb_log": "progression/scout-fibres/sampler-candidate-2.pb.log",
+      "pb_log_sha256": "848ccdc5898d97f2a8d14b9b26381f56dcbe8a94613e771715677d8e0e4d80b6"
+    },
+    {
+      "input": "progression/sampler.pool.7.txt",
+      "input_sha256": "e619102a7dc8331d9099d177e566b8b4b7da3f91dbbbff32541f3b57d5c922d5",
+      "canonical_profile": [
+        "222220021212111022222222",
+        "222221220111211102222222",
+        "000222222222222222222100",
+        "00212222222222222222200"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 26,
+      "literal_edges": [
+        [
+          6,
+          14
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          11,
+          13
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 3431584,
+      "method": "explicitly diverse sampler fixed fibre",
+      "native_nodes": 541956,
+      "native_leaves": 346057,
+      "native_seconds": 1.12278,
+      "native_log": "progression/scout-fibres/sampler-candidate-7.native.log",
+      "native_log_sha256": "54a734c0a4a265dd3cc450ac7a6419ffcb6a97b7cd6c4cadb5e93d419769e362",
+      "pb_seconds": 4,
+      "pb_log": "progression/scout-fibres/sampler-candidate-7.pb.log",
+      "pb_log_sha256": "ff65a47a75d7668c8926d4bcb590f659a32804d8aba7af4232d44325115a1352"
+    },
+    {
+      "input": "progression/sampler.pool.5.txt",
+      "input_sha256": "a63c4009d03fb4d34af0fe6abe06220d112d3e74dff18ebf90ad79fc008425f9",
+      "canonical_profile": [
+        "222210222111011122222222",
+        "222212221200202012222222",
+        "001122222222222222222100",
+        "00212222222222222222200"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 27,
+      "literal_edges": [
+        [
+          6,
+          12
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          5,
+          15
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 2424204,
+      "method": "explicitly diverse sampler fixed fibre",
+      "native_nodes": 1046633,
+      "native_leaves": 668498,
+      "native_seconds": 1.90191,
+      "native_log": "progression/scout-fibres/sampler-candidate-5.native.log",
+      "native_log_sha256": "706a5f28fed9152cd4ec214c71dd01c8775172525fd11f9a94f681565243ccfd",
+      "pb_seconds": 11,
+      "pb_log": "progression/scout-fibres/sampler-candidate-5.pb.log",
+      "pb_log_sha256": "0c7bf4cb02025e50b300c90039c2f93e68dcd0769044d060377cc08bc2e6a2d1"
+    },
+    {
+      "input": "progression/sampler.pool.15.txt",
+      "input_sha256": "2c8b2e9ec81c6ee343746c30a428670d37c6cf4c58056ebdbae6f092d068fd46",
+      "canonical_profile": [
+        "222221012200122112222222",
+        "222222021201202121122222",
+        "001122222222222222222100",
+        "00122222222222222222200"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 30,
+      "literal_edges": [
+        [
+          12,
+          14
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          13,
+          15
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 2745896,
+      "method": "explicitly diverse sampler fixed fibre",
+      "native_nodes": 742029,
+      "native_leaves": 480482,
+      "native_seconds": 1.17983,
+      "native_log": "progression/scout-fibres/sampler-candidate-15.native.log",
+      "native_log_sha256": "719750e179b93a128c715dfac59a8aaf509e1a33e8eace8cd6671e48101f268e",
+      "pb_seconds": 7,
+      "pb_log": "progression/scout-fibres/sampler-candidate-15.pb.log",
+      "pb_log_sha256": "fa62152758dc2ea30fe0c7aad2cbd92ee899876c0fe6cebf951501d0b2ea73f1"
+    },
+    {
+      "input": "progression/sampler.pool.11.txt",
+      "input_sha256": "01fed91f143c34035ddcc5740eb41f6dae7eedf07677f1218683981fe511dace",
+      "canonical_profile": [
+        "222220221211201201222222",
+        "222222221021121011122222",
+        "001222222222222222222000",
+        "00212222222222222222200"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 31,
+      "literal_edges": [
+        [
+          8,
+          10
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          9,
+          17
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 3783312,
+      "method": "explicitly diverse sampler fixed fibre",
+      "native_nodes": 520425,
+      "native_leaves": 333520,
+      "native_seconds": 0.898629,
+      "native_log": "progression/scout-fibres/sampler-candidate-11.native.log",
+      "native_log_sha256": "83d3c615478c38c3bbf749116eac8a3405d859606c5b535f1f9335b5d39c56e9",
+      "pb_seconds": 3,
+      "pb_log": "progression/scout-fibres/sampler-candidate-11.pb.log",
+      "pb_log_sha256": "5f7ef6d5d89ee7758c237f150d37ab4135fcc6fc60372ac5fe67f6150f4c51a8"
+    },
+    {
+      "input": "progression/sampler.pool.12.txt",
+      "input_sha256": "afbfdf8d7948082b023ccba9c14e43efec3d8dd3dac5727065594519318c3c29",
+      "canonical_profile": [
+        "222212102111210122222222",
+        "222222201111102212122222",
+        "000222222222222222222100",
+        "01112222222222222222200"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 31,
+      "literal_edges": [
+        [
+          6,
+          18
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          5,
+          13
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 3274413,
+      "method": "explicitly diverse sampler fixed fibre",
+      "native_nodes": 1257520,
+      "native_leaves": 805223,
+      "native_seconds": 2.09155,
+      "native_log": "progression/scout-fibres/sampler-candidate-12.native.log",
+      "native_log_sha256": "7ec83e2d4470166a689b35e4d305348c0eb5566eb1c0659ca1cda7c4bd35c763",
+      "pb_seconds": 8,
+      "pb_log": "progression/scout-fibres/sampler-candidate-12.crosscheck.log",
+      "pb_log_sha256": "46b678d8ea304e474053313329b6a4a7fdeee4c466c332d80a3da8861d721735"
+    },
+    {
+      "input": "progression/sampler.pool.3.txt",
+      "input_sha256": "0d66ba17fc58a3ba58390dacd3dba140e105c65c5a507ac08c43f032b7fe58d8",
+      "canonical_profile": [
+        "222121012212111121222222",
+        "222222211011021220222222",
+        "000222222222222222222100",
+        "00122222222222222222200"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 33,
+      "literal_edges": [
+        [
+          8,
+          10
+        ],
+        [
+          13,
+          17
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 2288405,
+      "method": "explicitly diverse sampler fixed fibre",
+      "native_nodes": 1424837,
+      "native_leaves": 898116,
+      "native_seconds": 2.48039,
+      "native_log": "progression/scout-fibres/sampler-candidate-3.native.log",
+      "native_log_sha256": "9c7007f7553ee6ce912ee53a91fd2600b14dbf1a02581e018f50b89bb644a748",
+      "pb_seconds": 7,
+      "pb_log": "progression/scout-fibres/sampler-candidate-3.crosscheck.log",
+      "pb_log_sha256": "5960d6fb0251f540bb8400e034e6ad914d09a3700cab150985dce3f84dc79a5c"
+    },
+    {
+      "input": "progression/sampler.pool.8.txt",
+      "input_sha256": "6112ec7b50f6fa6f26e2d4168e85e42cf0788d17f0ed95603a361a13d27f8c96",
+      "canonical_profile": [
+        "222221001222201112222222",
+        "222222121110201112222222",
+        "001122222222222222222100",
+        "00212222222222222222200"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 33,
+      "literal_edges": [
+        [
+          8,
+          16
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          5,
+          13
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 4584950,
+      "method": "explicitly diverse sampler fixed fibre",
+      "native_nodes": 1510489,
+      "native_leaves": 952849,
+      "native_seconds": 2.73562,
+      "native_log": "progression/scout-fibres/sampler-candidate-8.native.log",
+      "native_log_sha256": "b853f5a26c4736a47c132cd8bcba6eefeb3b142c1393735790f2d66a4b0fcbf7",
+      "pb_seconds": 18,
+      "pb_log": "progression/scout-fibres/sampler-candidate-8.crosscheck.log",
+      "pb_log_sha256": "f0fb7cb736e7da3c128a34fa2afe4c57ffcfb6f87e595a51354298b3a0dbeebc"
+    },
+    {
+      "input": "progression/sampler.pool.10.txt",
+      "input_sha256": "6b0170eb0a9fd6beb50f9a9fa23b1c5c6dfab383edb3a8c13c271f87e14b5eda",
+      "canonical_profile": [
+        "222221101201122122122222",
+        "222222220110011221222222",
+        "001122222222222222221200",
+        "00212222222222222222200"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 36,
+      "literal_edges": [
+        [
+          6,
+          18
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          9,
+          13
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 2602836,
+      "method": "explicitly diverse sampler fixed fibre",
+      "native_nodes": 182735,
+      "native_leaves": 115135,
+      "native_seconds": 0.337146,
+      "native_log": "progression/scout-fibres/sampler-candidate-10.native.log",
+      "native_log_sha256": "d8face8b66ab7b6909d69a9722c3b9d975080525576bcdd6fd90349aae9c3a26",
+      "pb_seconds": 6,
+      "pb_log": "progression/scout-fibres/sampler-candidate-10.crosscheck.log",
+      "pb_log_sha256": "92208a4a730aecbf86414548a012a15b68d7b9dd432f49bfa7d1e2d0c4f22524"
+    },
+    {
+      "input": "progression/sampler.pool.9.txt",
+      "input_sha256": "7ee3701aeca40cc68884b9d1f101c37f549021c9ed8c0910477c4cacd918a3c5",
+      "canonical_profile": [
+        "222220220201200222222222",
+        "222222102112110112222222",
+        "000222222222222222222100",
+        "01202222222222222222200"
+      ],
+      "status": "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT",
+      "scope": "the full fixed four-direction profile only",
+      "input_bad_triples": 47,
+      "literal_edges": [
+        [
+          8,
+          12
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          5,
+          17
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 4115513,
+      "method": "explicitly diverse sampler fixed fibre",
+      "native_nodes": 189473,
+      "native_leaves": 122135,
+      "native_seconds": 0.397162,
+      "native_log": "progression/scout-fibres/sampler-candidate-9.native.log",
+      "native_log_sha256": "10f192d48a586bf20d070ef4f0261e6b603ee4d3cbdb7550de4395b32d22cf13",
+      "pb_seconds": 1,
+      "pb_log": "progression/scout-fibres/sampler-candidate-9.pb.log",
+      "pb_log_sha256": "f851848c5d1bf454a9035183a6b0c563bbd8beaee450c96e3fb4ae2729291640"
+    }
+  ]
+}

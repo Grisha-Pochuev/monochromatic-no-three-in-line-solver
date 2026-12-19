@@ -1,0 +1,5 @@
+progression/sampler.pool.12.txt PB-AGREES {"seed": 20261412, "active": 3519, "prior_models": 0, "prior_best": 7771} | UNSAT active 3519 after 8 models 0 | END 0 models 3519 active lines 7771 best exact triple count | 
+progression/sampler.pool.3.txt PB-AGREES {"seed": 20261413, "active": 3519, "prior_models": 0, "prior_best": 7771} | UNSAT active 3519 after 7 models 0 | END 0 models 3519 active lines 7771 best exact triple count | 
+progression/sampler.pool.8.txt PB-AGREES {"seed": 20261414, "active": 3519, "prior_models": 0, "prior_best": 7771} | UNSAT active 3519 after 18 models 0 | END 0 models 3519 active lines 7771 best exact triple count | 
+progression/sampler.pool.10.txt PB-AGREES {"seed": 20261415, "active": 3519, "prior_models": 0, "prior_best": 7771} | UNSAT active 3519 after 6 models 0 | END 0 models 3519 active lines 7771 best exact triple count | 
+CONFIRM END 16 scout profiles closed by both recorded methods

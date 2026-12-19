@@ -1,0 +1,66 @@
+{
+  "input": "progression/oversize.38near.txt",
+  "input_sha256": "a79d6ed1b1255f4bcbf64798e4e0804322aec0d7adf8138094e814c828df8b96",
+  "distinct_even_cells": 38,
+  "triple_determinants": 8436,
+  "bad_triples": [
+    [
+      [
+        1,
+        9
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        6,
+        14
+      ]
+    ],
+    [
+      [
+        2,
+        18
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        14,
+        6
+      ]
+    ],
+    [
+      [
+        5,
+        23
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        20,
+        8
+      ]
+    ],
+    [
+      [
+        15,
+        13
+      ],
+      [
+        19,
+        17
+      ],
+      [
+        21,
+        19
+      ]
+    ]
+  ],
+  "common_cell_to_all_bad_triples": null,
+  "can_yield_37_by_deleting_one": false
+}

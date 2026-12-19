@@ -1,0 +1,4 @@
+CANDIDATES 3
+progression/scout.pool.3.txt bad 11 EXHAUSTED nodes 292887 leaves 189599 forced 838791 seconds 0.611175
+PB True {"seed": 20261301, "active": 3519, "prior_models": 0, "prior_best": 7771} | UNSAT active 3519 after 2 models 0 | END 0 models 3519 active lines 7771 best exact triple count
+SCOUT END 1 unique profiles; 1 cross-checks started

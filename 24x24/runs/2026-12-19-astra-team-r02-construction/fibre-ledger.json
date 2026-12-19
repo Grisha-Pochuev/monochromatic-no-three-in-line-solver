@@ -1,0 +1,65 @@
+[
+  {
+    "input": "progression/proj.profile.txt",
+    "input_sha256": "296a5511300411cb3b8a5b1a77ff7a6714846141774eba8ac64ccd4031da8751",
+    "canonical_profile": [
+      "212221220121011122222222",
+      "222221122101122011222222",
+      "000222222222222222222100",
+      "00122222222222222222200"
+    ],
+    "nocorner_frame_key": 4808640,
+    "profile_json_sha256": "376d1da7305329c931bede50dbc60344df299d50f8d877dde5f3086e22f053d4",
+    "input_bad_triples": 5,
+    "cover": "all four projection words only",
+    "pb_seconds": 17,
+    "pb_log_sha256": "ee38c0ab63b7e19b3c04a34dc95f409d785a9e063422af7239444fd67b3c6bd9",
+    "native_nodes": 2023206,
+    "native_leaves": 1319818,
+    "native_forced": 5294162,
+    "native_seconds": 3.65314,
+    "native_log_sha256": "5ff50bc5b9ca10a6ca7111d126c594b487d03e848cb1237f0cbc60194a550a3a"
+  },
+  {
+    "input": "progression/proj2.profile.txt",
+    "input_sha256": "fc565bc65b55e480c003a21024955e078ed642b1d2bdf8b58e42a50a22c880fb",
+    "canonical_profile": [
+      "222122122111102201222222",
+      "222211121111112022222222",
+      "000222222222222222222100",
+      "00222222222222222222100"
+    ],
+    "nocorner_frame_key": 3598366,
+    "profile_json_sha256": "903e26d5fc713c5f0251e8209ef9ae91132704e5ed02318f789585f8bdc59fbd",
+    "input_bad_triples": 8,
+    "cover": "all four projection words only",
+    "pb_seconds": 15,
+    "pb_log_sha256": "d772264a55f6aa3f8b1f8b29a44c8c505918f32975ea8bdb498a0f905be80c9f",
+    "native_nodes": 1909483,
+    "native_leaves": 1238367,
+    "native_forced": 4955925,
+    "native_seconds": 3.31785,
+    "native_log_sha256": "214552f5c60013a3be6ccf010a2a3b7db52e130e528e5b4cc067af21ed6d34a5"
+  },
+  {
+    "input": "progression/lazy/best-trial.txt",
+    "input_sha256": "c782375bbad9820f43ea36461c616a663e987f9f8e69ffe373a4202d5c82c18a",
+    "canonical_profile": [
+      "222221212201011112222222",
+      "222222221111111101222222",
+      "001222222222222222212010",
+      "00212222222222222222200"
+    ],
+    "nocorner_frame_key": 1066681,
+    "profile_json_sha256": "b747e44d8b13ed84cc791f50c2cba8634c837fc3c44d54c09e1c4981f346c701",
+    "input_bad_triples": 19,
+    "cover": "all four projection words only",
+    "pb_seconds": 27,
+    "pb_log_sha256": "25b13a21acb24be741c1fe038853d7a1751488462bef3a932c76268d33775e8e",
+    "native_nodes": 2602959,
+    "native_leaves": 1682368,
+    "native_forced": 6299398,
+    "native_seconds": 4.26685,
+    "native_log_sha256": "dc72ed7250cfeae3906ba005fde82c3404ef19f0a06063b4dd9958b7a02e8c6a"
+  }
+]

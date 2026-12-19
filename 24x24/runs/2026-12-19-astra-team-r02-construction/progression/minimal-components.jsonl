@@ -1,0 +1,2 @@
+{"input": "relaxation37-four-directions.txt", "status": "EXHAUSTED", "checked": 4, "reached": 4, "minimum_bad_triples": 24, "histogram": {"24": 1, "27": 1, "28": 1, "31": 1}, "undirected_edges_if_complete": 4, "valid_37": null}
+{"input": "proj.profile.txt", "status": "EXHAUSTED", "checked": 6, "reached": 6, "minimum_bad_triples": 5, "histogram": {"5": 1, "12": 1, "19": 1, "15": 1, "24": 1, "22": 1}, "undirected_edges_if_complete": 5, "valid_37": null}

@@ -1,0 +1,45 @@
+NEW minimum triples 113 moves 0 cycle 1
+NEW minimum triples 103 moves 1 cycle 1
+NEW minimum triples 95 moves 2 cycle 1
+NEW minimum triples 89 moves 3 cycle 1
+NEW minimum triples 79 moves 4 cycle 1
+NEW minimum triples 70 moves 5 cycle 1
+NEW minimum triples 65 moves 6 cycle 1
+NEW minimum triples 61 moves 7 cycle 1
+NEW minimum triples 51 moves 8 cycle 1
+NEW minimum triples 46 moves 9 cycle 1
+NEW minimum triples 37 moves 10 cycle 1
+NEW minimum triples 35 moves 11 cycle 1
+NEW minimum triples 32 moves 12 cycle 1
+NEW minimum triples 30 moves 13 cycle 1
+NEW minimum triples 29 moves 14 cycle 1
+NEW minimum triples 28 moves 15 cycle 1
+NEW minimum triples 26 moves 17 cycle 1
+NEW minimum triples 25 moves 18 cycle 1
+NEW minimum triples 23 moves 19 cycle 1
+NEW minimum triples 21 moves 20 cycle 1
+NEW minimum triples 18 moves 21 cycle 1
+NEW minimum triples 17 moves 22 cycle 1
+NEW minimum triples 16 moves 23 cycle 1
+NEW minimum triples 15 moves 29 cycle 1
+NEW minimum triples 14 moves 32 cycle 1
+NEW minimum triples 13 moves 37 cycle 1
+NEW minimum triples 12 moves 41 cycle 1
+NEW minimum triples 11 moves 45 cycle 1
+NEW minimum triples 9 moves 47 cycle 1
+NEW minimum triples 8 moves 2677 cycle 1
+NEW minimum triples 7 moves 5222 cycle 1
+NEW minimum triples 6 moves 17629 cycle 1
+NEW minimum triples 5 moves 17676 cycle 1
+NEW minimum triples 4 moves 235773 cycle 10
+NEW minimum triples 3 moves 235775 cycle 10
+progress seconds 60.0098 moves 5553152 cycle 261 best 3 36-bank 4 repair-attempted 14 repair-tree-nodes 13 repair-trees-exhausted 11 repair-trees-capped 0 repair-max-eligible 36
+progress seconds 120.01 moves 11005952 cycle 520 best 3 36-bank 4 repair-attempted 31 repair-tree-nodes 27 repair-trees-exhausted 25 repair-trees-capped 0 repair-max-eligible 36
+progress seconds 180.018 moves 16272384 cycle 771 best 3 36-bank 4 repair-attempted 47 repair-tree-nodes 40 repair-trees-exhausted 38 repair-trees-capped 0 repair-max-eligible 40
+progress seconds 240.023 moves 21870592 cycle 1038 best 3 36-bank 4 repair-attempted 62 repair-tree-nodes 51 repair-trees-exhausted 49 repair-trees-capped 0 repair-max-eligible 51
+progress seconds 300.026 moves 27482112 cycle 1312 best 3 36-bank 4 repair-attempted 79 repair-tree-nodes 81 repair-trees-exhausted 63 repair-trees-capped 0 repair-max-eligible 51
+progress seconds 360.028 moves 33353728 cycle 1594 best 3 36-bank 4 repair-attempted 98 repair-tree-nodes 104 repair-trees-exhausted 80 repair-trees-capped 0 repair-max-eligible 54
+progress seconds 420.029 moves 39220224 cycle 1867 best 3 36-bank 4 repair-attempted 114 repair-tree-nodes 117 repair-trees-exhausted 93 repair-trees-capped 0 repair-max-eligible 54
+progress seconds 480.033 moves 45346816 cycle 2159 best 3 36-bank 4 repair-attempted 130 repair-tree-nodes 144 repair-trees-exhausted 104 repair-trees-capped 0 repair-max-eligible 54
+progress seconds 540.049 moves 51109888 cycle 2434 best 3 36-bank 4 repair-attempted 144 repair-tree-nodes 158 repair-trees-exhausted 116 repair-trees-capped 0 repair-max-eligible 54
+END moves 57074688 best 3 36-bank 4 repair-attempted 168 repair-tree-nodes 179 repair-trees-exhausted 135 repair-trees-capped 0 repair-max-eligible 54
