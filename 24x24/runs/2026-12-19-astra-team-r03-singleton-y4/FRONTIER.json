@@ -1,0 +1,137 @@
+{
+  "exact_complete_group": [
+    19,
+    41,
+    53,
+    161,
+    230,
+    233,
+    265,
+    356
+  ],
+  "exact_root_lp": [],
+  "exact_root_transport": [],
+  "group_partial_cover": {
+    "19": {
+      "branches": 4,
+      "independent_integer_cuts": 0,
+      "not_excluded_by_integer_cuts": 4
+    },
+    "41": {
+      "branches": 4,
+      "independent_integer_cuts": 0,
+      "not_excluded_by_integer_cuts": 4
+    },
+    "53": {
+      "branches": 3,
+      "independent_integer_cuts": 0,
+      "not_excluded_by_integer_cuts": 3
+    },
+    "161": {
+      "branches": 3,
+      "independent_integer_cuts": 3,
+      "not_excluded_by_integer_cuts": 0
+    },
+    "230": {
+      "branches": 3,
+      "independent_integer_cuts": 2,
+      "not_excluded_by_integer_cuts": 1
+    },
+    "233": {
+      "branches": 4,
+      "independent_integer_cuts": 0,
+      "not_excluded_by_integer_cuts": 4
+    },
+    "265": {
+      "branches": 4,
+      "independent_integer_cuts": 3,
+      "not_excluded_by_integer_cuts": 1
+    },
+    "356": {
+      "branches": 2,
+      "independent_integer_cuts": 0,
+      "not_excluded_by_integer_cuts": 2
+    }
+  },
+  "initial_seed_sha256": "18056bbe6acbf82d7f311d5c1ac5acc6d141733eed0e56240ec57125cf89fc73",
+  "new_verified_profile_ids": [
+    19,
+    41,
+    53,
+    161,
+    230,
+    233,
+    265,
+    356
+  ],
+  "number_of_inherited_closed_profiles": 322,
+  "remaining_y4_ids": [
+    14,
+    20,
+    21,
+    24,
+    25,
+    30,
+    31,
+    34,
+    43,
+    44,
+    45,
+    46,
+    47,
+    50,
+    51,
+    52,
+    54,
+    55,
+    58,
+    64,
+    66,
+    69,
+    70,
+    71,
+    74,
+    75,
+    78,
+    80,
+    84,
+    92,
+    104,
+    114,
+    127,
+    128,
+    130,
+    136,
+    138,
+    160,
+    163,
+    164,
+    169,
+    170,
+    172,
+    185,
+    187,
+    188,
+    192,
+    193,
+    195,
+    201,
+    228,
+    234,
+    235,
+    238,
+    239,
+    242,
+    252,
+    266,
+    268,
+    274,
+    276,
+    290
+  ],
+  "whole_board_maximum_interval": [
+    36,
+    37
+  ],
+  "y": 4
+}

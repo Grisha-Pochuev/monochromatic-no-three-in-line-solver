@@ -50,3 +50,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Exact claim and replay archive](2026-12-19-astra-team-r02-single-edge/README.md) · [cover manifest](2026-12-19-astra-team-r02-single-edge/COVER.json) · [trace plan](2026-12-19-astra-team-r02-single-edge/TRACE-PLAN.json).
 - No 37-point even-colour board has exactly (0,20) on the left and two points on each of the other three edges. Exact geometry eliminated 6,392 of 6,596 profiles; all remaining 204 have disjoint checked proof cases. The final profile 45 was independently replayed.
 - This is only the normalized y=20 class and its isometries. The other singleton positions and the all-two cases still need proof. Maximum remains 36–37.
+
+## 2026-12-19 · Astra singleton R03 · normalized y=4
+
+- [Replay and proof archive](2026-12-19-astra-team-r03-singleton-y4/README.md) · [report](2026-12-19-astra-team-r03-singleton-y4/REPORT.md) · [exact frontier](2026-12-19-astra-team-r03-singleton-y4/FRONTIER.json).
+- The checked integer cuts and gated DRAT proofs ruled out eight profiles (19, 41, 53, 161, 230, 233, 265, 356). Exactly 62 of the previously open 70 y=4 profiles remain.
+- A further round will use the frozen remainder with conditional moment bounds, not repeat the narrow pilot. This does not alter the full-board interval 36–37.
