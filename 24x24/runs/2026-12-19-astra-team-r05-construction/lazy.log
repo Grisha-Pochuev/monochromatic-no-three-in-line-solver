@@ -1,0 +1,7 @@
+AUDIT {"frame_num": 20433, "guard_clause_truth_assignments": 48, "quad_frame_completions_checked": 847000, "table_accepted": 7233472, "truth_rows_checked": 16384}
+START {"initial_real_lines": 299, "frame_nodes": 20432, "modular_clauses": 510, "four_lit_frame_nogoods": 280, "literal_fixed_xysd": 80, "phase": "lazy", "focus": "no-corner", "seed": 20261347, "setup_seconds": 0.7316498709988082, "projection_filters": {"no-corner": {"literal_rows": 5420, "decision_nodes": 3156}, "one0": {"literal_rows": 118, "decision_nodes": 269}, "one1": {"literal_rows": 118, "decision_nodes": 269}, "singleton20-0": {"literal_rows": 3, "decision_nodes": 51}, "singleton20-1": {"literal_rows": 3, "decision_nodes": 51}, "singleton20-2": {"literal_rows": 3, "decision_nodes": 51}, "singleton20-3": {"literal_rows": 3, "decision_nodes": 51}}}
+MODEL 1 bad triples 33 edges [2, 2, 2, 2] corners []
+MODEL 2 bad triples 31 edges [2, 2, 2, 2] corners []
+UNKNOWN:timeout elapsed 162.738 models 2 lines 336
+UNKNOWN:timeout elapsed 240.003 models 2 lines 336
+END {"models": 2, "active_lines": 336, "best_exact_conflicts": 31, "unknown_chunks": 2, "elapsed": 240.00272819599923}

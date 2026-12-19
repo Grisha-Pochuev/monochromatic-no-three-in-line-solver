@@ -1,0 +1,35 @@
+{
+  "source": "lazy/best-trial.txt",
+  "source_sha256": "7200380080aa57d219dc1392f03640a93809ae9cec4300e8ad144989745970f4",
+  "profile": [
+    "222212122112010121222222",
+    "222222212202110002222222",
+    "001222222222222222220200",
+    "00212222222222222222200"
+  ],
+  "diagnostic_triples": 31,
+  "native_ledger": "EXHAUSTED nodes 217889 leaves 137708 forced 622064 seconds 0.401625",
+  "native_log_sha256": "0ff170da84f670e47c5496de7e04415eb1d3eb64b4b6efa0062b9c6de27b2fe1",
+  "literal_edges": [
+    [
+      10,
+      12
+    ],
+    [
+      15,
+      17
+    ],
+    [
+      8,
+      14
+    ],
+    [
+      5,
+      7
+    ]
+  ],
+  "corners": [],
+  "canonical_nocorner_key": 3266699,
+  "independent": true,
+  "pb_log_sha256": "1df6d9d2568e7b1d2fec2860198c0e26bbbd27661f6ab647e80eaec66c16a999"
+}

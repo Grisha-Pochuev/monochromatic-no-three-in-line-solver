@@ -1,0 +1,197 @@
+{
+  "guards": {
+    "truth_rows_checked": 16384,
+    "guard_clause_truth_assignments": 48,
+    "quad_frame_completions_checked": 847000,
+    "frame_num": 20433,
+    "table_accepted": 7233472
+  },
+  "phases": {
+    "global": {
+      "init": {
+        "initial_real_lines": 3519,
+        "frame_nodes": 20432,
+        "modular_clauses": 510,
+        "four_lit_frame_nogoods": 280,
+        "literal_fixed_xysd": 80,
+        "phase": "exact",
+        "focus": "global",
+        "seed": 20261346,
+        "setup_seconds": 0.7799044429993955,
+        "projection_filters": {
+          "no-corner": {
+            "literal_rows": 5420,
+            "decision_nodes": 3156
+          },
+          "one0": {
+            "literal_rows": 118,
+            "decision_nodes": 269
+          },
+          "one1": {
+            "literal_rows": 118,
+            "decision_nodes": 269
+          },
+          "singleton20-0": {
+            "literal_rows": 3,
+            "decision_nodes": 51
+          },
+          "singleton20-1": {
+            "literal_rows": 3,
+            "decision_nodes": 51
+          },
+          "singleton20-2": {
+            "literal_rows": 3,
+            "decision_nodes": 51
+          },
+          "singleton20-3": {
+            "literal_rows": 3,
+            "decision_nodes": 51
+          }
+        }
+      },
+      "end": {
+        "models": 0,
+        "active_lines": 3519,
+        "best_exact_conflicts": 7771,
+        "unknown_chunks": 3,
+        "elapsed": 240.00713223999628
+      }
+    },
+    "lazy": {
+      "init": {
+        "initial_real_lines": 299,
+        "frame_nodes": 20432,
+        "modular_clauses": 510,
+        "four_lit_frame_nogoods": 280,
+        "literal_fixed_xysd": 80,
+        "phase": "lazy",
+        "focus": "no-corner",
+        "seed": 20261347,
+        "setup_seconds": 0.7316498709988082,
+        "projection_filters": {
+          "no-corner": {
+            "literal_rows": 5420,
+            "decision_nodes": 3156
+          },
+          "one0": {
+            "literal_rows": 118,
+            "decision_nodes": 269
+          },
+          "one1": {
+            "literal_rows": 118,
+            "decision_nodes": 269
+          },
+          "singleton20-0": {
+            "literal_rows": 3,
+            "decision_nodes": 51
+          },
+          "singleton20-1": {
+            "literal_rows": 3,
+            "decision_nodes": 51
+          },
+          "singleton20-2": {
+            "literal_rows": 3,
+            "decision_nodes": 51
+          },
+          "singleton20-3": {
+            "literal_rows": 3,
+            "decision_nodes": 51
+          }
+        }
+      },
+      "best": {
+        "size": 37,
+        "parity": 0,
+        "triple_determinants": 7770,
+        "bad_triples": 31,
+        "first_bad": [
+          [
+            [
+              0,
+              10
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              21,
+              17
+            ]
+          ],
+          [
+            [
+              0,
+              10
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              14,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              12
+            ],
+            [
+              1,
+              15
+            ],
+            [
+              2,
+              18
+            ]
+          ]
+        ],
+        "valid": false
+      },
+      "end": {
+        "models": 2,
+        "active_lines": 336,
+        "best_exact_conflicts": 31,
+        "unknown_chunks": 2,
+        "elapsed": 240.00272819599923
+      }
+    }
+  },
+  "novel_fixed_fibre": {
+    "source": "lazy/best-trial.txt",
+    "source_sha256": "7200380080aa57d219dc1392f03640a93809ae9cec4300e8ad144989745970f4",
+    "profile": [
+      "222212122112010121222222",
+      "222222212202110002222222",
+      "001222222222222222220200",
+      "00212222222222222222200"
+    ],
+    "diagnostic_triples": 31,
+    "native_ledger": "EXHAUSTED nodes 217889 leaves 137708 forced 622064 seconds 0.401625",
+    "native_log_sha256": "0ff170da84f670e47c5496de7e04415eb1d3eb64b4b6efa0062b9c6de27b2fe1",
+    "literal_edges": [
+      [
+        10,
+        12
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "corners": [],
+    "canonical_nocorner_key": 3266699,
+    "independent": true,
+    "pb_log_sha256": "1df6d9d2568e7b1d2fec2860198c0e26bbbd27661f6ab647e80eaec66c16a999"
+  }
+}

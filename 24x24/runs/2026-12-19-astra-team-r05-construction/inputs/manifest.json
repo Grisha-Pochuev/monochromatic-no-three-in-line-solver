@@ -1,0 +1,41 @@
+{
+  "no-corner-1357.keys": {
+    "sha256": "87ebc7df0adf1d40c72246a51b19849895bd8e6d64eeed9731bf5eb52d681f55",
+    "scope": "even, no corners, all four edges exactly two; normalize S and D each"
+  },
+  "one-corner-59.keys": {
+    "sha256": "e56d8a0fd38d034801f2a9d6385df4b15fdbae49c9bd46d73a25a593bf53267a",
+    "scope": "even, selected corner at (0,0), all four edges exactly two; normalize only D"
+  },
+  "singleton20-3.keys": {
+    "sha256": "9c62e3868eb847d16bbbeb75bc8340c97720ea43175a718beb18cba4d3a7fd17",
+    "scope": "even, literal left singleton (0,20), other three edges each have two"
+  },
+  "verified-xysd-20.keys": {
+    "sha256": "85c78a629f044ff30ebdd34ca4d463374eab9410593ced51dcef9db5c262823b",
+    "scope": "20 independently corroborated full fixed XYSD only"
+  },
+  "frame-bridge-rows.b64": {
+    "sha256": "3d26b1392c9b00eeb4ef6d55fadfb967d204a5b1f8e27707701c7092da6ca57c",
+    "scope": "verified sibling bridge table, little-endian uint64, compressed and armoured as ASCII"
+  },
+  "frame-bdd.nodes": {
+    "sha256": "63d88a60a1c6b61106db4cb1d911d326dadef18059216d01ad888ca9880ded1e",
+    "scope": "necessary literal frame table, even all-two without corners, 24 bits"
+  },
+  "frame-quads.json": {
+    "sha256": "34d3d80e80c07cd1c1ab796d489e9734efcac76275d3bc1144b477940d8e42ce",
+    "scope": "literal four-point no-goods, only under even, all-two, no corners"
+  },
+  "source_204_sha256": "e888de749abd89b7902f862cfc96406b228e3c3897a292673a96f05ec857e701",
+  "singleton20_row_ids": [
+    45,
+    47,
+    83
+  ],
+  "frame_rows_source_sha256": "620faf83b58d2c713b14690f4cf3605287059aca9a655c39cea6a669e054c010",
+  "frame_rows_accepted": 7233472,
+  "r04_modular_audit_sha256": "bf5d5e3ac217a44061b3fcd65826de99f4989b8872460626db26b25164182c71",
+  "r04_expected_canonical": 133,
+  "r04_expected_clauses": 510
+}

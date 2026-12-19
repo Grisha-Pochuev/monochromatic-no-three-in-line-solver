@@ -26,3 +26,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Report](2026-12-19-astra-team-r04-construction/REPORT.md) · [replay and next steps](2026-12-19-astra-team-r04-construction/REPLAY.md) · [verified restrictions](2026-12-19-astra-team-r04-construction/nogoods.audit.json).
 - Native enumeration and all-line PB agreed on 133 conditional two-class exclusions. The other 98 native-only exclusions are not fed to the next search; 40 of the 271 tested scopes remained unresolved. None of these counts represent entire diagonal classes.
 - The checked exclusions give 510 symmetry-expanded restrictions guarded by the 37-point target. No valid 37 was found; the exact board maximum remains 36–37. Use these restrictions in the next broader search without repeating the modular run.
+
+## 2026-12-19 · Astra Team R05 · guarded construction
+
+- [Report](2026-12-19-astra-team-r05-construction/REPORT.md) · [replay and pinned inputs](2026-12-19-astra-team-r05-construction/REPLAY.md) · [fixed-profile audit](2026-12-19-astra-team-r05-construction/post-probe/ledger.json).
+- The combined global and lazy searches reached their time limits without a 37-point witness. They do not prove an upper bound.
+- One new complete X/Y/S/D profile (frame 3266699) was excluded; independent clean repeats of native exhaustion and full-geometry PB confirmed it. The result does not exclude its whole S/D class or its boundary frame. The maximum remains 36–37. Next: search genuinely new neighborhoods of the verified 36-point configurations.

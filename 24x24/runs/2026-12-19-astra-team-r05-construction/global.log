@@ -1,0 +1,6 @@
+AUDIT {"frame_num": 20433, "guard_clause_truth_assignments": 48, "quad_frame_completions_checked": 847000, "table_accepted": 7233472, "truth_rows_checked": 16384}
+START {"initial_real_lines": 3519, "frame_nodes": 20432, "modular_clauses": 510, "four_lit_frame_nogoods": 280, "literal_fixed_xysd": 80, "phase": "exact", "focus": "global", "seed": 20261346, "setup_seconds": 0.7799044429993955, "projection_filters": {"no-corner": {"literal_rows": 5420, "decision_nodes": 3156}, "one0": {"literal_rows": 118, "decision_nodes": 269}, "one1": {"literal_rows": 118, "decision_nodes": 269}, "singleton20-0": {"literal_rows": 3, "decision_nodes": 51}, "singleton20-1": {"literal_rows": 3, "decision_nodes": 51}, "singleton20-2": {"literal_rows": 3, "decision_nodes": 51}, "singleton20-3": {"literal_rows": 3, "decision_nodes": 51}}}
+UNKNOWN:timeout elapsed 83.004 models 0 lines 3519
+UNKNOWN:timeout elapsed 166.006 models 0 lines 3519
+UNKNOWN:timeout elapsed 240.006 models 0 lines 3519
+END {"models": 0, "active_lines": 3519, "best_exact_conflicts": 7771, "unknown_chunks": 3, "elapsed": 240.00713223999628}
