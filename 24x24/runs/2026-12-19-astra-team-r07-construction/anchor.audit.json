@@ -1,0 +1,184 @@
+{
+  "sha256": "b9a60c270076d68aa49e5b8e96db5a0b45fc8e6f32354784a1c9af61a6f33619",
+  "triple_determinants": 7770,
+  "forbidden_triples": [
+    [
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        7,
+        9
+      ]
+    ],
+    [
+      [
+        20,
+        10
+      ],
+      [
+        21,
+        7
+      ],
+      [
+        22,
+        4
+      ]
+    ]
+  ],
+  "minimal_hit_sets": [
+    [
+      [
+        0,
+        16
+      ],
+      [
+        20,
+        10
+      ]
+    ],
+    [
+      [
+        0,
+        16
+      ],
+      [
+        21,
+        7
+      ]
+    ],
+    [
+      [
+        0,
+        16
+      ],
+      [
+        22,
+        4
+      ]
+    ],
+    [
+      [
+        1,
+        15
+      ],
+      [
+        20,
+        10
+      ]
+    ],
+    [
+      [
+        1,
+        15
+      ],
+      [
+        21,
+        7
+      ]
+    ],
+    [
+      [
+        1,
+        15
+      ],
+      [
+        22,
+        4
+      ]
+    ],
+    [
+      [
+        7,
+        9
+      ],
+      [
+        20,
+        10
+      ]
+    ],
+    [
+      [
+        7,
+        9
+      ],
+      [
+        21,
+        7
+      ]
+    ],
+    [
+      [
+        7,
+        9
+      ],
+      [
+        22,
+        4
+      ]
+    ]
+  ],
+  "expected_delete_masks_through_9": [
+    0,
+    0,
+    9,
+    297,
+    4758,
+    49296,
+    371257,
+    2165815,
+    10184337,
+    39661183
+  ],
+  "prior_independent_caps": {
+    "published36.txt": 24,
+    "flammen36.txt": 25,
+    "flammen18-36.txt": 25,
+    "multi-series.36.12.txt": 25,
+    "new-36-witness.txt": 27,
+    "second-new-36-witness.txt": 26,
+    "third-new-36-witness.txt": 27
+  },
+  "previous_base_intersections": {
+    "published36.txt": {
+      "overlap_max": 7,
+      "upper_within_nine": 16,
+      "sha256": "504581bbd87fb2026349d6fc18aa34c8b5eeeed65a0bd6adb4efced96f1bfc6d"
+    },
+    "flammen36.txt": {
+      "overlap_max": 8,
+      "upper_within_nine": 17,
+      "sha256": "558538c7b1ed4598c2d9cf37f4068e62340e37451be6ce509e21a3b228889d1e"
+    },
+    "flammen18-36.txt": {
+      "overlap_max": 11,
+      "upper_within_nine": 20,
+      "sha256": "1ec6b6dfc2dac62c7b9fdfb06e94719a5a5823e2184bf8291f5f1f83f75825f8"
+    },
+    "multi-series.36.12.txt": {
+      "overlap_max": 10,
+      "upper_within_nine": 19,
+      "sha256": "4328c8d52f0f86f42bab8b496dfd34ef37e733e06d2655773eeea427259345a1"
+    },
+    "new-36-witness.txt": {
+      "overlap_max": 8,
+      "upper_within_nine": 17,
+      "sha256": "029bb58d2b63c8190802e934bc90bfbf7e69b8a8adf4ab43817720f9d14eb3bd"
+    },
+    "second-new-36-witness.txt": {
+      "overlap_max": 10,
+      "upper_within_nine": 19,
+      "sha256": "5e61ef5a528714df6646a4d48903bd1a1cfa826753ebbba09073362f7678b252"
+    },
+    "third-new-36-witness.txt": {
+      "overlap_max": 10,
+      "upper_within_nine": 19,
+      "sha256": "cbb92bf84f161951a17147dceb356daee3b3b2594177e3bfaaabf0c015d4fdf1"
+    }
+  }
+}

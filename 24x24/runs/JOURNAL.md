@@ -38,3 +38,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Report](2026-12-19-astra-team-r06-construction/REPORT.md) · [replay](2026-12-19-astra-team-r06-construction/REPLAY.md) · [verified overlap limits](2026-12-19-astra-team-r06-construction/overlap-caps.json).
 - Three new neighborhoods around validated 36-point witnesses were checked. Agreement between distinct exact enumerations supports overlap limits 27, 26, and 27 for any 37-point solution. The stronger native-only limits for two inputs were not fed back as independently confirmed restrictions.
 - The row/column rank experiment found no 37; its best trial still has two forbidden triples. Maximum remains 36–37. Retain the confirmed local limits and do not rerun identical windows.
+
+## 2026-12-19 · Astra Team R07 · repair neighborhood
+
+- [Report](2026-12-19-astra-team-r07-construction/REPORT.md) · [replay](2026-12-19-astra-team-r07-construction/REPLAY.md) · [verified scope](2026-12-19-astra-team-r07-construction/replay.audit.json).
+- The 37-cell diagnostic anchor has two disjoint forbidden triples. Two independent exact enumerations ruled out repairs through nine replacements, hence any valid 37 shares at most 27 cells with this anchor or its geometric images.
+- This is a new neighborhood, not part of the previously closed overlap windows. If continuing locally, the first unchecked shell is ten replacements. The global maximum remains 36–37.

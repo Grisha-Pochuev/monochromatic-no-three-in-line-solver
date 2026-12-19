@@ -1,0 +1,5 @@
+2026-12-19T18:26:47Z R07 preparation verified; waiting only for native source
+2026-12-19T18:26:48Z R07 start exact hitting-set repair d=0..9
+2026-12-19T18:27:01Z R07 native repair done, code 0
+2026-12-19T18:27:02Z R07 start independent complement-first vertex-cover repair
+2026-12-19T18:27:19Z R07 reverse verification done, code 0

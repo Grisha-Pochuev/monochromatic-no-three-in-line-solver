@@ -1,0 +1,187 @@
+{
+  "native_radius": 9,
+  "independent_radius": 9,
+  "both_radius": 9,
+  "max_overlap_if_actual_37": 27,
+  "native_delete_masks_completed": 52436952,
+  "native_sha256": "3bc3f472eda4fa0f0c0414cf199147a020954129c1ca7cbac41ff2b22459252b",
+  "native": [
+    {
+      "d": 0,
+      "counted": 0,
+      "expected": 0,
+      "capacity_pass": 0,
+      "completion_nodes": 0,
+      "max_candidates": 0,
+      "status": "EXHAUSTED",
+      "seconds": 9.3258e-05
+    },
+    {
+      "d": 1,
+      "counted": 0,
+      "expected": 0,
+      "capacity_pass": 0,
+      "completion_nodes": 0,
+      "max_candidates": 0,
+      "status": "EXHAUSTED",
+      "seconds": 5.31e-07
+    },
+    {
+      "d": 2,
+      "counted": 9,
+      "expected": 9,
+      "capacity_pass": 0,
+      "completion_nodes": 0,
+      "max_candidates": 0,
+      "status": "EXHAUSTED",
+      "seconds": 6.22e-06
+    },
+    {
+      "d": 3,
+      "counted": 297,
+      "expected": 297,
+      "capacity_pass": 0,
+      "completion_nodes": 0,
+      "max_candidates": 1,
+      "status": "EXHAUSTED",
+      "seconds": 5.7665e-05
+    },
+    {
+      "d": 4,
+      "counted": 4758,
+      "expected": 4758,
+      "capacity_pass": 0,
+      "completion_nodes": 0,
+      "max_candidates": 2,
+      "status": "EXHAUSTED",
+      "seconds": 0.00107453
+    },
+    {
+      "d": 5,
+      "counted": 49296,
+      "expected": 49296,
+      "capacity_pass": 0,
+      "completion_nodes": 0,
+      "max_candidates": 3,
+      "status": "EXHAUSTED",
+      "seconds": 0.00989435
+    },
+    {
+      "d": 6,
+      "counted": 371257,
+      "expected": 371257,
+      "capacity_pass": 0,
+      "completion_nodes": 0,
+      "max_candidates": 5,
+      "status": "EXHAUSTED",
+      "seconds": 0.0743125
+    },
+    {
+      "d": 7,
+      "counted": 2165815,
+      "expected": 2165815,
+      "capacity_pass": 49,
+      "completion_nodes": 50,
+      "max_candidates": 8,
+      "status": "EXHAUSTED",
+      "seconds": 0.451094
+    },
+    {
+      "d": 8,
+      "counted": 10184337,
+      "expected": 10184337,
+      "capacity_pass": 2292,
+      "completion_nodes": 2436,
+      "max_candidates": 12,
+      "status": "EXHAUSTED",
+      "seconds": 2.30529
+    },
+    {
+      "d": 9,
+      "counted": 39661183,
+      "expected": 39661183,
+      "capacity_pass": 75058,
+      "completion_nodes": 82546,
+      "max_candidates": 18,
+      "status": "EXHAUSTED",
+      "seconds": 9.26067
+    }
+  ],
+  "independent_sha256": "fdae8b9fd9897fbc3bfc39d031830b0a2e05d6f9dc7084c969c74564af6ac56c",
+  "independent": [
+    {
+      "d": 2,
+      "universe": 0,
+      "pairs": 0,
+      "nodes": 1,
+      "cover_calls": 2259,
+      "status": "EXHAUSTED",
+      "seconds": 0.000323197
+    },
+    {
+      "d": 3,
+      "universe": 2,
+      "pairs": 0,
+      "nodes": 1,
+      "cover_calls": 2262,
+      "status": "EXHAUSTED",
+      "seconds": 0.000386902
+    },
+    {
+      "d": 4,
+      "universe": 19,
+      "pairs": 3,
+      "nodes": 1,
+      "cover_calls": 3901,
+      "status": "EXHAUSTED",
+      "seconds": 0.000679343
+    },
+    {
+      "d": 5,
+      "universe": 68,
+      "pairs": 61,
+      "nodes": 5,
+      "cover_calls": 23836,
+      "status": "EXHAUSTED",
+      "seconds": 0.00421712
+    },
+    {
+      "d": 6,
+      "universe": 146,
+      "pairs": 655,
+      "nodes": 139,
+      "cover_calls": 99273,
+      "status": "EXHAUSTED",
+      "seconds": 0.0186595
+    },
+    {
+      "d": 7,
+      "universe": 206,
+      "pairs": 3134,
+      "nodes": 3108,
+      "cover_calls": 368202,
+      "status": "EXHAUSTED",
+      "seconds": 0.0678562
+    },
+    {
+      "d": 8,
+      "universe": 240,
+      "pairs": 9254,
+      "nodes": 35537,
+      "cover_calls": 5770477,
+      "status": "EXHAUSTED",
+      "seconds": 1.00995
+    },
+    {
+      "d": 9,
+      "universe": 247,
+      "pairs": 17755,
+      "nodes": 308209,
+      "cover_calls": 86191892,
+      "status": "EXHAUSTED",
+      "seconds": 14.8446
+    }
+  ],
+  "actual_37": {},
+  "scope": "only this fixed 37-cell geometric anchor, or its board isometries"
+}

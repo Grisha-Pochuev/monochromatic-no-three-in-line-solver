@@ -1,0 +1,10 @@
+d 0 deletion_masks 0 expected 0 capacity_pass 0 completion_nodes 0 max_candidates 0 seconds 9.3258e-05 status EXHAUSTED
+d 1 deletion_masks 0 expected 0 capacity_pass 0 completion_nodes 0 max_candidates 0 seconds 5.31e-07 status EXHAUSTED
+d 2 deletion_masks 9 expected 9 capacity_pass 0 completion_nodes 0 max_candidates 0 seconds 6.22e-06 status EXHAUSTED
+d 3 deletion_masks 297 expected 297 capacity_pass 0 completion_nodes 0 max_candidates 1 seconds 5.7665e-05 status EXHAUSTED
+d 4 deletion_masks 4758 expected 4758 capacity_pass 0 completion_nodes 0 max_candidates 2 seconds 0.00107453 status EXHAUSTED
+d 5 deletion_masks 49296 expected 49296 capacity_pass 0 completion_nodes 0 max_candidates 3 seconds 0.00989435 status EXHAUSTED
+d 6 deletion_masks 371257 expected 371257 capacity_pass 0 completion_nodes 0 max_candidates 5 seconds 0.0743125 status EXHAUSTED
+d 7 deletion_masks 2165815 expected 2165815 capacity_pass 49 completion_nodes 50 max_candidates 8 seconds 0.451094 status EXHAUSTED
+d 8 deletion_masks 10184337 expected 10184337 capacity_pass 2292 completion_nodes 2436 max_candidates 12 seconds 2.30529 status EXHAUSTED
+d 9 deletion_masks 39661183 expected 39661183 capacity_pass 75058 completion_nodes 82546 max_candidates 18 seconds 9.26067 status EXHAUSTED

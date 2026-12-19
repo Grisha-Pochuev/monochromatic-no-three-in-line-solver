@@ -1,0 +1,9 @@
+d 0 and d 1 impossible from two disjoint forbidden triples
+d 2 universe 0 pairs 0 nodes 1 cover calls 2259 seconds 0.000323197 status EXHAUSTED
+d 3 universe 2 pairs 0 nodes 1 cover calls 2262 seconds 0.000386902 status EXHAUSTED
+d 4 universe 19 pairs 3 nodes 1 cover calls 3901 seconds 0.000679343 status EXHAUSTED
+d 5 universe 68 pairs 61 nodes 5 cover calls 23836 seconds 0.00421712 status EXHAUSTED
+d 6 universe 146 pairs 655 nodes 139 cover calls 99273 seconds 0.0186595 status EXHAUSTED
+d 7 universe 206 pairs 3134 nodes 3108 cover calls 368202 seconds 0.0678562 status EXHAUSTED
+d 8 universe 240 pairs 9254 nodes 35537 cover calls 5770477 seconds 1.00995 status EXHAUSTED
+d 9 universe 247 pairs 17755 nodes 308209 cover calls 86191892 seconds 14.8446 status EXHAUSTED
