@@ -125,3 +125,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Report and replay](2026-12-19-astra-team-r11-no-corner-joint-census/REPORT.md) · [72 attempted pairs](2026-12-19-astra-team-r11-no-corner-joint-census/ATTEMPTED.keys) · [manifest](2026-12-19-astra-team-r11-no-corner-joint-census/SHA256SUMS).
 - Tested a joint modulo-3 census and selector-conditioned physical quotas on 72 canonical S/D pairs outside the 325 previously attempted pairs. The cold check reproduced the 120 positive controls and the empty exclusion ledger.
 - No complete S/D pair was excluded. All 72 tested pairs remain open; no historic frontier is certified by this run. Continue on other pairs or with a different filter, not with repeated timeouts. The whole-board maximum remains 36 or 37.
+
+## 2026-12-20 · singleton y=4 R09 completes diagonal profile #187
+
+- [Replay archive](2026-12-19-astra-team-r09-singleton-y4-axis-remaining/README.md) · [report](2026-12-19-astra-team-r09-singleton-y4-axis-remaining/REPORT.md) · [moment frontier](2026-12-19-astra-team-r09-singleton-y4-axis-remaining/FRONTIER.json) · [remaining y=4 profiles](2026-12-19-astra-team-r09-singleton-y4-axis-remaining/PROFILE_FRONTIER.json).
+- Closed the last four exact moment nodes of profile #187. Cold replay verified all 21 supplied DRAT traces and the complete 15-tag cover for those four nodes; #187 is now excluded in its entirety (24/24).
+- This excludes one y=4 profile, not the whole y=4 singleton case. Exactly 61 other y=4 profiles in this ledger remain open, and the whole-board maximum is still either 36 or 37.

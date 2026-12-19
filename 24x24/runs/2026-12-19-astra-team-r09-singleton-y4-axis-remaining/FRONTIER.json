@@ -1,0 +1,478 @@
+{
+  "complete_profile": true,
+  "moment_nodes_verified": 24,
+  "new_moments": {
+    "(4, 2124)": {
+      "complete_moment": true,
+      "moment": [
+        4,
+        2124
+      ],
+      "results": [
+        {
+          "broad": "UNKNOWN",
+          "leaves": [
+            {
+              "option": [
+                240
+              ],
+              "status": "DRAT"
+            },
+            {
+              "option": [
+                252
+              ],
+              "status": "DRAT"
+            },
+            {
+              "option": [
+                265
+              ],
+              "status": "DRAT"
+            },
+            {
+              "option": [
+                277
+              ],
+              "status": "DRAT"
+            }
+          ],
+          "line": 3468,
+          "tag": [
+            4,
+            4,
+            3,
+            5,
+            4,
+            4,
+            5,
+            4,
+            4,
+            11,
+            13,
+            13,
+            14,
+            12,
+            11
+          ],
+          "unexcluded": []
+        }
+      ],
+      "total_exact_tags": 1,
+      "unentered_tags": [],
+      "weighted_integer_tag_cuts": 0
+    },
+    "(6, 2118)": {
+      "complete_moment": true,
+      "moment": [
+        6,
+        2118
+      ],
+      "results": [
+        {
+          "broad": "DRAT",
+          "leaves": [],
+          "line": null,
+          "tag": [
+            4,
+            6,
+            4,
+            4,
+            5,
+            4,
+            3,
+            4,
+            3,
+            14,
+            13,
+            10,
+            11,
+            15,
+            11
+          ],
+          "unexcluded": []
+        },
+        {
+          "broad": "DRAT",
+          "leaves": [],
+          "line": null,
+          "tag": [
+            5,
+            5,
+            4,
+            5,
+            4,
+            4,
+            4,
+            3,
+            3,
+            14,
+            13,
+            10,
+            14,
+            12,
+            11
+          ],
+          "unexcluded": []
+        },
+        {
+          "broad": "DRAT",
+          "leaves": [],
+          "line": null,
+          "tag": [
+            4,
+            5,
+            5,
+            4,
+            4,
+            5,
+            3,
+            3,
+            4,
+            14,
+            13,
+            10,
+            11,
+            12,
+            14
+          ],
+          "unexcluded": []
+        },
+        {
+          "broad": "DRAT",
+          "leaves": [],
+          "line": null,
+          "tag": [
+            3,
+            5,
+            3,
+            4,
+            5,
+            4,
+            4,
+            5,
+            4,
+            11,
+            13,
+            13,
+            11,
+            15,
+            11
+          ],
+          "unexcluded": []
+        },
+        {
+          "broad": "DRAT",
+          "leaves": [],
+          "line": null,
+          "tag": [
+            4,
+            4,
+            3,
+            5,
+            4,
+            4,
+            5,
+            4,
+            4,
+            11,
+            13,
+            13,
+            14,
+            12,
+            11
+          ],
+          "unexcluded": []
+        },
+        {
+          "broad": "DRAT",
+          "leaves": [],
+          "line": null,
+          "tag": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            4,
+            4,
+            5,
+            11,
+            13,
+            13,
+            11,
+            12,
+            14
+          ],
+          "unexcluded": []
+        }
+      ],
+      "total_exact_tags": 6,
+      "unentered_tags": [],
+      "weighted_integer_tag_cuts": 0
+    },
+    "(6, 2122)": {
+      "complete_moment": true,
+      "moment": [
+        6,
+        2122
+      ],
+      "results": [
+        {
+          "broad": "DRAT",
+          "leaves": [],
+          "line": null,
+          "tag": [
+            4,
+            5,
+            3,
+            4,
+            4,
+            3,
+            5,
+            5,
+            4,
+            12,
+            11,
+            14,
+            13,
+            14,
+            10
+          ],
+          "unexcluded": []
+        },
+        {
+          "broad": "DRAT",
+          "leaves": [],
+          "line": null,
+          "tag": [
+            3,
+            5,
+            4,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            12,
+            11,
+            14,
+            10,
+            14,
+            13
+          ],
+          "unexcluded": []
+        },
+        {
+          "broad": "DRAT",
+          "leaves": [],
+          "line": null,
+          "tag": [
+            4,
+            4,
+            4,
+            4,
+            3,
+            4,
+            5,
+            4,
+            5,
+            12,
+            11,
+            14,
+            13,
+            11,
+            13
+          ],
+          "unexcluded": []
+        },
+        {
+          "broad": "DRAT",
+          "leaves": [],
+          "line": null,
+          "tag": [
+            4,
+            5,
+            3,
+            5,
+            5,
+            4,
+            4,
+            4,
+            3,
+            12,
+            14,
+            11,
+            13,
+            14,
+            10
+          ],
+          "unexcluded": []
+        },
+        {
+          "broad": "DRAT",
+          "leaves": [],
+          "line": null,
+          "tag": [
+            3,
+            5,
+            4,
+            4,
+            5,
+            5,
+            3,
+            4,
+            4,
+            12,
+            14,
+            11,
+            10,
+            14,
+            13
+          ],
+          "unexcluded": []
+        },
+        {
+          "broad": "DRAT",
+          "leaves": [],
+          "line": null,
+          "tag": [
+            4,
+            4,
+            4,
+            5,
+            4,
+            5,
+            4,
+            3,
+            4,
+            12,
+            14,
+            11,
+            13,
+            11,
+            13
+          ],
+          "unexcluded": []
+        }
+      ],
+      "total_exact_tags": 6,
+      "unentered_tags": [],
+      "weighted_integer_tag_cuts": 0
+    },
+    "(6, 2126)": {
+      "complete_moment": true,
+      "moment": [
+        6,
+        2126
+      ],
+      "results": [
+        {
+          "broad": "DRAT",
+          "leaves": [],
+          "line": null,
+          "tag": [
+            3,
+            4,
+            3,
+            5,
+            5,
+            5,
+            4,
+            4,
+            4,
+            10,
+            15,
+            12,
+            12,
+            13,
+            12
+          ],
+          "unexcluded": []
+        },
+        {
+          "broad": "UNKNOWN",
+          "leaves": [
+            {
+              "option": [
+                240
+              ],
+              "status": "DRAT"
+            },
+            {
+              "option": [
+                252
+              ],
+              "status": "DRAT"
+            },
+            {
+              "option": [
+                265
+              ],
+              "status": "DRAT"
+            },
+            {
+              "option": [
+                277
+              ],
+              "status": "DRAT"
+            }
+          ],
+          "line": 3468,
+          "tag": [
+            4,
+            5,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            13,
+            12,
+            12,
+            12,
+            13,
+            12
+          ],
+          "unexcluded": []
+        }
+      ],
+      "total_exact_tags": 2,
+      "unentered_tags": [],
+      "weighted_integer_tag_cuts": 0
+    }
+  },
+  "new_verified_moment_nodes": [
+    [
+      6,
+      2122
+    ],
+    [
+      6,
+      2118
+    ],
+    [
+      4,
+      2124
+    ],
+    [
+      6,
+      2126
+    ]
+  ],
+  "prior_commit": "825ba3a698837fbaa6c5ea9962ac00d875618555",
+  "prior_verified_moment_nodes": 20,
+  "profile": 187,
+  "remaining_moment_nodes": [],
+  "stage": "complete R09 sweep over prescribed residue covers",
+  "whole_board_maximum_interval": [
+    36,
+    37
+  ],
+  "y": 4,
+  "y4_diagonal_profiles_remaining": 61
+}
