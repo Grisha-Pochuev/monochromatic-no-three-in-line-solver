@@ -1,0 +1,4 @@
+START d 11 mode 2 indices 4 5 eligible 251 pairs 29321
+first 4 coordinate 0 10 status EXHAUSTED nodes 144182 vc 114206599 memo 1180767 packing 6046020 forced 315459 tri_calls 1253634 tri_prunes 41470 kernel_high 9584133 kernel_leaf 90971395 seconds 9.64427
+first 5 coordinate 0 12 status EXHAUSTED nodes 93281 vc 70444492 memo 444723 packing 3297302 forced 79383 tri_calls 779500 tri_prunes 39613 kernel_high 5304146 kernel_leaf 56911062 seconds 5.17554
+END nodes 237463 vc 185076198 memo 1627872 packing 9343888 forced 394842 tri_calls 2034970 tri_prunes 81083 kernel_high 14892198 kernel_leaf 148253461 elapsed 14.8564

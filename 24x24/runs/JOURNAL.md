@@ -80,3 +80,8 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Replay archive](2026-12-19-astra-team-r06-singleton-y4-weighted/README.md) · [report](2026-12-19-astra-team-r06-singleton-y4-weighted/REPORT.md) · [frontier](2026-12-19-astra-team-r06-singleton-y4-weighted/FRONTIER.json).
 - Weighted integer envelopes and independently checked gated DRAT exclude (4,2116) and (4,2128) in profile #187. The cover is 12/24; the profile is not closed. The 62-profile y=4 frontier and whole-board interval 36–37 are unchanged.
 - Follow the pinned residual ranking for the 12 remaining nodes; keep timed-out branches open and do not modify R03–R06.
+
+## 2026-12-20 · checkerboard 24x24 repair R09 partial d11
+
+- [Report](2026-12-19-astra-team-r09-construction/REPORT.md) · [replay](2026-12-19-astra-team-r09-construction/REPLAY.md) · [next cases](2026-12-19-astra-team-r09-construction/NEXT.md).
+- The eleventh repair shell has 15 of 251 exact first-exterior cases verified: four replayed after recovery and eleven newly exhausted. Cases 1, 6 and 19 ended UNKNOWN; cases 2, 3 and 20–250 were not entered. The full eleven-replacement shell is not excluded, and the global maximum remains 36–37.

@@ -1,0 +1,20 @@
+Started restored-4-5 at 2026-12-19T21:07:02Z
+Ended restored-4-5 rc=0 at 2026-12-19T21:07:17Z
+Started restored-7 at 2026-12-19T21:07:17Z
+Ended restored-7 rc=0 at 2026-12-19T21:07:20Z
+Started restored-9 at 2026-12-19T21:07:20Z
+Ended restored-9 rc=0 at 2026-12-19T21:07:26Z
+Started production wave at 2026-12-19T21:08:57Z hard wall 300s
+Started production-six at 2026-12-19T21:08:57Z
+Ended production-six rc=0 at 2026-12-19T21:09:30Z
+Wave done: production-six rc=0 at wall 33
+Started production-eight at 2026-12-19T21:09:30Z
+Ended production-eight rc=0 at 2026-12-19T21:10:00Z
+Wave done: production-eight rc=0 at wall 63
+Started production-late at 2026-12-19T21:10:00Z
+Ended production-late rc=0 at 2026-12-19T21:13:10Z
+Wave done: production-late rc=0 at wall 253
+Started production-early at 2026-12-19T21:13:10Z
+Ended production-early rc=0 at 2026-12-19T21:13:50Z
+Wave done: production-early rc=0 at wall 293
+Ended production wave at 2026-12-19T21:13:50Z elapsed 293s

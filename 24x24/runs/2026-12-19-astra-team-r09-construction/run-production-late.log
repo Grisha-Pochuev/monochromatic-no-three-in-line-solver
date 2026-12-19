@@ -1,0 +1,13 @@
+START d 11 mode 2 indices 10 250 eligible 251 pairs 29321
+first 10 coordinate 1 1 status EXHAUSTED nodes 317450 vc 150731344 memo 1920544 packing 9568964 forced 400776 tri_calls 1891538 tri_prunes 89307 kernel_high 12856835 kernel_leaf 118407830 seconds 12.3427
+first 11 coordinate 1 3 status EXHAUSTED nodes 1159814 vc 496062223 memo 6079765 packing 37360105 forced 2652435 tri_calls 6272371 tri_prunes 258228 kernel_high 37578411 kernel_leaf 394729588 seconds 46.6295
+first 12 coordinate 1 5 status EXHAUSTED nodes 409540 vc 180280708 memo 1909821 packing 14812095 forced 689228 tri_calls 2302294 tri_prunes 122685 kernel_high 11650896 kernel_leaf 146122828 seconds 16.5446
+first 13 coordinate 1 7 status EXHAUSTED nodes 753521 vc 290119254 memo 3352708 packing 26659560 forced 1480863 tri_calls 3853705 tri_prunes 174126 kernel_high 20446382 kernel_leaf 232782774 seconds 30.6288
+first 14 coordinate 1 9 status EXHAUSTED nodes 98932 vc 81645939 memo 443670 packing 3300463 forced 106101 tri_calls 826668 tri_prunes 26043 kernel_high 6516727 kernel_leaf 65458788 seconds 5.15174
+first 15 coordinate 1 11 status EXHAUSTED nodes 235614 vc 116013639 memo 1160675 packing 8844278 forced 434626 tri_calls 1420311 tri_prunes 84391 kernel_high 9111218 kernel_leaf 92847384 seconds 10.5099
+first 16 coordinate 1 17 status EXHAUSTED nodes 580405 vc 330932395 memo 3027853 packing 17873922 forced 721184 tri_calls 3800295 tri_prunes 159440 kernel_high 28051743 kernel_leaf 262397000 seconds 26.1649
+first 17 coordinate 1 19 status EXHAUSTED nodes 608812 vc 292034797 memo 3894363 packing 17359501 forced 1164699 tri_calls 3555271 tri_prunes 180768 kernel_high 22155426 kernel_leaf 233224608 seconds 24.8802
+first 18 coordinate 1 21 status EXHAUSTED nodes 425634 vc 189286516 memo 1974586 packing 12793033 forced 444848 tri_calls 2310160 tri_prunes 88812 kernel_high 13787814 kernel_leaf 152169176 seconds 16.2792
+first 19 coordinate 1 23 status UNKNOWN nodes 14182 vc 8479105 memo 130189 packing 758271 forced 29197 tri_calls 107984 tri_prunes 5711 kernel_high 637126 kernel_leaf 6737065 seconds 0.874977
+NOT_RUN from 20
+END nodes 4603904 vc 2136011027 memo 23896556 packing 149330758 forced 8123957 tri_calls 26342433 tri_prunes 1189511 kernel_high 162796497 kernel_leaf 1705248045 elapsed 190.039
