@@ -113,3 +113,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 
 - [Scope and reconstruction](2026-12-19-one-corner-r22-repro/REPORT.md) · [exact frontier](2026-12-19-one-corner-r22-repro/FRONTIER.json) · [387 open anchors](2026-12-19-one-corner-r22-repro/remaining-387-anchors.keys).
 - For this subclass only, 35,875 of 35,904 canonical diagonal profiles are excluded; 29 profiles and 387 anchors remain. The kit includes the exact integer certificates and recipes for all 125 recorded checked DRAT cases, not the archived DRAT files. All 125 DIMACS hashes were regenerated and matched; a fresh proof still requires independent verification. The whole-board maximum remains 36–37.
+
+## 2026-12-20 · R10 · construction, second-index split
+
+- [Scope and proof](2026-12-19-astra-team-r10-construction/REPORT.md) · [replay](2026-12-19-astra-team-r10-construction/REPLAY.md) · [exact ledger](2026-12-19-astra-team-r10-construction/verified.audit.json).
+- Closed first exterior index 19 only, at exactly eleven replacements about the pinned away anchor. All 231 second slots closed: 220 exhaustive searches, one exact pair exclusion, ten tail capacity exclusions. No timeout or valid 37 in this scope.
+- Combined with R09, 16 of 251 first-index shards are exact exclusions for this anchor and distance. The whole-board maximum remains 36 or 37.
