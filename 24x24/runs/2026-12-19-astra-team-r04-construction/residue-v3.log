@@ -1,0 +1,4 @@
+RELAXED source boards 20 clean whole fragments newly added 184 clean deletion fragments newly added 260
+JOIN compatible four-part tuples 28 largest 36 new inequivalent 36 0
+START files 7 distinct boards 7 fragments 136 140 136 140 tested pairs 114256 compatible 510 unique pair jobs 88 unique one-residue jobs 111 prior-exhausted skip ledger 72
+END pair jobs 88 one-residue jobs 111 exhausted 142 unknown 57 nodes 5936965 seconds 28.3748

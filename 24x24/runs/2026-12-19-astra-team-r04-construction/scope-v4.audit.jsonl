@@ -1,0 +1,2 @@
+{"cells_per_residue": {"0": 72, "3": 72, "2": 72, "1": 72}, "maximal_lines": 3519, "denominator": 213, "integer_budget": 165}
+{"counts": {"UNKNOWN": 40, "EXHAUSTED": 26}, "nodes": 21612738, "independent_replayed": 0, "case_sha256": "d994c28a181d421664553c376b2be721b25270c872b62f15970e68d5c1507300"}

@@ -1,0 +1,14 @@
+{"cells_per_residue": {"0": 72, "3": 72, "2": 72, "1": 72}, "maximal_lines": 3519, "denominator": 213, "integer_budget": 165}
+{"fixed_mask": 1, "fixed_cells": [[0, 12], [0, 16], [4, 16], [6, 22], [14, 18], [18, 18], [20, 4], [20, 20]], "native_nodes": 359733, "independent_status": "UNKNOWN:timeout"}
+{"fixed_mask": 1, "fixed_cells": [[0, 12], [2, 18], [4, 4], [6, 18], [8, 12], [14, 2], [14, 22], [20, 20]], "native_nodes": 318809, "independent_status": "UNKNOWN:timeout"}
+{"fixed_mask": 1, "fixed_cells": [[0, 8], [2, 14], [2, 18], [12, 0], [14, 2], [16, 16], [18, 2], [22, 14]], "native_nodes": 351663, "independent_status": "UNKNOWN:timeout"}
+{"fixed_mask": 1, "fixed_cells": [[0, 12], [0, 16], [2, 18], [6, 2], [8, 16], [12, 0], [18, 22], [20, 4], [22, 6], [22, 14]], "native_nodes": 81405, "independent_status": "UNKNOWN:timeout"}
+{"fixed_mask": 1, "fixed_cells": [[0, 8], [4, 12], [4, 20], [6, 2], [6, 10], [10, 22], [12, 0], [18, 18], [22, 6]], "native_nodes": 224815, "independent_status": "UNKNOWN:timeout"}
+{"fixed_mask": 2, "fixed_cells": [[1, 3], [1, 11], [13, 23], [15, 21], [17, 7], [19, 1], [21, 7], [21, 11], [23, 9]], "native_nodes": 318111, "independent_status": "UNKNOWN:timeout"}
+{"fixed_mask": 1, "fixed_cells": [[0, 8], [0, 12], [2, 2], [2, 18], [4, 4], [6, 22], [12, 0], [22, 10]], "native_nodes": 284115, "independent_status": "UNKNOWN:timeout"}
+{"fixed_mask": 2, "fixed_cells": [[1, 3], [1, 15], [3, 21], [7, 5], [7, 17], [13, 23], [17, 19], [21, 11], [23, 5], [23, 9]], "native_nodes": 80913, "independent_status": "UNKNOWN:timeout"}
+{"fixed_mask": 1, "fixed_cells": [[0, 16], [4, 20], [6, 14], [8, 20], [14, 6], [16, 0], [18, 22], [22, 6], [22, 10]], "native_nodes": 129367, "independent_status": "UNKNOWN:timeout"}
+{"fixed_mask": 2, "fixed_cells": [[1, 11], [5, 3], [5, 19], [17, 23], [19, 5], [21, 15], [23, 5], [23, 17]], "native_nodes": 390735, "independent_status": "UNKNOWN:timeout"}
+{"fixed_mask": 1, "fixed_cells": [[0, 12], [2, 18], [4, 20], [6, 2], [10, 18], [12, 4], [12, 16]], "native_nodes": 203221, "independent_status": "UNKNOWN:timeout"}
+{"fixed_mask": 1, "fixed_cells": [[0, 12], [2, 6], [6, 22], [10, 2], [12, 4], [16, 0], [16, 4], [18, 14], [20, 20]], "native_nodes": 165001, "independent_status": "UNKNOWN:timeout"}
+{"counts": {"UNKNOWN": 40, "EXHAUSTED": 26}, "nodes": 21612738, "independent_replayed": 12, "case_sha256": "d994c28a181d421664553c376b2be721b25270c872b62f15970e68d5c1507300"}

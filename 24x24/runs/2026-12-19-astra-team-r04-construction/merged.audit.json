@@ -1,0 +1,59 @@
+{
+  "rounds": {
+    "residue": {
+      "native": {
+        "EXHAUSTED": 26,
+        "UNKNOWN": 5
+      },
+      "independent": {
+        "UNSAT": 11,
+        "UNKNOWN:timeout": 1
+      },
+      "case_sha256": "a7f7c8b9d890958f0c0ff63d8406c562a3179ad7a1ada08ec1fa9deb0c535c10",
+      "audit_sha256": "b8ecbd9e6e1d2133e7dceda019276506e7cc20815b0fe0883cd4abb12c46d646"
+    },
+    "residue-v2": {
+      "native": {
+        "EXHAUSTED": 37,
+        "UNKNOWN": 9
+      },
+      "independent": {
+        "UNSAT": 24,
+        "UNKNOWN:timeout": 2
+      },
+      "case_sha256": "bdddce26ee433f047cdfe3d9aaf204dd234a35154e3531789e49483776ee7b2f",
+      "audit_sha256": "1b441033e61a61b84e2ce08f1b1c6516e43f03cbe26f2af5b89c5f9774c34295"
+    },
+    "residue-v3": {
+      "native": {
+        "EXHAUSTED": 142,
+        "UNKNOWN": 57
+      },
+      "independent": {
+        "UNSAT": 24,
+        "UNKNOWN:timeout": 2
+      },
+      "case_sha256": "8ed4bbb620cb4c767c2782162f070d044c6827e7145d734e4154ba84ad4c31d9",
+      "audit_sha256": "17315eb1161ddec4827f98022fbd32fe504000a7016d7f778d4f3275aa5cf57f"
+    },
+    "residue-v4": {
+      "native": {
+        "UNKNOWN": 40,
+        "EXHAUSTED": 26
+      },
+      "independent": {
+        "UNKNOWN:timeout": 12
+      },
+      "case_sha256": "d994c28a181d421664553c376b2be721b25270c872b62f15970e68d5c1507300",
+      "audit_sha256": "41e60bd299d826aff3841a6dcc76ff5f14fb43e9747d972a5b3bf3046bf937db"
+    },
+    "complete-pair-audit": {
+      "new_independent": 74,
+      "sha256": "cef1bdd3090bb6df1de149528c57a8614fe397a0bf116f01cd5d6a0fc16e599f"
+    }
+  },
+  "unique_skeletons": 271,
+  "native_exhausted": 231,
+  "concurrent_independent_unsat": 133,
+  "scope": "frozen whole selections and non-selections in one or two mod2 diagonal-coordinate classes only"
+}
