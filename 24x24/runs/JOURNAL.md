@@ -32,3 +32,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Report](2026-12-19-astra-team-r05-construction/REPORT.md) · [replay and pinned inputs](2026-12-19-astra-team-r05-construction/REPLAY.md) · [fixed-profile audit](2026-12-19-astra-team-r05-construction/post-probe/ledger.json).
 - The combined global and lazy searches reached their time limits without a 37-point witness. They do not prove an upper bound.
 - One new complete X/Y/S/D profile (frame 3266699) was excluded; independent clean repeats of native exhaustion and full-geometry PB confirmed it. The result does not exclude its whole S/D class or its boundary frame. The maximum remains 36–37. Next: search genuinely new neighborhoods of the verified 36-point configurations.
+
+## 2026-12-19 · Astra Team R06 · new witness neighborhoods
+
+- [Report](2026-12-19-astra-team-r06-construction/REPORT.md) · [replay](2026-12-19-astra-team-r06-construction/REPLAY.md) · [verified overlap limits](2026-12-19-astra-team-r06-construction/overlap-caps.json).
+- Three new neighborhoods around validated 36-point witnesses were checked. Agreement between distinct exact enumerations supports overlap limits 27, 26, and 27 for any 37-point solution. The stronger native-only limits for two inputs were not fed back as independently confirmed restrictions.
+- The row/column rank experiment found no 37; its best trial still has two forbidden triples. Maximum remains 36–37. Retain the confirmed local limits and do not rerun identical windows.

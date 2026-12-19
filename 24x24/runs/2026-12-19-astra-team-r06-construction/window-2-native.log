@@ -1,0 +1,10 @@
+d 0 subsets 1 capacity-pass 0 max-candidates 0 search-nodes 0 hist 0:1, seconds 4.6368e-05 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 1 subsets 36 capacity-pass 0 max-candidates 0 search-nodes 0 hist 0:36, seconds 9.374e-06 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 2 subsets 630 capacity-pass 0 max-candidates 1 search-nodes 0 hist 0:618,1:12, seconds 0.000106007 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 3 subsets 7140 capacity-pass 0 max-candidates 2 search-nodes 0 hist 0:6648,1:484,2:8, seconds 0.00139005 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 4 subsets 58905 capacity-pass 0 max-candidates 3 search-nodes 0 hist 0:49192,1:9149,2:554,3:10, seconds 0.0102634 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 5 subsets 376992 capacity-pass 0 max-candidates 4 search-nodes 0 hist 0:257100,1:102683,2:15851,3:1307,4:51, seconds 0.0710897 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 6 subsets 1947792 capacity-pass 2 max-candidates 8 search-nodes 5 hist 0:936993,1:721201,2:236349,3:46461,4:6200,5:536,6:50,7:1,8:1, seconds 0.445335 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 7 subsets 8347680 capacity-pass 242 max-candidates 10 search-nodes 541 hist 0:2285173,1:3127107,2:1931047,3:744914,4:206267,5:43889,6:7792,7:1249,8:203,9:37,10:2, seconds 2.14158 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 8 subsets 30260340 capacity-pass 8605 max-candidates 14 search-nodes 20634 hist 0:3506836,1:7976407,2:8504088,3:5783614,4:2870951,5:1118569,6:362085,7:102546,8:26639,9:6568,10:1612,11:333,12:69,13:22,14:1, seconds 7.47865 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 9 subsets 94143280 capacity-pass 223342 max-candidates 19 search-nodes 587461 hist 0:3149683,1:11203173,2:19201513,3:21309362,4:17425915,5:11258976,6:6029041,7:2779373,8:1137387,9:425515,10:149810,11:50002,12:16257,13:5097,14:1538,15:450,16:134,17:41,18:10,19:3, seconds 27.1849 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS

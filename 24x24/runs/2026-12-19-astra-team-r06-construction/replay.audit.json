@@ -1,0 +1,517 @@
+{
+  "windows": {
+    "1": {
+      "input": "new-36-witness.txt",
+      "exact_completed_shells": [
+        {
+          "radius": 0,
+          "subsets": 1,
+          "capacity_pass": 0,
+          "max_candidates": 0,
+          "internal_nodes": 0
+        },
+        {
+          "radius": 1,
+          "subsets": 36,
+          "capacity_pass": 0,
+          "max_candidates": 0,
+          "internal_nodes": 0
+        },
+        {
+          "radius": 2,
+          "subsets": 630,
+          "capacity_pass": 0,
+          "max_candidates": 1,
+          "internal_nodes": 0
+        },
+        {
+          "radius": 3,
+          "subsets": 7140,
+          "capacity_pass": 0,
+          "max_candidates": 2,
+          "internal_nodes": 0
+        },
+        {
+          "radius": 4,
+          "subsets": 58905,
+          "capacity_pass": 1,
+          "max_candidates": 5,
+          "internal_nodes": 2
+        },
+        {
+          "radius": 5,
+          "subsets": 376992,
+          "capacity_pass": 12,
+          "max_candidates": 6,
+          "internal_nodes": 24
+        },
+        {
+          "radius": 6,
+          "subsets": 1947792,
+          "capacity_pass": 327,
+          "max_candidates": 9,
+          "internal_nodes": 712
+        },
+        {
+          "radius": 7,
+          "subsets": 8347680,
+          "capacity_pass": 7193,
+          "max_candidates": 13,
+          "internal_nodes": 16917
+        },
+        {
+          "radius": 8,
+          "subsets": 30260340,
+          "capacity_pass": 143174,
+          "max_candidates": 16,
+          "internal_nodes": 370896
+        },
+        {
+          "radius": 9,
+          "subsets": 94143280,
+          "capacity_pass": 2150818,
+          "max_candidates": 22,
+          "internal_nodes": 6440698
+        }
+      ],
+      "native_sha256": "2f402ffa1b7ef3d5f0b263fcd0c5835386b9ae301fbe7c414053dce274cf5da5",
+      "independent": {
+        "status": "UNKNOWN:timeout",
+        "overlap_at_least": 27,
+        "native_complete_radius": 9,
+        "native_shells": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "full_lines": 3519,
+        "safety_scope": "this single baseline up to eight board isometries",
+        "source_sha256": "029bb58d2b63c8190802e934bc90bfbf7e69b8a8adf4ab43817720f9d14eb3bd",
+        "native_sha256": "2f402ffa1b7ef3d5f0b263fcd0c5835386b9ae301fbe7c414053dce274cf5da5",
+        "elapsed": 40.149
+      },
+      "reverse": {
+        "exhausted_shells": [
+          {
+            "radius": 0,
+            "candidates": 0,
+            "pairs": 0,
+            "nodes": 1,
+            "cover_calls": 0
+          },
+          {
+            "radius": 1,
+            "candidates": 0,
+            "pairs": 0,
+            "nodes": 1,
+            "cover_calls": 0
+          },
+          {
+            "radius": 2,
+            "candidates": 6,
+            "pairs": 0,
+            "nodes": 1,
+            "cover_calls": 16
+          },
+          {
+            "radius": 3,
+            "candidates": 27,
+            "pairs": 10,
+            "nodes": 1,
+            "cover_calls": 391
+          },
+          {
+            "radius": 4,
+            "candidates": 81,
+            "pairs": 102,
+            "nodes": 16,
+            "cover_calls": 3754
+          },
+          {
+            "radius": 5,
+            "candidates": 150,
+            "pairs": 775,
+            "nodes": 300,
+            "cover_calls": 17209
+          },
+          {
+            "radius": 6,
+            "candidates": 213,
+            "pairs": 3304,
+            "nodes": 4093,
+            "cover_calls": 94247
+          },
+          {
+            "radius": 7,
+            "candidates": 240,
+            "pairs": 8987,
+            "nodes": 40092,
+            "cover_calls": 1009056
+          },
+          {
+            "radius": 8,
+            "candidates": 251,
+            "pairs": 17204,
+            "nodes": 322715,
+            "cover_calls": 12084031
+          }
+        ],
+        "sha256": "5f6e12fdb52f360fdbc1511cf49374aab3d42b58850f6b61a2c7606703e02b97"
+      }
+    },
+    "2": {
+      "input": "second-new-36-witness.txt",
+      "exact_completed_shells": [
+        {
+          "radius": 0,
+          "subsets": 1,
+          "capacity_pass": 0,
+          "max_candidates": 0,
+          "internal_nodes": 0
+        },
+        {
+          "radius": 1,
+          "subsets": 36,
+          "capacity_pass": 0,
+          "max_candidates": 0,
+          "internal_nodes": 0
+        },
+        {
+          "radius": 2,
+          "subsets": 630,
+          "capacity_pass": 0,
+          "max_candidates": 1,
+          "internal_nodes": 0
+        },
+        {
+          "radius": 3,
+          "subsets": 7140,
+          "capacity_pass": 0,
+          "max_candidates": 2,
+          "internal_nodes": 0
+        },
+        {
+          "radius": 4,
+          "subsets": 58905,
+          "capacity_pass": 0,
+          "max_candidates": 3,
+          "internal_nodes": 0
+        },
+        {
+          "radius": 5,
+          "subsets": 376992,
+          "capacity_pass": 0,
+          "max_candidates": 4,
+          "internal_nodes": 0
+        },
+        {
+          "radius": 6,
+          "subsets": 1947792,
+          "capacity_pass": 2,
+          "max_candidates": 8,
+          "internal_nodes": 5
+        },
+        {
+          "radius": 7,
+          "subsets": 8347680,
+          "capacity_pass": 242,
+          "max_candidates": 10,
+          "internal_nodes": 541
+        },
+        {
+          "radius": 8,
+          "subsets": 30260340,
+          "capacity_pass": 8605,
+          "max_candidates": 14,
+          "internal_nodes": 20634
+        },
+        {
+          "radius": 9,
+          "subsets": 94143280,
+          "capacity_pass": 223342,
+          "max_candidates": 19,
+          "internal_nodes": 587461
+        }
+      ],
+      "native_sha256": "e38123d2ed8497f86d1c59e5a28c243473ba2af4fe2054b91d17b7274aea8b3f",
+      "independent": {
+        "status": "UNKNOWN:timeout",
+        "overlap_at_least": 27,
+        "native_complete_radius": 9,
+        "native_shells": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "full_lines": 3519,
+        "safety_scope": "this single baseline up to eight board isometries",
+        "source_sha256": "5e61ef5a528714df6646a4d48903bd1a1cfa826753ebbba09073362f7678b252",
+        "native_sha256": "e38123d2ed8497f86d1c59e5a28c243473ba2af4fe2054b91d17b7274aea8b3f",
+        "elapsed": 40.11
+      },
+      "reverse": {
+        "exhausted_shells": [
+          {
+            "radius": 0,
+            "candidates": 0,
+            "pairs": 0,
+            "nodes": 1,
+            "cover_calls": 0
+          },
+          {
+            "radius": 1,
+            "candidates": 0,
+            "pairs": 0,
+            "nodes": 1,
+            "cover_calls": 0
+          },
+          {
+            "radius": 2,
+            "candidates": 3,
+            "pairs": 0,
+            "nodes": 1,
+            "cover_calls": 4
+          },
+          {
+            "radius": 3,
+            "candidates": 16,
+            "pairs": 1,
+            "nodes": 1,
+            "cover_calls": 129
+          },
+          {
+            "radius": 4,
+            "candidates": 58,
+            "pairs": 26,
+            "nodes": 2,
+            "cover_calls": 1778
+          },
+          {
+            "radius": 5,
+            "candidates": 145,
+            "pairs": 353,
+            "nodes": 53,
+            "cover_calls": 12681
+          },
+          {
+            "radius": 6,
+            "candidates": 209,
+            "pairs": 2001,
+            "nodes": 1026,
+            "cover_calls": 44292
+          },
+          {
+            "radius": 7,
+            "candidates": 239,
+            "pairs": 6858,
+            "nodes": 13922,
+            "cover_calls": 334950
+          },
+          {
+            "radius": 8,
+            "candidates": 249,
+            "pairs": 15056,
+            "nodes": 118448,
+            "cover_calls": 4089600
+          },
+          {
+            "radius": 9,
+            "candidates": 252,
+            "pairs": 23414,
+            "nodes": 909746,
+            "cover_calls": 44435314
+          }
+        ],
+        "sha256": "15b9f4159ef26e0d4a0d03021506f7495a705f65efabfa6213ec862c3ccf5c2c"
+      }
+    },
+    "3": {
+      "input": "third-new-36-witness.txt",
+      "exact_completed_shells": [
+        {
+          "radius": 0,
+          "subsets": 1,
+          "capacity_pass": 0,
+          "max_candidates": 0,
+          "internal_nodes": 0
+        },
+        {
+          "radius": 1,
+          "subsets": 36,
+          "capacity_pass": 0,
+          "max_candidates": 0,
+          "internal_nodes": 0
+        },
+        {
+          "radius": 2,
+          "subsets": 630,
+          "capacity_pass": 0,
+          "max_candidates": 1,
+          "internal_nodes": 0
+        },
+        {
+          "radius": 3,
+          "subsets": 7140,
+          "capacity_pass": 0,
+          "max_candidates": 2,
+          "internal_nodes": 0
+        },
+        {
+          "radius": 4,
+          "subsets": 58905,
+          "capacity_pass": 0,
+          "max_candidates": 4,
+          "internal_nodes": 0
+        },
+        {
+          "radius": 5,
+          "subsets": 376992,
+          "capacity_pass": 7,
+          "max_candidates": 6,
+          "internal_nodes": 15
+        },
+        {
+          "radius": 6,
+          "subsets": 1947792,
+          "capacity_pass": 211,
+          "max_candidates": 10,
+          "internal_nodes": 474
+        },
+        {
+          "radius": 7,
+          "subsets": 8347680,
+          "capacity_pass": 6016,
+          "max_candidates": 15,
+          "internal_nodes": 14942
+        },
+        {
+          "radius": 8,
+          "subsets": 30260340,
+          "capacity_pass": 125091,
+          "max_candidates": 21,
+          "internal_nodes": 344551
+        },
+        {
+          "radius": 9,
+          "subsets": 94143280,
+          "capacity_pass": 1906101,
+          "max_candidates": 28,
+          "internal_nodes": 6017335
+        }
+      ],
+      "native_sha256": "b2976304836a1d46ae895e690f6eaf3b4c57de730a5e9055338e8a8c4ab3198a",
+      "independent": {
+        "status": "UNKNOWN:timeout",
+        "overlap_at_least": 27,
+        "native_complete_radius": 9,
+        "native_shells": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "full_lines": 3519,
+        "safety_scope": "this single baseline up to eight board isometries",
+        "source_sha256": "cbb92bf84f161951a17147dceb356daee3b3b2594177e3bfaaabf0c015d4fdf1",
+        "native_sha256": "b2976304836a1d46ae895e690f6eaf3b4c57de730a5e9055338e8a8c4ab3198a",
+        "elapsed": 40.157
+      },
+      "reverse": {
+        "exhausted_shells": [
+          {
+            "radius": 0,
+            "candidates": 0,
+            "pairs": 0,
+            "nodes": 1,
+            "cover_calls": 0
+          },
+          {
+            "radius": 1,
+            "candidates": 0,
+            "pairs": 0,
+            "nodes": 1,
+            "cover_calls": 0
+          },
+          {
+            "radius": 2,
+            "candidates": 5,
+            "pairs": 0,
+            "nodes": 1,
+            "cover_calls": 10
+          },
+          {
+            "radius": 3,
+            "candidates": 23,
+            "pairs": 3,
+            "nodes": 1,
+            "cover_calls": 271
+          },
+          {
+            "radius": 4,
+            "candidates": 82,
+            "pairs": 99,
+            "nodes": 10,
+            "cover_calls": 3808
+          },
+          {
+            "radius": 5,
+            "candidates": 162,
+            "pairs": 726,
+            "nodes": 228,
+            "cover_calls": 18401
+          },
+          {
+            "radius": 6,
+            "candidates": 213,
+            "pairs": 3303,
+            "nodes": 3810,
+            "cover_calls": 89707
+          },
+          {
+            "radius": 7,
+            "candidates": 239,
+            "pairs": 9201,
+            "nodes": 37965,
+            "cover_calls": 982793
+          },
+          {
+            "radius": 8,
+            "candidates": 248,
+            "pairs": 17370,
+            "nodes": 326201,
+            "cover_calls": 12289749
+          }
+        ],
+        "sha256": "3756584ab990dcc1aac9015b67e07128e3205bd6a52b69ec1da69d6b7e6722b1"
+      }
+    }
+  },
+  "rank_36s": {},
+  "rank_or_sat_37": {
+    "rank.near.txt": {
+      "sha256": "70c8bc7f4bc1f9e71b0552b2e18557221ec112845b0357855167c2e9ed75698d",
+      "bad_triples": 2,
+      "valid": false
+    }
+  }
+}

@@ -1,0 +1,8 @@
+START 65 distinct coloured incidence types; seed best 2
+NEW exact triples 2 trials 0 input 1 type 0,0,1,0;0,1,0,0;0,1,0,0;0,1,2,2;0,2,2,3;0,3,4,6;0,4,3,6;1,1,0,0;1,2,2,3;1,4,4,7;1,5,6,10;
+EXHAUSTED finite two-swap type 0,0,1,0;0,1,0,0;0,1,0,0;0,1,2,2;0,2,2,3;0,3,4,6;0,4,3,6;1,1,0,0;1,2,2,3;1,4,4,7;1,5,6,10; source 1 tried 17424
+EXHAUSTED finite two-swap type 0,0,1,0;0,0,1,0;0,0,1,0;0,1,0,0;0,3,2,4;0,4,3,6;0,4,4,7;1,0,1,0;1,1,0,0;1,1,1,1;1,3,3,5;1,3,3,6;1,4,4,8; source 2 tried 17424
+EXHAUSTED finite two-swap type 0,0,1,0;0,1,0,0;0,1,1,1;0,1,1,1;0,4,3,6;0,5,6,10;1,0,1,0;1,1,0,0;1,2,2,3;1,3,3,5;1,6,6,11; source 3 tried 17424
+progress 27262976 accepted 1377143 block offers 2268435 epochs 2268 best 2
+progress 56016896 accepted 2831424 block offers 4663114 epochs 4664 best 2
+END trials 69412291 accepted 3509125 block offers 5777462 finite swaps 52272 epochs 5781 best 2 new local 36 0 elapsed 150

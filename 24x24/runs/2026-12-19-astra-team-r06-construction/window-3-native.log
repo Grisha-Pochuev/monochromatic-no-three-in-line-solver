@@ -1,0 +1,10 @@
+d 0 subsets 1 capacity-pass 0 max-candidates 0 search-nodes 0 hist 0:1, seconds 3.5863e-05 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 1 subsets 36 capacity-pass 0 max-candidates 0 search-nodes 0 hist 0:36, seconds 6.369e-06 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 2 subsets 630 capacity-pass 0 max-candidates 1 search-nodes 0 hist 0:610,1:20, seconds 0.000151514 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 3 subsets 7140 capacity-pass 0 max-candidates 2 search-nodes 0 hist 0:6352,1:772,2:16, seconds 0.00134772 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 4 subsets 58905 capacity-pass 0 max-candidates 4 search-nodes 0 hist 0:44275,1:13287,2:1276,3:62,4:5, seconds 0.0103472 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 5 subsets 376992 capacity-pass 7 max-candidates 6 search-nodes 15 hist 0:210622,1:129424,2:31590,3:4707,4:589,5:53,6:7, seconds 0.0891158 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 6 subsets 1947792 capacity-pass 211 max-candidates 10 search-nodes 474 hist 0:672628,1:754495,2:369949,3:115831,4:27806,5:5783,6:1089,7:180,8:26,9:3,10:2, seconds 0.409838 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 7 subsets 8347680 capacity-pass 6016 max-candidates 15 search-nodes 14942 hist 0:1387514,1:2616850,2:2259874,3:1271486,4:539826,5:189599,6:59371,7:17144,8:4455,9:1133,10:291,11:93,12:32,13:9,14:1,15:2, seconds 1.87413 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 8 subsets 30260340 capacity-pass 125091 max-candidates 21 search-nodes 344551 hist 0:1757752,1:5226286,2:7275390,3:6660729,4:4605838,5:2592147,6:1255336,7:544630,8:217141,9:80463,10:28660,11:10183,12:3540,13:1431,14:489,15:192,16:74,17:38,18:13,19:4,20:2,21:2, seconds 7.95758 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 9 subsets 94143280 capacity-pass 1906101 max-candidates 28 search-nodes 6017335 hist 0:1294735,1:5765112,2:12112519,3:16765772,4:17557070,5:14939695,6:10824603,7:6902423,8:3974958,9:2100292,10:1036355,11:482673,12:216655,13:95667,14:42069,15:18161,16:7811,17:3609,18:1683,19:770,20:347,21:157,22:77,23:37,24:14,25:12,26:2,28:2, seconds 25.2826 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS

@@ -1,0 +1,62 @@
+{
+  "seeds": {
+    "new-36-witness.txt": "029bb58d2b63c8190802e934bc90bfbf7e69b8a8adf4ab43817720f9d14eb3bd",
+    "second-new-36-witness.txt": "5e61ef5a528714df6646a4d48903bd1a1cfa826753ebbba09073362f7678b252",
+    "third-new-36-witness.txt": "cbb92bf84f161951a17147dceb356daee3b3b2594177e3bfaaabf0c015d4fdf1"
+  },
+  "controls": {
+    "published36.txt": "504581bbd87fb2026349d6fc18aa34c8b5eeeed65a0bd6adb4efced96f1bfc6d",
+    "flammen36.txt": "558538c7b1ed4598c2d9cf37f4068e62340e37451be6ce509e21a3b228889d1e",
+    "flammen18-36.txt": "1ec6b6dfc2dac62c7b9fdfb06e94719a5a5823e2184bf8291f5f1f83f75825f8",
+    "multi-series.36.12.txt": "4328c8d52f0f86f42bab8b496dfd34ef37e733e06d2655773eeea427259345a1",
+    "experiment.36.2.txt": "90806b4d3ee8492e46441dedeb187a75ff4a845ada02f382d0a4a0d570b05115",
+    "experiment.36.3.txt": "c58e4a3ab2948c9c0d0149123602e01bd36120cc88ff75a4a35bd7310002b2a4"
+  },
+  "max_overlap_over_eight_isometries": {
+    "new-36-witness.txt": {
+      "new-36-witness.txt": 36,
+      "second-new-36-witness.txt": 7,
+      "third-new-36-witness.txt": 28,
+      "published36.txt": 9,
+      "flammen36.txt": 9,
+      "flammen18-36.txt": 8,
+      "multi-series.36.12.txt": 10,
+      "experiment.36.2.txt": 9,
+      "experiment.36.3.txt": 9
+    },
+    "second-new-36-witness.txt": {
+      "new-36-witness.txt": 7,
+      "second-new-36-witness.txt": 36,
+      "third-new-36-witness.txt": 7,
+      "published36.txt": 6,
+      "flammen36.txt": 6,
+      "flammen18-36.txt": 7,
+      "multi-series.36.12.txt": 8,
+      "experiment.36.2.txt": 6,
+      "experiment.36.3.txt": 6
+    },
+    "third-new-36-witness.txt": {
+      "new-36-witness.txt": 28,
+      "second-new-36-witness.txt": 7,
+      "third-new-36-witness.txt": 36,
+      "published36.txt": 9,
+      "flammen36.txt": 10,
+      "flammen18-36.txt": 9,
+      "multi-series.36.12.txt": 8,
+      "experiment.36.2.txt": 10,
+      "experiment.36.3.txt": 10
+    }
+  },
+  "canonical_sha256": {
+    "new-36-witness.txt": "9a7a9be8b32d423b4b017050da42932f57eea0c9b43cc4ae78dd95e5dcd85449",
+    "second-new-36-witness.txt": "5e61ef5a528714df6646a4d48903bd1a1cfa826753ebbba09073362f7678b252",
+    "third-new-36-witness.txt": "db84db1c5b5a5e711509c166b63f371717e5ff7b950d9d9e4d0b7019d4397abe",
+    "published36.txt": "51f9df433a6b5ec6de75c9034eb4f894e3beff3fdbe97439848fb42a8e45d9ec",
+    "flammen36.txt": "3937aaeecb2f5929619796845f36bd34d3991c35d339e04c18346fba41525053",
+    "flammen18-36.txt": "0fd39ed3380720058b345f85edc34e001b0182abcf302eaffc2a84cfc7783ec3",
+    "multi-series.36.12.txt": "4328c8d52f0f86f42bab8b496dfd34ef37e733e06d2655773eeea427259345a1",
+    "experiment.36.2.txt": "1c7c702d8968ccc416d2e5e6a2d15bfa8d0ee134a97c7df52a42f3f815da38a1",
+    "experiment.36.3.txt": "b454d5745ee4794bedb37f049c5560abd7d1e739be164098d0e7f5cc6f073ea9"
+  },
+  "integer_triples_checked_per_file": 7140
+}

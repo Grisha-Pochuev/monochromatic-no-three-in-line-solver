@@ -1,0 +1,10 @@
+d 0 subsets 1 capacity-pass 0 max-candidates 0 search-nodes 0 hist 0:1, seconds 4.1942e-05 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 1 subsets 36 capacity-pass 0 max-candidates 0 search-nodes 0 hist 0:36, seconds 6.129e-06 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 2 subsets 630 capacity-pass 0 max-candidates 1 search-nodes 0 hist 0:606,1:24, seconds 0.000115811 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 3 subsets 7140 capacity-pass 0 max-candidates 2 search-nodes 0 hist 0:6213,1:894,2:33, seconds 0.00111931 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 4 subsets 58905 capacity-pass 1 max-candidates 5 search-nodes 2 hist 0:42179,1:14786,2:1781,3:151,4:7,5:1, seconds 0.0170799 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 5 subsets 376992 capacity-pass 12 max-candidates 6 search-nodes 24 hist 0:193346,1:136903,2:38430,3:7151,4:1008,5:142,6:12, seconds 0.0885799 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 6 subsets 1947792 capacity-pass 327 max-candidates 9 search-nodes 712 hist 0:590050,1:750184,2:412157,3:145603,4:38896,5:8877,6:1698,7:295,8:28,9:4, seconds 0.431993 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 7 subsets 8347680 capacity-pass 7193 max-candidates 13 search-nodes 16917 hist 0:1158464,1:2426550,2:2321888,3:1429707,4:655910,5:245562,6:79456,7:22950,8:5628,9:1271,10:238,11:47,12:8,13:1, seconds 2.00359 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 8 subsets 30260340 capacity-pass 143174 max-candidates 16 search-nodes 370896 hist 0:1398769,1:4506716,2:6880809,3:6837136,4:5048754,5:2996586,6:1509401,7:671233,8:267762,9:97160,10:31939,11:10107,12:2936,13:774,14:203,15:43,16:12, seconds 7.98416 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS
+d 9 subsets 94143280 capacity-pass 2150818 max-candidates 22 search-nodes 6440698 hist 0:989188,1:4637532,2:10523092,3:15753333,4:17609393,5:15769402,6:11884173,7:7799047,8:4580116,9:2447186,10:1203804,11:550267,12:238455,13:97598,14:38211,15:14483,16:5347,17:1764,18:614,19:192,20:68,21:10,22:5, seconds 28.3444 status NO-WITNESS-WITH-EXACTLY-d-DELETIONS

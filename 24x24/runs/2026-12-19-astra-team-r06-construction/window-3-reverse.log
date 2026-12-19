@@ -1,0 +1,10 @@
+d 0 universe 0 pairs 0 nodes 1 cover calls 0 seconds 3.6263e-05 status EXHAUSTED
+d 1 universe 0 pairs 0 nodes 1 cover calls 0 seconds 1.031e-06 status EXHAUSTED
+d 2 universe 5 pairs 0 nodes 1 cover calls 10 seconds 3.505e-06 status EXHAUSTED
+d 3 universe 23 pairs 3 nodes 1 cover calls 271 seconds 7.9678e-05 status EXHAUSTED
+d 4 universe 82 pairs 99 nodes 10 cover calls 3808 seconds 0.000777927 status EXHAUSTED
+d 5 universe 162 pairs 726 nodes 228 cover calls 18401 seconds 0.00432946 status EXHAUSTED
+d 6 universe 213 pairs 3303 nodes 3810 cover calls 89707 seconds 0.0223843 status EXHAUSTED
+d 7 universe 239 pairs 9201 nodes 37965 cover calls 982793 seconds 0.295344 status EXHAUSTED
+d 8 universe 248 pairs 17370 nodes 326201 cover calls 12289749 seconds 3.95602 status EXHAUSTED
+d 9 universe 251 pairs 24865 nodes 1432576 cover calls 79222551 seconds 30.7309 status UNKNOWN
