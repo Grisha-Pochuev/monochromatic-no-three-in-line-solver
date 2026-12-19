@@ -1,0 +1,271 @@
+{
+  "generator": "Kissat 4.0.4",
+  "generator_commit": "8af8e56f174b778aef3aa45af9f739b2a5f492c2",
+  "proof_check": "Independent DRAT-trim on the exact reconstructed DIMACS checksum.",
+  "traces": [
+    {
+      "archive_bytes": 37148265,
+      "archive_name": "SPROF-20-00024.drat.gz",
+      "archived_gzip_sha256": "074892bead847f387d4b833797274ada2b1466dd2dd2c9fb7b4f9f0622932e8f",
+      "archived_raw_sha256": "890cce59ca3e5004da5c5846c16d1aa7f133f56d39958809269e1b41b87e436c",
+      "bundled": false,
+      "cnf_sha256": "24c2161ff60d056e8db660b664f7275f18da9e06d6be3fc0931490cb573a2f30",
+      "generator_args": [
+        "--no-binary"
+      ],
+      "index": 24,
+      "key": "SPROF-20-00024",
+      "kind": "drat"
+    },
+    {
+      "archive_bytes": 24784885,
+      "archive_name": "SPROF-20-00034.drat.gz",
+      "archived_gzip_sha256": "825e166436b10f3fd1965d601c9afa9293e1fd57b44bb7edf4141a9061b8be9a",
+      "archived_raw_sha256": "528157c696b9bb2c74781233b1b631ae9b2615d55d6c6398a12f187e14326736",
+      "bundled": false,
+      "cnf_sha256": "023152f1f267140a1e95b118454d3fd2b41b45bb8b7a06f8dbeeb027cd08a3e6",
+      "generator_args": [
+        "--no-binary"
+      ],
+      "index": 34,
+      "key": "SPROF-20-00034",
+      "kind": "drat"
+    },
+    {
+      "archive_bytes": 43242883,
+      "archive_name": "SPROF-20-00044.drat.gz",
+      "archived_gzip_sha256": "1e905d2aa446ba8bea1c32ebbc1632006a0c5cefcb003bb65b5ae52377760fc0",
+      "archived_raw_sha256": "453ff072ce87cc3193377dc941c046e42be33dc2b4b2ec7afd40cd7465c14960",
+      "bundled": false,
+      "cnf_sha256": "29d03044893d3ba6a7c687dfb3f6b92561a8bca6beac702975903e07d206e140",
+      "generator_args": [
+        "--no-binary"
+      ],
+      "index": 44,
+      "key": "SPROF-20-00044",
+      "kind": "drat"
+    },
+    {
+      "archive_bytes": 90100560,
+      "archive_name": "SPROF-20-00045.drat.gz",
+      "archived_gzip_sha256": "f4adb3870fd1f97dfd6585be7f8224eb731c39dc8f80881aa4905d29a7fd69a0",
+      "archived_raw_sha256": "4db12b852082925c2051b1a668b16883d0620a7b60f7f26ccee9fa80dff702e2",
+      "bundled": false,
+      "cnf_sha256": "672c0fa40ebe3154b554610db101d8f827f9d2f8318e44ecb25246b3efcabfe0",
+      "generator_args": [
+        "--no-binary"
+      ],
+      "index": 45,
+      "key": "SPROF-20-00045",
+      "kind": "drat"
+    },
+    {
+      "archive_bytes": 63592961,
+      "archive_name": "SPROF-20-00047.drat.gz",
+      "archived_gzip_sha256": "22932de3e220dfcbe5825deaaf29c61cb66690a849be58b43c02fadbe7450476",
+      "archived_raw_sha256": "98eff73c2651f4d0a9e1903209da5731758947ca68aef9481bda360c657e99f7",
+      "bundled": false,
+      "cnf_sha256": "fb2436bb85504ed5fdbf9020954b9b84c1ed6712b5e2b8e03169e10534efb2dd",
+      "generator_args": [
+        "--no-binary"
+      ],
+      "index": 47,
+      "key": "SPROF-20-00047",
+      "kind": "drat"
+    },
+    {
+      "archive_bytes": 20143066,
+      "archive_name": "SPROF-20-00051.drat.gz",
+      "archived_gzip_sha256": "543b5eeffe1e7b3c6e91fb320a245c32e6ff94aedff876e6d4538a5a2b0aa040",
+      "archived_raw_sha256": "3926ed3f2c5915f808645501de2692d6c8cf85b722f7823bda56c40a1cd39eff",
+      "bundled": false,
+      "cnf_sha256": "7dfbdddac54ccfdaa52de30888e8945e4e9a2fa4bcc40f9e7ff952333630e0f0",
+      "generator_args": [
+        "--no-binary"
+      ],
+      "index": 51,
+      "key": "SPROF-20-00051",
+      "kind": "drat"
+    },
+    {
+      "archive_bytes": 4915603,
+      "archive_name": "SPROF-20-00052.drup.gz",
+      "archived_gzip_sha256": "432f809bd72b836ce751b64a50477985a6e9eeeb98da5a288b80e25eaae9b117",
+      "archived_raw_sha256": "a6578dba61b85a3ae0d5ae554994c60cee586bb50dec31f7344da5be51de5489",
+      "bundled": true,
+      "cnf_sha256": "7b9289bec0f418077f38fa6cbafb07e3ee8c29fb8c4e002aa31d0af985b10c95",
+      "generator_args": [],
+      "index": 52,
+      "key": "SPROF-20-00052",
+      "kind": "drup"
+    },
+    {
+      "archive_bytes": 46964794,
+      "archive_name": "SPROF-20-00053.drat.gz",
+      "archived_gzip_sha256": "97c24ac3ba3195d03db185ce7f346486e8f97a714fd3b8e710945cdf9511351c",
+      "archived_raw_sha256": "e7e03db8525378aaf80c1381d5a2948d4430d4804e5542fab220d41504e633b1",
+      "bundled": false,
+      "cnf_sha256": "30e1055a09a9e01ece793e9c9dc584ed112822a3e3291e50ec4fa141b859ba0f",
+      "generator_args": [
+        "--no-binary"
+      ],
+      "index": 53,
+      "key": "SPROF-20-00053",
+      "kind": "drat"
+    },
+    {
+      "archive_bytes": 6866341,
+      "archive_name": "SPROF-20-00054.drat.gz",
+      "archived_gzip_sha256": "5d1bfe6b6c3d63f497491d82d704b1914847be6f05ae5cb44d1261ed81359cb7",
+      "archived_raw_sha256": "f820cca7cd20cb688990d05ae5cad78881e2e293c7b9e5545750da634fb0efde",
+      "bundled": false,
+      "cnf_sha256": "9417a075afcd66c4046cfd8242c2fc6505d13c492be9980b599e67b5b8d84704",
+      "generator_args": [
+        "--no-binary"
+      ],
+      "index": 54,
+      "key": "SPROF-20-00054",
+      "kind": "drat"
+    },
+    {
+      "archive_bytes": 40989361,
+      "archive_name": "SPROF-20-00083.drat.gz",
+      "archived_gzip_sha256": "0f27279930bb91a14955666f28ec5b7913fbdb933769c9430ddf3d1ef1c5bf57",
+      "archived_raw_sha256": "1e431f45c960cce8fc00c05b4d144730a0d899ee145febeaca15f1578893f53b",
+      "bundled": false,
+      "cnf_sha256": "cbacd4153402faa7aefec50749425020529d1610d7b6be5d3b0f665d2190304c",
+      "generator_args": [
+        "--no-binary"
+      ],
+      "index": 83,
+      "key": "SPROF-20-00083",
+      "kind": "drat"
+    },
+    {
+      "archive_bytes": 6267099,
+      "archive_name": "SPROF-20-00093.drat.gz",
+      "archived_gzip_sha256": "9dfe75876f2c348555b37470a663362f0de522f313f534831b55b456147ff0e6",
+      "archived_raw_sha256": "526b00732a36d7891730bc8463863902ef6185c42ffd06a3258f919b45e9cc18",
+      "bundled": false,
+      "cnf_sha256": "5d1d07b9af328bd70cd5e6f334b871f9c935e5ae12d178fdb0ef34f78b35a604",
+      "generator_args": [
+        "--no-binary"
+      ],
+      "index": 93,
+      "key": "SPROF-20-00093",
+      "kind": "drat"
+    },
+    {
+      "archive_bytes": 6570887,
+      "archive_name": "SPROF-20-00106.drup.gz",
+      "archived_gzip_sha256": "508f934733e7773159261b02508b811e83653cbf42e749154e9fc32436ccf9f5",
+      "archived_raw_sha256": "d1a6e1432f41d84aa484c357e8289b2d118e1f4774a3b91c012bf17580e6edae",
+      "bundled": true,
+      "cnf_sha256": "fa37b97cf63a7300256b377e94490ef59f473fd2cc53f710e2fdbce29bb2d74b",
+      "generator_args": [],
+      "index": 106,
+      "key": "SPROF-20-00106",
+      "kind": "drup"
+    },
+    {
+      "archive_bytes": 36609787,
+      "archive_name": "SPROF-20-00120.drat.gz",
+      "archived_gzip_sha256": "fb0d90039113754a810960fc7ee7069bdbb48f8414106db9cc8630c179c7ac2d",
+      "archived_raw_sha256": "2e57d4ea53378302cdc67bfaa34d095e5e46f92a7546b49aaad10f500d030955",
+      "bundled": false,
+      "cnf_sha256": "7d2111f59873d2134d2ba899b9bb808e5cd7376127be442733040fe21b49826a",
+      "generator_args": [
+        "--no-binary"
+      ],
+      "index": 120,
+      "key": "SPROF-20-00120",
+      "kind": "drat"
+    },
+    {
+      "archive_bytes": 3996753,
+      "archive_name": "SPROF-20-00122.drup.gz",
+      "archived_gzip_sha256": "fe204ff66e598008f9daf3c9b763128a56ef200d3beade897e3792314c28f8a4",
+      "archived_raw_sha256": "28364051f8c18ba924f87cfd096c64ec9cba3162d8be21330128f44280319c12",
+      "bundled": true,
+      "cnf_sha256": "c91757f164bdf994226c7ed2f8730b6f77f0d78d237e5e38e47ae677961d7211",
+      "generator_args": [],
+      "index": 122,
+      "key": "SPROF-20-00122",
+      "kind": "drup"
+    },
+    {
+      "archive_bytes": 10471994,
+      "archive_name": "SPTH-20-00045-r.3.drat.gz",
+      "archived_gzip_sha256": "ad9f304a18ba3a72b76a91f6000874a82ec0c844cbc1851864a171a0a72bf339",
+      "archived_raw_sha256": "71d59dcacec000a16c16b0ed8791e1b3672f4e98316fdf25bcc10e31c0419f0c",
+      "bundled": false,
+      "cnf_sha256": "568bacb863fe6e97e32f6cf18ee445a98eda1d4e68310d015338f971b3ceb7f3",
+      "generator_args": [],
+      "index": 45,
+      "key": "SPTH-20-00045-r.3",
+      "kind": "drat"
+    },
+    {
+      "archive_bytes": 24108993,
+      "archive_name": "SPTH-20-00045-r.4.drat.gz",
+      "archived_gzip_sha256": "c002788ad7d2bc260a54fc046254111eefadd330370feb21e07a6c2a98830be4",
+      "archived_raw_sha256": "27fd8f7aa69124bd7ceb78de493e3b206ddf28f2b757cc183a0a3b7737a29778",
+      "bundled": false,
+      "cnf_sha256": "094964a24fb7f2c8b1e503c5ff32c1a99424b8be4072ca3745a874f7e7b8d8ba",
+      "generator_args": [],
+      "index": 45,
+      "key": "SPTH-20-00045-r.4",
+      "kind": "drat"
+    },
+    {
+      "archive_bytes": 3648481,
+      "archive_name": "SPTH-20-00052-r.1.drup.gz",
+      "archived_gzip_sha256": "c61817eb6e5fce202957bbbff1c1ae79b8e361ff3081c0eb53cd200a35b7f042",
+      "archived_raw_sha256": "ef56864ce98db3b362c0574b93cbdc43b0dbc707ef94856db39e5ae6fe4bf991",
+      "bundled": true,
+      "cnf_sha256": "23c5423e76b21079250146618edd79edc55443791d77f6118d3398015fac4af0",
+      "generator_args": [],
+      "index": 52,
+      "key": "SPTH-20-00052-r.1",
+      "kind": "drup"
+    },
+    {
+      "archive_bytes": 6187744,
+      "archive_name": "SPTH-20-00087-r.1.drat.gz",
+      "archived_gzip_sha256": "69ee823921c79847f9bb1bfbf93cac1120a15a3825b43b23c1dd423b7445587d",
+      "archived_raw_sha256": "8fa2a38b651da36d7a90d01f0fc3b7273e72890acc3a58dd1e8fbada9189ad7e",
+      "bundled": false,
+      "cnf_sha256": "b1f562fc10c2c25ca69223b12aa3223166843439f5b7802e73c1a79eb6f8137c",
+      "generator_args": [],
+      "index": 87,
+      "key": "SPTH-20-00087-r.1",
+      "kind": "drat"
+    },
+    {
+      "archive_bytes": 13274774,
+      "archive_name": "SPTH-20-00087-r.2.drat.gz",
+      "archived_gzip_sha256": "bc3759eec856281d6b7e5f987b2bf650667fd19a132e4537536c0d714146df46",
+      "archived_raw_sha256": "4f48507a7bcdd8a26fb10cf48782c95fa754ce8912045b8a3a2cd1bea0742f2f",
+      "bundled": false,
+      "cnf_sha256": "563d9adcad9bab5b3a76bd4327b1df1a2b6ad84f137f6707de25202be77301ab",
+      "generator_args": [],
+      "index": 87,
+      "key": "SPTH-20-00087-r.2",
+      "kind": "drat"
+    },
+    {
+      "archive_bytes": 4276610,
+      "archive_name": "SPTH-20-00087-r.3.drat.gz",
+      "archived_gzip_sha256": "90c9175ce08f8aa98c488abd7614a235533bc955f1a25a59a44b3d84abd1beaf",
+      "archived_raw_sha256": "f81ccfeca30f65e8764b076a8fb41b307838f3b0ed771281f2d581f492076f8c",
+      "bundled": true,
+      "cnf_sha256": "b8c8f6cb44a087c860d2f2aedc118bdb81b918318f888c0fc330e91ffd7d72d9",
+      "generator_args": [],
+      "index": 87,
+      "key": "SPTH-20-00087-r.3",
+      "kind": "drat"
+    }
+  ],
+  "upstream": "https://github.com/arminbiere/kissat/tree/8af8e56f174b778aef3aa45af9f739b2a5f492c2",
+  "vendor_sha256": "9268b6daaf76ea34ea9da503338beddc5539eb783d1a83a37a7af2a028f3b236"
+}

@@ -44,3 +44,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Report](2026-12-19-astra-team-r07-construction/REPORT.md) · [replay](2026-12-19-astra-team-r07-construction/REPLAY.md) · [verified scope](2026-12-19-astra-team-r07-construction/replay.audit.json).
 - The 37-cell diagnostic anchor has two disjoint forbidden triples. Two independent exact enumerations ruled out repairs through nine replacements, hence any valid 37 shares at most 27 cells with this anchor or its geometric images.
 - This is a new neighborhood, not part of the previously closed overlap windows. If continuing locally, the first unchecked shell is ten replacements. The global maximum remains 36–37.
+
+## 2026-12-19 · Astra singleton exclusion · normalized y=20
+
+- [Exact claim and replay archive](2026-12-19-astra-team-r02-single-edge/README.md) · [cover manifest](2026-12-19-astra-team-r02-single-edge/COVER.json) · [trace plan](2026-12-19-astra-team-r02-single-edge/TRACE-PLAN.json).
+- No 37-point even-colour board has exactly (0,20) on the left and two points on each of the other three edges. Exact geometry eliminated 6,392 of 6,596 profiles; all remaining 204 have disjoint checked proof cases. The final profile 45 was independently replayed.
+- This is only the normalized y=20 class and its isometries. The other singleton positions and the all-two cases still need proof. Maximum remains 36–37.
