@@ -68,3 +68,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Replay archive](2026-12-19-astra-team-r04-singleton-y4-moments/README.md) · [report](2026-12-19-astra-team-r04-singleton-y4-moments/REPORT.md) · [exact frontier](2026-12-19-astra-team-r04-singleton-y4-moments/FRONTIER.json).
 - Profile #187 has 24 exact moment cases. Two were ruled out by integer certificates and six by independently verified DRAT. Sixteen remain and the whole profile is still open. Timeout attempts were not counted.
 - The successor can resume from two specified open moment cases with exact mod-3 conditioning. There are still 62 open profiles at y=4 and the board bound remains 36–37.
+
+## 2026-12-19 · Astra singleton R05 · residue-tag split for y=4
+
+- [Replay archive](2026-12-19-astra-team-r05-singleton-y4-tags/README.md) · [report](2026-12-19-astra-team-r05-singleton-y4-tags/REPORT.md) · [exact frontier](2026-12-19-astra-team-r05-singleton-y4-tags/FRONTIER.json).
+- Exact residue tags and verified DRAT close (6,2106) and (6,2142) in profile #187. Three tags were excluded by integer certificates and four by the checked proofs. The total is 10/24; the earlier timed-out combined formula still serves only as a diagnostic.
+- Continue from the 14 open moment nodes without touching R03–R05. The 62 open profiles at y=4 and the full-board interval 36–37 have not changed.
