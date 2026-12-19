@@ -1,18 +1,14 @@
 # 22x22 checkerboard no-three-in-line
 
-Current certified bounds:
+## Final status (2026-12-19)
 
-```text
-33 <= D_mono(22) <= 34
-```
+**Closed by exhaustive computation: `D_mono(22) = 33`.**
 
-`config_33.json` is an independently verified 33-point construction on parity 0. Run:
+- **Lower bound:** [`config_33.json`](config_33.json) is a valid 33-point configuration. Recheck it with `python 22x22/verify_22x22.py` from the repository root.
+- **Upper bound:** The December audit rules out 34 points under the all-lines constraints. The 121 canonical forced-diagonal cases consist of 33 directly excluded cases and 88 split into 2,640 profile cases. The final audit independently checked all 127 jobs then outstanding in the corrected partition, including the remaining subcases of profile 652. They all closed without a 34-point witness. The two checkerboard colours are equivalent by reflection on this even-sized board.
+- **Evidence scope:** This is a computational result. For 1,423 earlier exclusions the audit relies on recorded CP-SAT infeasibility outcomes rather than a standalone formal proof trace per case. The final audit archive is separate; the historical run records below do not, on their own, establish closure.
 
-```bash
-python 22x22/verify_22x22.py
-```
-
-For even board size the two colors are congruent by reflection, so only parity 0 must be proved.
+The bounds and open cases quoted below describe their respective historical checkpoints, not the current status.
 
 ## Exact upper-bound models
 
@@ -156,7 +152,7 @@ Twenty independent full-budget attempts processed the final two exact children:
 
 Source run: https://github.com/Grisha-Pochuev/monochromatic-no-three-in-line-solver/actions/runs/29868888706
 
-## Current status (2026-10-10)
+## Historical status (2026-10-10)
 
 Symmetry audit (`SYMMETRY_AUDIT_2026-07-22.md`): only the 1510 analytic exclusions survive from the
 historical partition; 1130 children were reopened.
