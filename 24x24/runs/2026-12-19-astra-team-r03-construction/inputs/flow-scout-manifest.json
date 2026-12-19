@@ -1,0 +1,7 @@
+{
+  "scope": "even monochromatic 37, exactly 2 on every edge, no corner; constructive proposals only",
+  "no_corner_count": 1365,
+  "sha256": "f10794c9fc22e7197ba2254554f69cea998f82d2756f2bd45661bae52957df91",
+  "immutable_R03_earlier_whitelist": 1374,
+  "note": "A separate optional later input; it does not change any already running PB or rectangle phase."
+}

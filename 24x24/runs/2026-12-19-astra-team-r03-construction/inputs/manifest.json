@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-19T17:20:00Z",
+  "board_coordinates": "even x+y; x,y=0,...,23; S = x+y 0,2,...,46; D = x-y -22,...,22",
+  "no-corner": {
+    "count": 1374,
+    "sha256": "37ee13f8ba0ae5adbe34b5be75686a0cef923320dfcb3c481e6d16fe5d390d77",
+    "source_1378_sha256": "d5ee65e76eac9bd9565aa35ca9213909df0070b83528eb7404222373486a3682",
+    "removed_exact": [
+      "002212222222222221221200 00222222222222222222100",
+      "002212222222222222222000 01122212222222222222200",
+      "010122222222222222222100 01212222222222222212200",
+      "010212222222222222222100 02012222222222222222200"
+    ],
+    "scope": "all four edges exactly two; neither corner; both words separately lex maximum of forward/reverse"
+  },
+  "one-corner": {
+    "count": 66,
+    "sha256": "cbae1e65510ef977ef672d5764ad204c49df2d6365999b687a8a81750b7e9115",
+    "source_header": "Verified one-corner whitelist v20261219-171449Z",
+    "scope": "all four edges exactly two; chosen corner normalized to (0,0); D lex maximum of forward/reverse"
+  },
+  "singleton20": {
+    "count": 8,
+    "sha256": "3de8b1d4b75fff207ab08e3960f9a0dad790198750cfef57804ab8cda2184142",
+    "source_204_sha256": "e888de749abd89b7902f862cfc96406b228e3c3897a292673a96f05ec857e701",
+    "indices_in_source": [
+      24,
+      34,
+      44,
+      45,
+      47,
+      53,
+      83,
+      120
+    ],
+    "scope": "left edge is exactly (0,20); all other edges exactly two; literal base orientation"
+  },
+  "verified-xysd": {
+    "count": 19,
+    "sha256": "4cef407b90707f9e796bc92428c00cd86caabe09e50f3533a6ca857971aa5b57",
+    "source_ledger_sha256": "877d2ecfa8ffa75d6ce7d62ae8336628ae6b35cbf698b876447c45edb084b124",
+    "scope": "fully specified verified four-direction fibres; omit these exact tuples and their board isometries only"
+  },
+  "warning": "Whitelists are necessary conditions only. The geometry and all three branch predicates must still be checked."
+}

@@ -1,0 +1,6 @@
+FLOW START 1365 source S/D roots
+progress 60.0001 trials 407785 full-flows 407785 four-direction 0 full-frame 0 xysd 0 known-profile-skips 0 best 9999 roots 3877
+progress 120 trials 833992 full-flows 833992 four-direction 0 full-frame 0 xysd 0 known-profile-skips 0 best 9999 roots 7957
+progress 180 trials 1272394 full-flows 1272394 four-direction 0 full-frame 0 xysd 0 known-profile-skips 0 best 9999 roots 12143
+progress 240 trials 1712985 full-flows 1712985 four-direction 0 full-frame 0 xysd 0 known-profile-skips 0 best 9999 roots 16358
+END trials 2143787 full-flows 2143787 four-direction 0 full-frame 0 xysd 0 known-profile-skips 0 best 9999 roots 20492

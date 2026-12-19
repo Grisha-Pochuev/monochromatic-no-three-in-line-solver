@@ -1,0 +1,7 @@
+AUDIT {"no_corner_expanded": 5488, "one_corner_0_expanded": 132, "one_corner_1_expanded": 132, "singleton_each_expanded": [8, 8, 8, 8], "transformations_verified_on": 68, "xysd_fully_excluded_expanded": 76}
+START {"phase": "exact", "focus": "global", "line_constraints": 3519, "fixed_xysd_forbidden": 76, "seed": 20261337, "tables": {"no-corner": {"literal_rows": 5488, "decision_nodes": 3166}, "one0": {"literal_rows": 132, "decision_nodes": 280}, "one1": {"literal_rows": 132, "decision_nodes": 280}, "singleton20-0": {"literal_rows": 8, "decision_nodes": 73}, "singleton20-1": {"literal_rows": 8, "decision_nodes": 73}, "singleton20-2": {"literal_rows": 8, "decision_nodes": 73}, "singleton20-3": {"literal_rows": 8, "decision_nodes": 73}}}
+UNKNOWN:timeout after 135.26 models 0 active lines 3519
+UNKNOWN:timeout after 270.27 models 0 active lines 3519
+UNKNOWN:timeout after 405.27 models 0 active lines 3519
+UNKNOWN:timeout after 540.0 models 0 active lines 3519
+END 0 models 3519 active lines 7771 best exact triple count

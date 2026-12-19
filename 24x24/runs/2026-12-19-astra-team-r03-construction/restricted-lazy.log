@@ -1,0 +1,16 @@
+AUDIT {"no_corner_expanded": 5488, "one_corner_0_expanded": 132, "one_corner_1_expanded": 132, "singleton_each_expanded": [8, 8, 8, 8], "transformations_verified_on": 68, "xysd_fully_excluded_expanded": 76}
+START {"phase": "lazy", "focus": "no-corner", "line_constraints": 299, "fixed_xysd_forbidden": 76, "seed": 20261338, "tables": {"no-corner": {"literal_rows": 5488, "decision_nodes": 3166}, "one0": {"literal_rows": 132, "decision_nodes": 280}, "one1": {"literal_rows": 132, "decision_nodes": 280}, "singleton20-0": {"literal_rows": 8, "decision_nodes": 73}, "singleton20-1": {"literal_rows": 8, "decision_nodes": 73}, "singleton20-2": {"literal_rows": 8, "decision_nodes": 73}, "singleton20-3": {"literal_rows": 8, "decision_nodes": 73}}}
+MODEL 1 bad 36 edge counts [2, 2, 2, 2] corners []
+MODEL 2 bad 31 edge counts [2, 2, 2, 2] corners []
+MODEL 3 bad 20 edge counts [2, 2, 2, 2] corners []
+MODEL 4 bad 24 edge counts [2, 2, 2, 2] corners []
+MODEL 5 bad 26 edge counts [2, 2, 2, 2] corners []
+MODEL 6 bad 22 edge counts [2, 2, 2, 2] corners []
+MODEL 7 bad 24 edge counts [2, 2, 2, 2] corners []
+MODEL 8 bad 14 edge counts [2, 2, 2, 2] corners []
+MODEL 9 bad 27 edge counts [2, 2, 2, 2] corners []
+MODEL 10 bad 32 edge counts [2, 2, 2, 2] corners []
+UNKNOWN:timeout after 290.56 models 10 active lines 489
+UNKNOWN:timeout after 423.56 models 10 active lines 489
+UNKNOWN:timeout after 480.0 models 10 active lines 489
+END 10 models 489 active lines 14 best exact triple count

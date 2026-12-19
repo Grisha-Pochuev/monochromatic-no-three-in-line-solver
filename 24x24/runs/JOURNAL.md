@@ -14,3 +14,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Construction report](2026-12-19-astra-team-r02-construction/REPORT.md) · [replay](2026-12-19-astra-team-r02-construction/REPLAY.md) · [verified profile ledger](2026-12-19-astra-team-r02-construction/VERIFIED-PROFILES.json).
 - Three additional 36-point monochromatic witnesses passed all collinearity checks. No valid 37-point witness was found. Multiple exact checks independently ruled out 19 distinct complete four-family occupancy profiles, not 19 diagonal-only classes or the entire board. The profile ledger is usable by the zero-corner search without duplicating those exact cases.
 - The next construction round starts from the surviving diagonal profiles maintained by the three exclusion branches. Do not rerun these 19 fixed profiles or treat the 37-point four-direction relaxation as a valid complete arrangement. Current board bounds remain 36–37.
+
+## 2026-12-19 · Astra Team R03 · construction
+
+- [Report](2026-12-19-astra-team-r03-construction/REPORT.md) · [replay and next steps](2026-12-19-astra-team-r03-construction/REPLAY.md) · [exact ledger](2026-12-19-astra-team-r03-construction/final-exact/ledger.jsonl).
+- One new complete X/Y/S/D profile (frame 4578467) was excluded by exhausted native enumeration and a separate full-geometry PB check. Both were independently rerun from a clean copy. No R02 profile was counted again, and an entire S/D class was not excluded.
+- The timed global, restricted lazy, rectangle and flow searches did not yield a 37-point witness. The exact board maximum remains 36–37. The next round works on modular fragments rather than repeating these searches.

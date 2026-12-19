@@ -1,0 +1,12 @@
+loaded roots 1374 admissible distinct seeds 19
+NEW rectwalk triples 47 turns 0 cycle 1
+NEW rectwalk triples 36 turns 899 cycle 2
+NEW rectwalk triples 20 turns 2725 cycle 4
+NEW rectwalk triples 18 turns 6003 cycle 7
+NEW rectwalk triples 14 turns 9609 cycle 11
+NEW rectwalk triples 5 turns 10534 cycle 12
+progress 60.003 turns 2815744 trials 99562311 feasible 110100 applied 35553 roots 11 xysd 2049 best 5 XY-moves 141 SD-moves 35412
+progress 120.006 turns 5566208 trials 196811250 feasible 221665 applied 70887 roots 11 xysd 3410 best 5 XY-moves 245 SD-moves 70642
+progress 180.009 turns 8375552 trials 296235374 feasible 332784 applied 107074 roots 11 xysd 4456 best 5 XY-moves 359 SD-moves 106715
+progress 240.013 turns 11174144 trials 395218678 feasible 442098 applied 141939 roots 11 xysd 5402 best 5 XY-moves 480 SD-moves 141459
+END turns 14018816 trials 495863101 feasible 554151 applied 177588 roots 11 xysd 6187 best 5 XY-moves 580 SD-moves 177008

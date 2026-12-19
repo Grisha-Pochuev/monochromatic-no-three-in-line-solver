@@ -1,0 +1,56 @@
+{
+  "coordinate_controls": {
+    "restricted-lazy/best-trial.txt": {
+      "bad_triples": 14,
+      "valid_37": false,
+      "literal_edges": [
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 4578467
+    },
+    "rectwalk.near.txt": {
+      "bad_triples": 5,
+      "valid_37": false,
+      "literal_edges": [
+        [
+          10,
+          12
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "corners": [],
+      "canonical_nocorner_key": 4808640
+    }
+  },
+  "ledger": {
+    "EXHAUSTED_AND_INDEPENDENT_PB_UNSAT": 1
+  },
+  "all_line_witnesses": {}
+}
