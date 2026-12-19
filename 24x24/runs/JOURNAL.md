@@ -119,3 +119,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Scope and proof](2026-12-19-astra-team-r10-construction/REPORT.md) · [replay](2026-12-19-astra-team-r10-construction/REPLAY.md) · [exact ledger](2026-12-19-astra-team-r10-construction/verified.audit.json).
 - Closed first exterior index 19 only, at exactly eleven replacements about the pinned away anchor. All 231 second slots closed: 220 exhaustive searches, one exact pair exclusion, ten tail capacity exclusions. No timeout or valid 37 in this scope.
 - Combined with R09, 16 of 251 first-index shards are exact exclusions for this anchor and distance. The whole-board maximum remains 36 or 37.
+
+## 2026-12-20 · R11 · no-corner joint residue census
+
+- [Report and replay](2026-12-19-astra-team-r11-no-corner-joint-census/REPORT.md) · [72 attempted pairs](2026-12-19-astra-team-r11-no-corner-joint-census/ATTEMPTED.keys) · [manifest](2026-12-19-astra-team-r11-no-corner-joint-census/SHA256SUMS).
+- Tested a joint modulo-3 census and selector-conditioned physical quotas on 72 canonical S/D pairs outside the 325 previously attempted pairs. The cold check reproduced the 120 positive controls and the empty exclusion ledger.
+- No complete S/D pair was excluded. All 72 tested pairs remain open; no historic frontier is certified by this run. Continue on other pairs or with a different filter, not with repeated timeouts. The whole-board maximum remains 36 or 37.
