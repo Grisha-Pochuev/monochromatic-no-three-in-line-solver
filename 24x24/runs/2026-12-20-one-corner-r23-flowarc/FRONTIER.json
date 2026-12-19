@@ -1,0 +1,28 @@
+{
+  "anchors_open": 384,
+  "archived_drat_included": false,
+  "base_anchors_open": 387,
+  "base_profiles_open": 29,
+  "base_public_commit": "9b6f5aa6bcaac41762fc7a01b22711f504072a3d",
+  "new_verified_drat": 3,
+  "pending_sha256": "76399c3792a3f44c04e3996285263bca79bac81cf7b11c025fdba31be0d6bc37",
+  "previous_verified_drat": 125,
+  "prior_pending_sha256": "3e29d02a39edfa12a34a3b66db09c433e34d307caae9e9cd65711fb32232781d",
+  "profiles_excluded": 35876,
+  "profiles_open": 28,
+  "profiles_total": 35904,
+  "scope": "24x24 one corner, all edges two",
+  "target": "100222222222222222222000 01122222222222222221200",
+  "target_anchors": [
+    18,
+    19,
+    20
+  ],
+  "target_remaining": 0,
+  "total_verified_drat": 128,
+  "whole_board_closed": false,
+  "whole_board_range": [
+    36,
+    37
+  ]
+}

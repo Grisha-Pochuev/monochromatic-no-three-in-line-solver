@@ -1,0 +1,8 @@
+__pycache__/
+lane.lock
+drat-trim24
+*.cnf
+SAT-drat-proofs/
+cold-drat24-verification.json
+board24-drat-*/
+board24-drat-replay-*/

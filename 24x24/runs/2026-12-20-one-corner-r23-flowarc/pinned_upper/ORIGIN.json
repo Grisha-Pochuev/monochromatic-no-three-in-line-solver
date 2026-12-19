@@ -1,0 +1,23 @@
+{
+  "repo": "Grisha-Pochuev/monochromatic-no-three-in-line-solver",
+  "rev": "67517fff38e14f32f198bc2acbe5d8947bb6625c",
+  "path": "24x24/runs/2026-12-19-astra-first-pass/upper/",
+  "blob_sha": {
+    "README.md": "90c8b591c5acfa3d7d9b172c6c9eaa4856f566e1",
+    "manifest.json": "50e3169f564e9e83cd9c056c3f01ee6fd9b0e0c8",
+    "corner_verify.py": "e2b8965ac06f55ea82a9cd6bbdbad08b8946262f",
+    "Cohen-36.json": "b448981bf48ad27a143b8f517c74f7b29d574bad",
+    "audit24.cpp": "5e3792d9538bb8c67521ebb19478819f7f849ac8",
+    "far_replay.py": "e7cc7a02501497bf61b3d83c2a1065910ca69726",
+    "verify24.py": "31c2c053f4898bcdfe6208b03652b83c9ecbc46e",
+    "bridge24.py": "f44577d477f76508731a61972518c7e52c239f12",
+    "dual_certificates.json": "5dd0bdc575531094a2dfc60934e6193f66b5dc63",
+    "far_screen_ind.cpp": "c59924046b16b29ee1cd22a9ba6629f4f729392b",
+    "far_cuts_ind.cpp": "70d341af7e7338b8c127acc60df4f53169664619",
+    "exact24.cpp": "dfd8b33a386bf6df9c07dba7fa387ba56775534f",
+    "Cohen-LICENSE.txt": "ca1ceecdf4d8988bb915c06ff7f4cbed2b110e36",
+    "RUN_LOG.md": "4bd545ddb08da7e784837251c6f64e1386da253a",
+    "far-edge.json.gz": "299a8c7cd0df2f8de5516e520d885edefad39f77"
+  },
+  "far_open_extract_crc_verified": true
+}

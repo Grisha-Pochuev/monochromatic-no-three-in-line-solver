@@ -131,3 +131,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Replay archive](2026-12-19-astra-team-r09-singleton-y4-axis-remaining/README.md) · [report](2026-12-19-astra-team-r09-singleton-y4-axis-remaining/REPORT.md) · [moment frontier](2026-12-19-astra-team-r09-singleton-y4-axis-remaining/FRONTIER.json) · [remaining y=4 profiles](2026-12-19-astra-team-r09-singleton-y4-axis-remaining/PROFILE_FRONTIER.json).
 - Closed the last four exact moment nodes of profile #187. Cold replay verified all 21 supplied DRAT traces and the complete 15-tag cover for those four nodes; #187 is now excluded in its entirety (24/24).
 - This excludes one y=4 profile, not the whole y=4 singleton case. Exactly 61 other y=4 profiles in this ledger remain open, and the whole-board maximum is still either 36 or 37.
+
+## 2026-12-20 · R23 · one-corner all-two forced-switch audit
+
+- [Report and fresh replay](2026-12-20-one-corner-r23-flowarc/REPORT.md) · [three exact formula specifications](2026-12-20-one-corner-r23-flowarc/PROOF-PLAN.jsonl) · [frontier](2026-12-20-one-corner-r23-flowarc/FRONTIER.json) · [384 remaining anchors](2026-12-20-one-corner-r23-flowarc/remaining-384-anchors.keys).
+- For this subclass only, the three remaining anchors @18, @19 and @20 of the named target profile were excluded by independently checked new DRAT on the strengthened formulas. The exact residual is now 28 profiles / 384 anchors; no conclusion beyond 36–37 follows for the whole board.
+- The independent switch-cost audit and generator are public. The archived DRAT payloads are not included; use the documented fresh generation and independent check if reproducing those exclusions.
