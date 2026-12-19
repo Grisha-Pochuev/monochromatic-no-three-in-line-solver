@@ -53,7 +53,7 @@ For odd `n`, the two colors have different sizes. In that case it is useful to r
 
 ## Current verified results
 
-The repository records exact closed cases and active frontier packages separately. A case should be marked as closed only when both sides are independently checkable: a lower-bound construction and an upper-bound certificate or exhaustive search record.
+The repository records exact closed cases and active frontier packages separately. Each final board-closure commit must update this README and include (1) a coordinate witness and a small independent checker and (2) a complete upper-bound certificate or a full independently reproducible exhaustive-search package. The upper-bound package must include the exact case cover, inputs, verification commands and hashes. A timeout or an archived solver status alone is not an independently checkable certificate. Explicitly label the public evidence level when a computational result is known but its independent certificate is still in preparation.
 
 | Board size | Recorded result | Status | Verification record |
 |---:|---:|---|---|
@@ -62,7 +62,7 @@ The repository records exact closed cases and active frontier packages separatel
 | `19×19` | `D_mono(19) = 29` | closed | `19x19/`, `python 19x19/verify_19x19.py` |
 | `20×20` | `D_mono(20) = 30` | closed | `20x20/`, `python 20x20/verify_20x20.py`, [final exact run](https://github.com/Grisha-Pochuev/monochromatic-no-three-in-line-solver/actions/runs/29103139466) |
 | `21×21` | `D_mono(21) = 32` | closed | `21x21/`, `python 21x21/verify_21x21.py`, [final exact run](https://github.com/Grisha-Pochuev/monochromatic-no-three-in-line-solver/actions/runs/29531523646) |
-| `22×22` | `D_mono(22) = 33` | closed by exhaustive computation | [22×22 result and audit notes](22x22/README.md) |
+| `22×22` | `D_mono(22) = 33` | closed by exhaustive computation; independent certificate in preparation | [22×22 result and audit notes](22x22/README.md) |
 
 For the `18×18` case, the repository records a verified 27-point construction and the recalculation workflow used to rule out a 28-point configuration. The relevant working package is in `18x18/`, and the GitHub Actions workflow is `.github/workflows/n18-search.yml`.
 
