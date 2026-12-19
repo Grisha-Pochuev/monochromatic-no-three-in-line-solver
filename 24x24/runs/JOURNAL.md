@@ -62,3 +62,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Report](2026-12-19-astra-team-r08-construction/REPORT.md) · [replay](2026-12-19-astra-team-r08-construction/REPLAY.md) · [scope and checked results](2026-12-19-astra-team-r08-construction/replay.audit.json).
 - Extending R07 without redoing the lower shells, a packed exterior-first exact solver covered all 251 disjoint first-cell cases of the tenth shell (238 exhausted and 13 ruled out at entry). It found no 37. The independent small fixtures check the packing and cover routine, not the full shell with a second algorithm.
 - Combined with R07, the new local limit is 26 cells in common with the diagnostic anchor or an isometric image. The next local shell is eleven replacements; the full board remains 36–37.
+
+## 2026-12-19 · Astra singleton R04 · moment split for y=4
+
+- [Replay archive](2026-12-19-astra-team-r04-singleton-y4-moments/README.md) · [report](2026-12-19-astra-team-r04-singleton-y4-moments/REPORT.md) · [exact frontier](2026-12-19-astra-team-r04-singleton-y4-moments/FRONTIER.json).
+- Profile #187 has 24 exact moment cases. Two were ruled out by integer certificates and six by independently verified DRAT. Sixteen remain and the whole profile is still open. Timeout attempts were not counted.
+- The successor can resume from two specified open moment cases with exact mod-3 conditioning. There are still 62 open profiles at y=4 and the board bound remains 36–37.
