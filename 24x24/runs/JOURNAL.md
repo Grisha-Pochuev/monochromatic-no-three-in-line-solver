@@ -85,3 +85,8 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 
 - [Report](2026-12-19-astra-team-r09-construction/REPORT.md) · [replay](2026-12-19-astra-team-r09-construction/REPLAY.md) · [next cases](2026-12-19-astra-team-r09-construction/NEXT.md).
 - The eleventh repair shell has 15 of 251 exact first-exterior cases verified: four replayed after recovery and eleven newly exhausted. Cases 1, 6 and 19 ended UNKNOWN; cases 2, 3 and 20–250 were not entered. The full eleven-replacement shell is not excluded, and the global maximum remains 36–37.
+
+## 2026-12-20 · independent checkerboard 24x24 no-corner profile proof
+
+- [Proof and replay](2026-12-20-astra-no-corner-r09-independent/REPORT.md) · [exact ledger](2026-12-20-astra-no-corner-r09-independent/independent-ledger.json).
+- One explicitly named diagonal pair in the no-corner all-two case was independently excluded by exact geometric residue branches and 30 verified integer dual leaves. The candidate list selected the pair, but no external blacklist or historic exclusion is used in its proof. This does not establish a total residual count or alter the 36–37 bound.
