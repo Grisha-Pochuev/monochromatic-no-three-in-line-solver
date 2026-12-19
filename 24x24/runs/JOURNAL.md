@@ -108,3 +108,8 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Replay archive](2026-12-19-astra-team-r08-singleton-y4-axis/README.md) · [report](2026-12-19-astra-team-r08-singleton-y4-axis/REPORT.md) · [continuation frontier](2026-12-19-astra-team-r08-singleton-y4-axis/FRONTIER.json).
 - Exact axis occupancy recovered the full three-tag cover for (6,2138) in profile #187: one strict integer cut and two independently checked DRAT traces. The separate cold replay from the archive passed. The profile now has 20 of 24 moment cases excluded.
 - Four moment cases in this profile remain open. The y=4 frontier is still 62 diagonal profiles, and the full-board maximum remains 36 or 37.
+
+## 2026-12-20 · one-corner all-two R22 reconstruction kit
+
+- [Scope and reconstruction](2026-12-19-one-corner-r22-repro/REPORT.md) · [exact frontier](2026-12-19-one-corner-r22-repro/FRONTIER.json) · [387 open anchors](2026-12-19-one-corner-r22-repro/remaining-387-anchors.keys).
+- For this subclass only, 35,875 of 35,904 canonical diagonal profiles are excluded; 29 profiles and 387 anchors remain. The kit includes the exact integer certificates and recipes for all 125 recorded checked DRAT cases, not the archived DRAT files. All 125 DIMACS hashes were regenerated and matched; a fresh proof still requires independent verification. The whole-board maximum remains 36–37.

@@ -1,0 +1,17 @@
+{
+  "anchors_open": 387,
+  "key_sha256": "3e29d02a39edfa12a34a3b66db09c433e34d307caae9e9cd65711fb32232781d",
+  "profiles_enumerated": 35904,
+  "profiles_excluded": 35875,
+  "profiles_open": 29,
+  "recorded_cold_formal_drat": 125,
+  "replayed_independent_integer_anchor_cuts": 1050,
+  "replayed_integer_root_cuts": 291,
+  "replayed_integer_split_leaves": 31580,
+  "scope": "24x24 one corner, all edges two",
+  "whole_board_closed": false,
+  "whole_board_range": [
+    36,
+    37
+  ]
+}
