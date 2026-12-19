@@ -96,3 +96,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Report and replay](2026-12-20-astra-no-corner-r10-independent/REPORT.md) · [exact five profiles](2026-12-20-astra-no-corner-r10-independent/ROOTS.json).
 - Five more complete diagonal pairs in the no-corner all-two case are independently excluded, with exact residue splits and integer dual witnesses. The candidate list is not a premise of the proofs. This is distinct from the previous single-profile certificate and not a global residual count.
 - Whole-board maximum remains 36–37. Retain the explicitly proved profile list; the legacy frontier without its proof bytes is not a certified exclusion.
+
+## 2026-12-20 · singleton y=4 R07 recovery
+
+- [Replay archives](2026-12-19-astra-team-r07-recovery-singleton-y4/README.md) · [report](2026-12-19-astra-team-r07-recovery-singleton-y4/REPORT.md) · [continuation frontier](2026-12-19-astra-team-r07-recovery-singleton-y4/FRONTIER.json).
+- Seven lost moment certificates for profile #187 were reconstructed and independently checked. Eleven exact integer tag cuts and 15 checked DRAT traces exclude all tags of those seven nodes; 19 of 24 moment nodes are now independently supported by durable files.
+- The five remaining moment nodes are listed in the continuation frontier. The y=4 frontier is still 62 full diagonal profiles, and the whole board remains bounded by 36 and 37.

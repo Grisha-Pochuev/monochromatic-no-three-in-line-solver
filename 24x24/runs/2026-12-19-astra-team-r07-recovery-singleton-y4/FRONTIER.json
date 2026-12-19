@@ -1,0 +1,131 @@
+{
+  "details": {
+    "(4, 2112)": {
+      "drat_tags": 3,
+      "strict_weighted_tags": 0,
+      "unknown_tags": []
+    },
+    "(4, 2120)": {
+      "drat_tags": 2,
+      "strict_weighted_tags": 0,
+      "unknown_tags": []
+    },
+    "(4, 2132)": {
+      "drat_tags": 3,
+      "strict_weighted_tags": 0,
+      "unknown_tags": []
+    },
+    "(6, 2110)": {
+      "drat_tags": 3,
+      "strict_weighted_tags": 0,
+      "unknown_tags": []
+    },
+    "(6, 2114)": {
+      "drat_tags": 1,
+      "strict_weighted_tags": 2,
+      "unknown_tags": []
+    },
+    "(6, 2130)": {
+      "drat_tags": 4,
+      "strict_weighted_tags": 5,
+      "unknown_tags": []
+    },
+    "(6, 2134)": {
+      "drat_tags": 4,
+      "strict_weighted_tags": 4,
+      "unknown_tags": []
+    }
+  },
+  "new_verified_moment_nodes": [
+    [
+      6,
+      2110
+    ],
+    [
+      6,
+      2134
+    ],
+    [
+      4,
+      2120
+    ],
+    [
+      4,
+      2132
+    ],
+    [
+      6,
+      2114
+    ],
+    [
+      6,
+      2130
+    ],
+    [
+      4,
+      2112
+    ]
+  ],
+  "prescribed_only": [
+    [
+      6,
+      2110
+    ],
+    [
+      6,
+      2134
+    ],
+    [
+      4,
+      2120
+    ],
+    [
+      4,
+      2132
+    ],
+    [
+      6,
+      2114
+    ],
+    [
+      6,
+      2130
+    ],
+    [
+      4,
+      2112
+    ]
+  ],
+  "profile": 187,
+  "published_seed": "cf5d9c1b001927baf6c1ceb0ad5c68b0f565e95a",
+  "remaining_moment_nodes": [
+    [
+      4,
+      2124
+    ],
+    [
+      6,
+      2118
+    ],
+    [
+      6,
+      2122
+    ],
+    [
+      6,
+      2126
+    ],
+    [
+      6,
+      2138
+    ]
+  ],
+  "seed_verified_moment_nodes": 12,
+  "stage": "prescribed recovery sweep finished",
+  "verified_moment_nodes": 19,
+  "whole_board_maximum_interval": [
+    36,
+    37
+  ],
+  "y": 4
+}
