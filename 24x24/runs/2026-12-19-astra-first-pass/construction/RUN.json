@@ -1,0 +1,437 @@
+{
+  "date": "2026-12-19",
+  "problem": "monochromatic no-three-in-line on a 24 x 24 board",
+  "rigorous_global_interval": [
+    36,
+    37
+  ],
+  "target_37": "not found; remains open in this work",
+  "own_witnesses": 3,
+  "transpose": {
+    "generic_output": [
+      "CASE color 0 mode 2 c 0 d 0 target 37 seed 34561 nodes 418613 status EXHAUSTED"
+    ],
+    "fixed_point_output": [
+      "fixed 0 budget -8 UNSAT arithmetic",
+      "fixed 1 budget 9 nodes 327 UNSAT",
+      "fixed 2 budget 24 nodes 716 UNSAT",
+      "fixed 3 budget 11 nodes 652 UNSAT",
+      "fixed 4 budget 0 nodes 13 UNSAT",
+      "fixed 5 budget -9 UNSAT arithmetic",
+      "fixed 6 budget -16 UNSAT arithmetic",
+      "fixed 7 budget -24 UNSAT arithmetic",
+      "fixed 8 budget -34 UNSAT arithmetic",
+      "fixed 9 budget -46 UNSAT arithmetic",
+      "fixed 10 budget -54 UNSAT arithmetic",
+      "fixed 11 budget -58 UNSAT arithmetic"
+    ]
+  },
+  "neighbourhoods": {
+    "Cohen": [
+      {
+        "deleted": 0,
+        "subsets": 1,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 1,
+        "subsets": 36,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 2,
+        "subsets": 630,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 3,
+        "subsets": 7140,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 4,
+        "subsets": 58905,
+        "capacity_pass": 2,
+        "nodes": 4,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 5,
+        "subsets": 376992,
+        "capacity_pass": 10,
+        "nodes": 20,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 6,
+        "subsets": 1947792,
+        "capacity_pass": 104,
+        "nodes": 215,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 7,
+        "subsets": 8347680,
+        "capacity_pass": 2488,
+        "nodes": 5541,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 8,
+        "subsets": 30260340,
+        "capacity_pass": 66777,
+        "nodes": 164370,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 9,
+        "subsets": 94143280,
+        "capacity_pass": 1302322,
+        "nodes": 3706010,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 10,
+        "subsets": 254186856,
+        "capacity_pass": 16135765,
+        "nodes": 57115572,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 11,
+        "subsets": 600805296,
+        "capacity_pass": 122542551,
+        "nodes": 610078303,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      }
+    ],
+    "order19_crop": [
+      {
+        "deleted": 0,
+        "subsets": 1,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 1,
+        "subsets": 36,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 2,
+        "subsets": 630,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 3,
+        "subsets": 7140,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 4,
+        "subsets": 58905,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 5,
+        "subsets": 376992,
+        "capacity_pass": 4,
+        "nodes": 8,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 6,
+        "subsets": 1947792,
+        "capacity_pass": 138,
+        "nodes": 307,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 7,
+        "subsets": 8347680,
+        "capacity_pass": 3341,
+        "nodes": 7987,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 8,
+        "subsets": 30260340,
+        "capacity_pass": 62403,
+        "nodes": 163604,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 9,
+        "subsets": 94143280,
+        "capacity_pass": 965501,
+        "nodes": 2836168,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 10,
+        "subsets": 254186856,
+        "capacity_pass": 11530229,
+        "nodes": 40140825,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      }
+    ],
+    "order18_rotate": [
+      {
+        "deleted": 0,
+        "subsets": 1,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 1,
+        "subsets": 36,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 2,
+        "subsets": 630,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 3,
+        "subsets": 7140,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 4,
+        "subsets": 58905,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 5,
+        "subsets": 376992,
+        "capacity_pass": 25,
+        "nodes": 55,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 6,
+        "subsets": 1947792,
+        "capacity_pass": 499,
+        "nodes": 1182,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 7,
+        "subsets": 8347680,
+        "capacity_pass": 8787,
+        "nodes": 22361,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 8,
+        "subsets": 30260340,
+        "capacity_pass": 131529,
+        "nodes": 366121,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 9,
+        "subsets": 94143280,
+        "capacity_pass": 1670659,
+        "nodes": 5268798,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 10,
+        "subsets": 254186856,
+        "capacity_pass": 16515325,
+        "nodes": 62918112,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      }
+    ],
+    "stochastic": [
+      {
+        "deleted": 0,
+        "subsets": 1,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 1,
+        "subsets": 36,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 2,
+        "subsets": 630,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 3,
+        "subsets": 7140,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 4,
+        "subsets": 58905,
+        "capacity_pass": 0,
+        "nodes": 0,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 5,
+        "subsets": 376992,
+        "capacity_pass": 1,
+        "nodes": 2,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 6,
+        "subsets": 1947792,
+        "capacity_pass": 69,
+        "nodes": 148,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 7,
+        "subsets": 8347680,
+        "capacity_pass": 2320,
+        "nodes": 5294,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 8,
+        "subsets": 30260340,
+        "capacity_pass": 58945,
+        "nodes": 144994,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 9,
+        "subsets": 94143280,
+        "capacity_pass": 1131340,
+        "nodes": 3115374,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      },
+      {
+        "deleted": 10,
+        "subsets": 254186856,
+        "capacity_pass": 14785367,
+        "nodes": 48837263,
+        "status": "NO-WITNESS-WITH-EXACTLY-d-DELETIONS"
+      }
+    ]
+  },
+  "translated": {
+    "overlap_threshold": 29,
+    "placements": [
+      31,
+      25,
+      35,
+      25
+    ],
+    "deletion_choices": [
+      3171932,
+      1369133,
+      1418034,
+      1369133
+    ],
+    "capacity_pass": [
+      49,
+      317,
+      387,
+      35
+    ],
+    "witnesses_of_37": 0
+  },
+  "affine": {
+    "overlap_threshold": 32,
+    "orders": [
+      18,
+      19
+    ],
+    "source_orbits": [
+      19204,
+      32577
+    ],
+    "eligible_placements": [
+      41523,
+      32038
+    ],
+    "unique_windows": [
+      41025,
+      31760
+    ],
+    "deletion_choices": [
+      1421942,
+      678318
+    ],
+    "capacity_pass": [
+      4,
+      1
+    ],
+    "bad_triples_in_last_candidates": [
+      5,
+      5,
+      5,
+      7,
+      6
+    ],
+    "witnesses_of_37": 0
+  },
+  "two_source_unions": {
+    "exact_search_nodes": 15566,
+    "integer_cover_certificates": 36,
+    "witnesses_of_37": 0
+  },
+  "five_replacements": {
+    "per_example_deletion_choices": 376992,
+    "per_example_capacity_pass": [
+      96,
+      39,
+      164,
+      22,
+      43,
+      127
+    ],
+    "new_witnesses_of_36": 0
+  },
+  "heuristic": {
+    "closest_rejected_37_collinear_triples": 1,
+    "stochastic_36_seed": 20261221,
+    "last_trial_seed": 20261222,
+    "last_trial_wall_seconds": 210,
+    "last_trial_moves": 18245632,
+    "last_trial_minimum_bad_triples": 3,
+    "note": "Heuristic trial counts establish no upper bound."
+  }
+}

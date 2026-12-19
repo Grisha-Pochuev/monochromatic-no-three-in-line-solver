@@ -1,0 +1,42 @@
+Public base: 36 witness and all 7,140 triples; even 4-projection dual <=8046/213<38. Odd colour by reflection.
+For x=0={(0,y)}, y=2,12,20, the other three edges have two points by the 165-unit budget alone.
+Both-corner independent DP: 14641 frames, 1599 passed = 423 orbits; {'root_orbits': 421, 'root_frames': 1591, 'tree_nodes': 6, 'tree_cuts': 4, 'tree_orbits': 2, 'tree_frames': 8} unresolved []
+Raw 33275; passing 7002
+ROOT replay 7002 checked, contradictions 5917
+For 37 with (0,0) and (0,22), the bottom edge forces another point (b,0).
+b; projection cuts; additional integral LP cuts; open relaxation; unchecked
+2; 3025; 0; 0; 0
+4; 2641; 384; 0; 0
+6; 2044; 652; 329; 0
+8; 2044; 840; 141; 0
+10; 2188; 787; 50; 0
+12; 2270; 734; 21; 0
+14; 2140; 826; 59; 0
+16; 2044; 827; 154; 0
+18; 2144; 550; 331; 0
+20; 2708; 317; 0; 0
+22; 3025; 0; 0; 0
+Excluded b values: [2, 4, 20, 22]
+TOTAL 26273 5917 1085 0
+y=2: pairs 55 = root-forced 19 + first dual 8 + full tree 7 + TBD 21; trees {'nodes': 211, 'cuts': 152}
+y=4: pairs 55 = root-forced 0 + first dual 12 + full tree 7 + TBD 36; trees {'nodes': 244, 'cuts': 175}
+y=6: pairs 55 = root-forced 0 + first dual 3 + full tree 2 + TBD 50; trees {'nodes': 84, 'cuts': 57}
+y=8: pairs 55 = root-forced 0 + first dual 2 + full tree 3 + TBD 50; trees {'nodes': 67, 'cuts': 47}
+y=10: pairs 55 = root-forced 0 + first dual 5 + full tree 0 + TBD 50; trees {}
+y=12: pairs 55 = root-forced 0 + first dual 5 + full tree 0 + TBD 50; trees {}
+y=14: pairs 55 = root-forced 0 + first dual 5 + full tree 0 + TBD 50; trees {}
+y=16: pairs 55 = root-forced 0 + first dual 2 + full tree 3 + TBD 50; trees {'nodes': 42, 'cuts': 30}
+y=18: pairs 55 = root-forced 0 + first dual 2 + full tree 3 + TBD 50; trees {'nodes': 143, 'cuts': 101}
+y=20: pairs 55 = root-forced 10 + first dual 5 + full tree 5 + TBD 35; trees {'nodes': 232, 'cuts': 165}
+linear-2-10-14 VERIFIED 454241 300295
+Cohen singleton y= 2 pending bottom pairs= 20
+Cohen singleton y= 4 pending bottom pairs= 36
+Cohen singleton y= 6 pending bottom pairs= 50
+Cohen singleton y= 8 pending bottom pairs= 50
+Cohen singleton y= 10 pending bottom pairs= 50
+Cohen singleton y= 12 pending bottom pairs= 50
+Cohen singleton y= 14 pending bottom pairs= 50
+Cohen singleton y= 16 pending bottom pairs= 50
+Cohen singleton y= 18 pending bottom pairs= 50
+Cohen singleton y= 20 pending bottom pairs= 35
+Fast audit passed; it did NOT prove the (0,2) exclusion. Run without --fast for all 21 native proofs.
