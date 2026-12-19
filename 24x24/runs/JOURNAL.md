@@ -137,3 +137,9 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Report and fresh replay](2026-12-20-one-corner-r23-flowarc/REPORT.md) · [three exact formula specifications](2026-12-20-one-corner-r23-flowarc/PROOF-PLAN.jsonl) · [frontier](2026-12-20-one-corner-r23-flowarc/FRONTIER.json) · [384 remaining anchors](2026-12-20-one-corner-r23-flowarc/remaining-384-anchors.keys).
 - For this subclass only, the three remaining anchors @18, @19 and @20 of the named target profile were excluded by independently checked new DRAT on the strengthened formulas. The exact residual is now 28 profiles / 384 anchors; no conclusion beyond 36–37 follows for the whole board.
 - The independent switch-cost audit and generator are public. The archived DRAT payloads are not included; use the documented fresh generation and independent check if reproducing those exclusions.
+
+## 2026-12-20 · singleton y=4 R10 completes diagonal profile #274
+
+- [Replay archive](2026-12-19-astra-team-r10-singleton-y4-min-cover/README.md) · [report](2026-12-19-astra-team-r10-singleton-y4-min-cover/REPORT.md) · [complete ranking](2026-12-19-astra-team-r10-singleton-y4-min-cover/RANKING.json) · [continuation frontier](2026-12-19-astra-team-r10-singleton-y4-min-cover/FRONTIER.json).
+- Ranked all 61 prior profiles by their predicted exact moment/tag cover. #274 and #201 tied at 50 admissible pairs; #274 had 16 rather than 17 moments. Only #274 was examined for exclusion.
+- The complete 16-moment cover of #274 is now excluded: seven exact integer moment cuts, 32 further exact integer tag cuts and two independently checked DRAT traces. Cold proof and ranking replays passed. The other 60 y=4 profiles remain open; the whole-board maximum is unchanged at 36 or 37.

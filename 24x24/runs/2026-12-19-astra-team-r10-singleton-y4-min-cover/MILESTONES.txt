@@ -1,0 +1,5 @@
+274 (4, 2180) t0-broad INDEPENDENT COMPRESSED DRAT REPLAY
+274 (4, 2180) tag 0: broad=DRAT; line=None; unresolved=[]
+274 (6, 2170) t0-broad INDEPENDENT COMPRESSED DRAT REPLAY
+274 (6, 2170) tag 0: broad=DRAT; line=None; unresolved=[]
+Exact covers for #274: {'closed': 16, 'total': 16}; 60 still-open y=4 profiles; complete R10 selected-profile sweep

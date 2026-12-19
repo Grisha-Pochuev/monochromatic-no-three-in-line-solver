@@ -1,0 +1,1174 @@
+{
+  "all": [
+    {
+      "full_root_free": 255,
+      "id": 274,
+      "moment_count": 16,
+      "pair_count": 50,
+      "pinned_r03_branch": "cheap-00274.json.gz",
+      "pinned_r03_branch_sha256": "8ebb458afd1d86337ab6c09f0146f8eda16f4d9454ff92ef5f7f7c918b4ef22d",
+      "ranks": [
+        50,
+        16,
+        255,
+        274
+      ],
+      "words": [
+        "002122222222222222222000",
+        "00222222222222222222100"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 201,
+      "moment_count": 17,
+      "pair_count": 50,
+      "pinned_r03_branch": "cheap-00201.json.gz",
+      "pinned_r03_branch_sha256": "f95c5d9e0d7f0c9029f9a157c1162fa97fe7e710b5b99e88e6e060b59ea93657",
+      "ranks": [
+        50,
+        17,
+        254,
+        201
+      ],
+      "words": [
+        "001222222222222222222000",
+        "01122222222222222222100"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 80,
+      "moment_count": 25,
+      "pair_count": 73,
+      "pinned_r03_branch": "cheap-00080.json.gz",
+      "pinned_r03_branch_sha256": "88c8b888104cc212c6a3b1127ea4cce393d3bdaeda69198ae01c6015ecb3669c",
+      "ranks": [
+        73,
+        25,
+        256,
+        80
+      ],
+      "words": [
+        "001222122222222222222100",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 255,
+      "id": 290,
+      "moment_count": 22,
+      "pair_count": 79,
+      "pinned_r03_branch": "cheap-00290.json.gz",
+      "pinned_r03_branch_sha256": "0ddf4b9131b58aa16e06bd58879416f72d0efd0d3dd230e780d77b075e004216",
+      "ranks": [
+        79,
+        22,
+        255,
+        290
+      ],
+      "words": [
+        "002212222222222222222000",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 25,
+      "moment_count": 28,
+      "pair_count": 81,
+      "pinned_r03_branch": "cheap-00025.json.gz",
+      "pinned_r03_branch_sha256": "fae69ddb5174895a651800abe9a9f3ea54b6933e0ea0808783c80168612419a7",
+      "ranks": [
+        81,
+        28,
+        254,
+        25
+      ],
+      "words": [
+        "001122222222222222221200",
+        "01022222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 31,
+      "moment_count": 28,
+      "pair_count": 81,
+      "pinned_r03_branch": "cheap-00031.json.gz",
+      "pinned_r03_branch_sha256": "cc87144aef86aae9f5da210a3de539960e1fe90e4d603b1bc656f8ff4b5b7290",
+      "ranks": [
+        81,
+        28,
+        254,
+        31
+      ],
+      "words": [
+        "001122222222222222222010",
+        "00212222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 84,
+      "moment_count": 23,
+      "pair_count": 83,
+      "pinned_r03_branch": "cheap-00084.json.gz",
+      "pinned_r03_branch_sha256": "5db9d0a2bc272753d00558bbec4a84ab880e9bd1510022800d05e28e4ac133b2",
+      "ranks": [
+        83,
+        23,
+        256,
+        84
+      ],
+      "words": [
+        "001222222222222222122100",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 253,
+      "id": 276,
+      "moment_count": 23,
+      "pair_count": 84,
+      "pinned_r03_branch": "cheap-00276.json.gz",
+      "pinned_r03_branch_sha256": "53c15147f8e0b53e3a678849fe120d4692bb8b809726f1ee42b42d8106f9aa43",
+      "ranks": [
+        84,
+        23,
+        253,
+        276
+      ],
+      "words": [
+        "002122222222222222222000",
+        "01022222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 255,
+      "id": 268,
+      "moment_count": 26,
+      "pair_count": 95,
+      "pinned_r03_branch": "cheap-00268.json.gz",
+      "pinned_r03_branch_sha256": "e7d93322ed649d9d8fa299609b0354395e5074e364bdd20aa96494f4e086c151",
+      "ranks": [
+        95,
+        26,
+        255,
+        268
+      ],
+      "words": [
+        "002122222222222222222000",
+        "00212222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 228,
+      "moment_count": 32,
+      "pair_count": 96,
+      "pinned_r03_branch": "cheap-00228.json.gz",
+      "pinned_r03_branch_sha256": "d88183ca688f8e09330419f78a598d34b496ef06ce3e2c1046a3c54e7525cc5a",
+      "ranks": [
+        96,
+        32,
+        254,
+        228
+      ],
+      "words": [
+        "002022222222222222221200",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 253,
+      "id": 192,
+      "moment_count": 26,
+      "pair_count": 97,
+      "pinned_r03_branch": "cheap-00192.json.gz",
+      "pinned_r03_branch_sha256": "5cbf5de67eaa0256bb31ecf9ee84933733edddde9ea7037af1c28d1444d80606",
+      "ranks": [
+        97,
+        26,
+        253,
+        192
+      ],
+      "words": [
+        "001222222222222222222000",
+        "01022222222222222222110"
+      ]
+    },
+    {
+      "full_root_free": 252,
+      "id": 239,
+      "moment_count": 33,
+      "pair_count": 99,
+      "pinned_r03_branch": "cheap-00239.json.gz",
+      "pinned_r03_branch_sha256": "07aee97b6583b6cb4ff12b40169c8452a396c438e01bae91bf0e0344373ccda9",
+      "ranks": [
+        99,
+        33,
+        252,
+        239
+      ],
+      "words": [
+        "002022222222222222222100",
+        "01022222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 34,
+      "moment_count": 26,
+      "pair_count": 104,
+      "pinned_r03_branch": "cheap-00034.json.gz",
+      "pinned_r03_branch_sha256": "24b4b7d978538f2ff8794121114ddcb3a93f3594d61d5d6007b232c438fd7e1b",
+      "ranks": [
+        104,
+        26,
+        254,
+        34
+      ],
+      "words": [
+        "001122222222222222222010",
+        "00222222222222222222100"
+      ]
+    },
+    {
+      "full_root_free": 259,
+      "id": 58,
+      "moment_count": 26,
+      "pair_count": 105,
+      "pinned_r03_branch": "cheap-00058.json.gz",
+      "pinned_r03_branch_sha256": "baf2e78016b85e1a36ab3faeee2292ba2813775a32147b3696ed2c4d919ede54",
+      "ranks": [
+        105,
+        26,
+        259,
+        58
+      ],
+      "words": [
+        "001122222222222222222100",
+        "01122222222222222222100"
+      ]
+    },
+    {
+      "full_root_free": 255,
+      "id": 160,
+      "moment_count": 28,
+      "pair_count": 108,
+      "pinned_r03_branch": "cheap-00160.json.gz",
+      "pinned_r03_branch_sha256": "addfd214743024f05c970c2b942e8f1b8322f48ae3d6f8a49135d7def8bf4df4",
+      "ranks": [
+        108,
+        28,
+        255,
+        160
+      ],
+      "words": [
+        "001222222222222222222000",
+        "00122222222222222221210"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 136,
+      "moment_count": 26,
+      "pair_count": 111,
+      "pinned_r03_branch": "cheap-00136.json.gz",
+      "pinned_r03_branch_sha256": "f61a7bb993ac33feb491c7a36822d54cfc68d0e37912193d595ce302d84b3d62",
+      "ranks": [
+        111,
+        26,
+        256,
+        136
+      ],
+      "words": [
+        "001222222222222222221100",
+        "00222222222222222222100"
+      ]
+    },
+    {
+      "full_root_free": 255,
+      "id": 169,
+      "moment_count": 29,
+      "pair_count": 118,
+      "pinned_r03_branch": "cheap-00169.json.gz",
+      "pinned_r03_branch_sha256": "9547d184463b8dd3425838c7f2960cfa1145badc38671213d09e9842585a5c05",
+      "ranks": [
+        118,
+        29,
+        255,
+        169
+      ],
+      "words": [
+        "001222222222222222222000",
+        "00212222222222222222110"
+      ]
+    },
+    {
+      "full_root_free": 260,
+      "id": 252,
+      "moment_count": 29,
+      "pair_count": 118,
+      "pinned_r03_branch": "cheap-00252.json.gz",
+      "pinned_r03_branch_sha256": "17465be65e5684fae279478abfb5067f087cc1d116cf6fe5f84f41f11f01fe79",
+      "ranks": [
+        118,
+        29,
+        260,
+        252
+      ],
+      "words": [
+        "002122222222222222221100",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 251,
+      "id": 185,
+      "moment_count": 27,
+      "pair_count": 120,
+      "pinned_r03_branch": "cheap-00185.json.gz",
+      "pinned_r03_branch_sha256": "fd9cf047a2a7049c62007f17025b23af27c67a101e448b5422ad7c1242a9bc9f",
+      "ranks": [
+        120,
+        27,
+        251,
+        185
+      ],
+      "words": [
+        "001222222222222222222000",
+        "00222222222222222221200"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 195,
+      "moment_count": 27,
+      "pair_count": 123,
+      "pinned_r03_branch": "cheap-00195.json.gz",
+      "pinned_r03_branch_sha256": "711fbe1a04fcd87ccba4eedb86ad6cb587a8fc19250a3a5ccdf785dc3043f5c6",
+      "ranks": [
+        123,
+        27,
+        254,
+        195
+      ],
+      "words": [
+        "001222222222222222222000",
+        "01112222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 259,
+      "id": 55,
+      "moment_count": 34,
+      "pair_count": 127,
+      "pinned_r03_branch": "cheap-00055.json.gz",
+      "pinned_r03_branch_sha256": "87f433a7bb91fdf455cceb7f52ddb2ea93f88c1c9a5e5ddae0cf3a8c38ca20b3",
+      "ranks": [
+        127,
+        34,
+        259,
+        55
+      ],
+      "words": [
+        "001122222222222222222100",
+        "01112222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 66,
+      "moment_count": 33,
+      "pair_count": 128,
+      "pinned_r03_branch": "cheap-00066.json.gz",
+      "pinned_r03_branch_sha256": "454edcdeacb7b63acde12dc1a5d0192180c0a124f01b0c4acea361a31223535e",
+      "ranks": [
+        128,
+        33,
+        254,
+        66
+      ],
+      "words": [
+        "001212222222222222222010",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 260,
+      "id": 45,
+      "moment_count": 33,
+      "pair_count": 128,
+      "pinned_r03_branch": "cheap-00045.json.gz",
+      "pinned_r03_branch_sha256": "5c766b638fb5f8daa44f774af784581621fed0be8f4a0fc4344487f617a71b38",
+      "ranks": [
+        128,
+        33,
+        260,
+        45
+      ],
+      "words": [
+        "001122222222222222222100",
+        "00212222222222222222110"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 24,
+      "moment_count": 28,
+      "pair_count": 133,
+      "pinned_r03_branch": "cheap-00024.json.gz",
+      "pinned_r03_branch_sha256": "a5eb6340815ea2afa178c4c8edf8cdb0e736fa06e76ff055f69d181823b2c155",
+      "ranks": [
+        133,
+        28,
+        256,
+        24
+      ],
+      "words": [
+        "001122222222222222221200",
+        "00222222222222222222100"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 21,
+      "moment_count": 34,
+      "pair_count": 136,
+      "pinned_r03_branch": "cheap-00021.json.gz",
+      "pinned_r03_branch_sha256": "9461ab03de29ca81917ad316806d410b375c23696e119e25fbb5b302ee140a8e",
+      "ranks": [
+        136,
+        34,
+        256,
+        21
+      ],
+      "words": [
+        "001122222222222222221200",
+        "00212222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 238,
+      "moment_count": 29,
+      "pair_count": 144,
+      "pinned_r03_branch": "cheap-00238.json.gz",
+      "pinned_r03_branch_sha256": "0133918b0dac11b5545b7a9e7a55307b7054b1497fb11c42a281f5be45ee41ba",
+      "ranks": [
+        144,
+        29,
+        254,
+        238
+      ],
+      "words": [
+        "002022222222222222222100",
+        "00222222222222222222100"
+      ]
+    },
+    {
+      "full_root_free": 260,
+      "id": 127,
+      "moment_count": 32,
+      "pair_count": 144,
+      "pinned_r03_branch": "cheap-00127.json.gz",
+      "pinned_r03_branch_sha256": "d8aab247aa983c14f09484f78face9bb25e2e7d81cfd1d3641b26f12e17cde03",
+      "ranks": [
+        144,
+        32,
+        260,
+        127
+      ],
+      "words": [
+        "001222222222222222221100",
+        "00122222222222222222110"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 14,
+      "moment_count": 34,
+      "pair_count": 155,
+      "pinned_r03_branch": "cheap-00014.json.gz",
+      "pinned_r03_branch_sha256": "ebe6f638597d17b35114593d5e82d1fd951fa0bae874995a4591fcd37d215d16",
+      "ranks": [
+        155,
+        34,
+        256,
+        14
+      ],
+      "words": [
+        "001122222222222222212200",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 138,
+      "moment_count": 30,
+      "pair_count": 156,
+      "pinned_r03_branch": "cheap-00138.json.gz",
+      "pinned_r03_branch_sha256": "31c382c7d45bbd8ccf1860ed738fbb6c10e238b0c02b0a184755abb31613ca08",
+      "ranks": [
+        156,
+        30,
+        254,
+        138
+      ],
+      "words": [
+        "001222222222222222221100",
+        "01022222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 260,
+      "id": 69,
+      "moment_count": 33,
+      "pair_count": 157,
+      "pinned_r03_branch": "cheap-00069.json.gz",
+      "pinned_r03_branch_sha256": "ab29ef240e868053b53d0e4a32f35c1d6fd77aec19928ad85467dc265bb91077",
+      "ranks": [
+        157,
+        33,
+        260,
+        69
+      ],
+      "words": [
+        "001212222222222222222100",
+        "00122222222222222222110"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 235,
+      "moment_count": 36,
+      "pair_count": 167,
+      "pinned_r03_branch": "cheap-00235.json.gz",
+      "pinned_r03_branch_sha256": "df38ae000d63324ae83de32ccb32a8d72b14c392a1f916ada1ece6a151193d11",
+      "ranks": [
+        167,
+        36,
+        254,
+        235
+      ],
+      "words": [
+        "002022222222222222222100",
+        "00212222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 51,
+      "moment_count": 30,
+      "pair_count": 171,
+      "pinned_r03_branch": "cheap-00051.json.gz",
+      "pinned_r03_branch_sha256": "00f107d71574574e98ac9e88f940b9e1cb58c916764f04ad4b256280b8b6ed74",
+      "ranks": [
+        171,
+        30,
+        254,
+        51
+      ],
+      "words": [
+        "001122222222222222222100",
+        "00222222222222222222010"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 130,
+      "moment_count": 33,
+      "pair_count": 171,
+      "pinned_r03_branch": "cheap-00130.json.gz",
+      "pinned_r03_branch_sha256": "a688c1a580d192b648d0706cf2063cb85629919f5530d4754316f8d19743045c",
+      "ranks": [
+        171,
+        33,
+        256,
+        130
+      ],
+      "words": [
+        "001222222222222222221100",
+        "00212222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 64,
+      "moment_count": 36,
+      "pair_count": 171,
+      "pinned_r03_branch": "cheap-00064.json.gz",
+      "pinned_r03_branch_sha256": "5948e91f9c223fd250b5e26f720a1e4411ad8fbce7f5b43b58477f4cc859016a",
+      "ranks": [
+        171,
+        36,
+        256,
+        64
+      ],
+      "words": [
+        "001212222222222222221200",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 114,
+      "moment_count": 33,
+      "pair_count": 172,
+      "pinned_r03_branch": "cheap-00114.json.gz",
+      "pinned_r03_branch_sha256": "f1dd2f6605a57727b87f9892071444c01c6735be29f646ab554d72cf92b3e3d4",
+      "ranks": [
+        172,
+        33,
+        254,
+        114
+      ],
+      "words": [
+        "001222222222222222221010",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 74,
+      "moment_count": 32,
+      "pair_count": 178,
+      "pinned_r03_branch": "cheap-00074.json.gz",
+      "pinned_r03_branch_sha256": "02460fc59fadfc718767f62de5f913b115f6b751e8466febb09adf04f39a7f2b",
+      "ranks": [
+        178,
+        32,
+        256,
+        74
+      ],
+      "words": [
+        "001212222222222222222100",
+        "00222222222222222222100"
+      ]
+    },
+    {
+      "full_root_free": 260,
+      "id": 242,
+      "moment_count": 36,
+      "pair_count": 179,
+      "pinned_r03_branch": "cheap-00242.json.gz",
+      "pinned_r03_branch_sha256": "c5a32a81c60026a7b888b78f00e2d95cdb70c8cec04d4fa3f3aa83fe9be2ab51",
+      "ranks": [
+        179,
+        36,
+        260,
+        242
+      ],
+      "words": [
+        "002112222222222222222100",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 75,
+      "moment_count": 36,
+      "pair_count": 182,
+      "pinned_r03_branch": "cheap-00075.json.gz",
+      "pinned_r03_branch_sha256": "e9911c12d3a5469f2a12b8b4937c277176e1e22a45360b513dcca632db28b0f4",
+      "ranks": [
+        182,
+        36,
+        254,
+        75
+      ],
+      "words": [
+        "001212222222222222222100",
+        "01022222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 251,
+      "id": 172,
+      "moment_count": 33,
+      "pair_count": 190,
+      "pinned_r03_branch": "cheap-00172.json.gz",
+      "pinned_r03_branch_sha256": "c232c1995f997a3b9b7c4fdeac17e12927d2d1a1ce41207eeee151e7bad0a0d8",
+      "ranks": [
+        190,
+        33,
+        251,
+        172
+      ],
+      "words": [
+        "001222222222222222222000",
+        "00221222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 249,
+      "id": 104,
+      "moment_count": 36,
+      "pair_count": 202,
+      "pinned_r03_branch": "adaptive-00104.json.gz",
+      "pinned_r03_branch_sha256": "5cd73ffe879998e06a4c7e9faf7d1aaaee904c6fc81df2a2d5a8d58c9cf7f157",
+      "ranks": [
+        202,
+        36,
+        249,
+        104
+      ],
+      "words": [
+        "001222222222222222220200",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 50,
+      "moment_count": 33,
+      "pair_count": 205,
+      "pinned_r03_branch": "cheap-00050.json.gz",
+      "pinned_r03_branch_sha256": "183f1db81a2e8c32299df209a759e3c23b581d876e8c3b032fd5c53bfd6d3787",
+      "ranks": [
+        205,
+        33,
+        256,
+        50
+      ],
+      "words": [
+        "001122222222222222222100",
+        "00222222222222222221200"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 71,
+      "moment_count": 39,
+      "pair_count": 229,
+      "pinned_r03_branch": "cheap-00071.json.gz",
+      "pinned_r03_branch_sha256": "79c88e984a5d5160f652a71a89f2b10a9b553c8aaf34e1ab508f01775a31728e",
+      "ranks": [
+        229,
+        39,
+        256,
+        71
+      ],
+      "words": [
+        "001212222222222222222100",
+        "00212222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 92,
+      "moment_count": 39,
+      "pair_count": 239,
+      "pinned_r03_branch": "cheap-00092.json.gz",
+      "pinned_r03_branch_sha256": "2cc7786025838d640691c5aa0c1eb978bd04cd68c32fc9210bd171ac9ec794a7",
+      "ranks": [
+        239,
+        39,
+        256,
+        92
+      ],
+      "words": [
+        "001222222222222222212100",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 47,
+      "moment_count": 40,
+      "pair_count": 241,
+      "pinned_r03_branch": "cheap-00047.json.gz",
+      "pinned_r03_branch_sha256": "ca843ce353e997fe7affd7dafd5dd431771518c38d2fe5e38ece4fa11c8d707e",
+      "ranks": [
+        241,
+        40,
+        256,
+        47
+      ],
+      "words": [
+        "001122222222222222222100",
+        "00221222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 78,
+      "moment_count": 42,
+      "pair_count": 282,
+      "pinned_r03_branch": "cheap-00078.json.gz",
+      "pinned_r03_branch_sha256": "da2741c63492144664cb07377b4a9019a6d2f40030fe7d094c6b2d3d8f0541e6",
+      "ranks": [
+        282,
+        42,
+        256,
+        78
+      ],
+      "words": [
+        "001221222222222222222100",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 251,
+      "id": 188,
+      "moment_count": 51,
+      "pair_count": 388,
+      "pinned_r03_branch": "cheap-00188.json.gz",
+      "pinned_r03_branch_sha256": "e1cb84695cd6bb1416340b569dcf98716cdea2e8f16138914788917df54ac5c6",
+      "ranks": [
+        388,
+        51,
+        251,
+        188
+      ],
+      "words": [
+        "001222222222222222222000",
+        "00222222222222222222100"
+      ]
+    },
+    {
+      "full_root_free": 255,
+      "id": 266,
+      "moment_count": 54,
+      "pair_count": 422,
+      "pinned_r03_branch": "cheap-00266.json.gz",
+      "pinned_r03_branch_sha256": "b01590e68aafea70f39e47df1c8bf9a3429347b9dee0bee059e638a193da8886",
+      "ranks": [
+        422,
+        54,
+        255,
+        266
+      ],
+      "words": [
+        "002122222222222222222000",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 255,
+      "id": 163,
+      "moment_count": 56,
+      "pair_count": 453,
+      "pinned_r03_branch": "cheap-00163.json.gz",
+      "pinned_r03_branch_sha256": "af57821b81e66178d91aa2680114f4c3736f3271e24543f3ddc4c045b9746c0b",
+      "ranks": [
+        453,
+        56,
+        255,
+        163
+      ],
+      "words": [
+        "001222222222222222222000",
+        "00122222222222222222110"
+      ]
+    },
+    {
+      "full_root_free": 249,
+      "id": 193,
+      "moment_count": 60,
+      "pair_count": 495,
+      "pinned_r03_branch": "cheap-00193.json.gz",
+      "pinned_r03_branch_sha256": "7a17fcf3bdc75f5b4d8b493711308cf71022e154b24c3d2434cd637431f20dfa",
+      "ranks": [
+        495,
+        60,
+        249,
+        193
+      ],
+      "words": [
+        "001222222222222222222000",
+        "01022222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 30,
+      "moment_count": 61,
+      "pair_count": 514,
+      "pinned_r03_branch": "cheap-00030.json.gz",
+      "pinned_r03_branch_sha256": "333a8eb6990c47d83c01288d81ff7dc07d89f9246c4798452e8fc10d91fd39ae",
+      "ranks": [
+        514,
+        61,
+        254,
+        30
+      ],
+      "words": [
+        "001122222222222222222010",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 260,
+      "id": 43,
+      "moment_count": 64,
+      "pair_count": 530,
+      "pinned_r03_branch": "cheap-00043.json.gz",
+      "pinned_r03_branch_sha256": "e9a6cb65f1485e5060ab8db6ab906ed7e29dabd267c3a245f78ae5bf7a6b156f",
+      "ranks": [
+        530,
+        64,
+        260,
+        43
+      ],
+      "words": [
+        "001122222222222222222100",
+        "00122222222222222222110"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 52,
+      "moment_count": 60,
+      "pair_count": 540,
+      "pinned_r03_branch": "cheap-00052.json.gz",
+      "pinned_r03_branch_sha256": "64b32a8e5d1e7dbf2665cb1c3da452d3145578309fc0cb4f5cda5bf860a92191",
+      "ranks": [
+        540,
+        60,
+        256,
+        52
+      ],
+      "words": [
+        "001122222222222222222100",
+        "00222222222222222222100"
+      ]
+    },
+    {
+      "full_root_free": 251,
+      "id": 170,
+      "moment_count": 64,
+      "pair_count": 546,
+      "pinned_r03_branch": "cheap-00170.json.gz",
+      "pinned_r03_branch_sha256": "5b043384e9c40d1859d73689ddb067e679afb0d5d093de82eddb27b2768838c8",
+      "ranks": [
+        546,
+        64,
+        251,
+        170
+      ],
+      "words": [
+        "001222222222222222222000",
+        "00212222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 54,
+      "moment_count": 61,
+      "pair_count": 556,
+      "pinned_r03_branch": "cheap-00054.json.gz",
+      "pinned_r03_branch_sha256": "1c209941c6dee6374d35419f6ba7d4bd35d57b2665542b10e2a00716af480028",
+      "ranks": [
+        556,
+        61,
+        254,
+        54
+      ],
+      "words": [
+        "001122222222222222222100",
+        "01022222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 128,
+      "moment_count": 66,
+      "pair_count": 576,
+      "pinned_r03_branch": "cheap-00128.json.gz",
+      "pinned_r03_branch_sha256": "f5892b75879f084adaa8273246e6d9376bd833776cad638e76e8d38215094e79",
+      "ranks": [
+        576,
+        66,
+        256,
+        128
+      ],
+      "words": [
+        "001222222222222222221100",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 254,
+      "id": 234,
+      "moment_count": 63,
+      "pair_count": 580,
+      "pinned_r03_branch": "cheap-00234.json.gz",
+      "pinned_r03_branch_sha256": "d930b68ca901d53c6bf90fa8dadc3c27562527e699072488c98c3aeb28c993bb",
+      "ranks": [
+        580,
+        63,
+        254,
+        234
+      ],
+      "words": [
+        "002022222222222222222100",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 20,
+      "moment_count": 65,
+      "pair_count": 587,
+      "pinned_r03_branch": "cheap-00020.json.gz",
+      "pinned_r03_branch_sha256": "4343e934981571ec3e29de9e9db49d9968579e27cee9b0171d4ee384440842d9",
+      "ranks": [
+        587,
+        65,
+        256,
+        20
+      ],
+      "words": [
+        "001122222222222222221200",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 46,
+      "moment_count": 64,
+      "pair_count": 629,
+      "pinned_r03_branch": "cheap-00046.json.gz",
+      "pinned_r03_branch_sha256": "971947ba14ecb25e817a9169511db64225c4c7080c52621bb11d17e3db822896",
+      "ranks": [
+        629,
+        64,
+        256,
+        46
+      ],
+      "words": [
+        "001122222222222222222100",
+        "00212222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 70,
+      "moment_count": 67,
+      "pair_count": 654,
+      "pinned_r03_branch": "cheap-00070.json.gz",
+      "pinned_r03_branch_sha256": "9709e59553a2dacb3fcaa827712ec42c12988ae46584e9c53d79ac8a46cba0ed",
+      "ranks": [
+        654,
+        67,
+        256,
+        70
+      ],
+      "words": [
+        "001212222222222222222100",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 251,
+      "id": 164,
+      "moment_count": 97,
+      "pair_count": 1153,
+      "pinned_r03_branch": "cheap-00164.json.gz",
+      "pinned_r03_branch_sha256": "49a19828e6f614b582e6f5e900af8c1b55c79d77c1c0a8840715f4bbbcdaebbc",
+      "ranks": [
+        1153,
+        97,
+        251,
+        164
+      ],
+      "words": [
+        "001222222222222222222000",
+        "00122222222222222222200"
+      ]
+    },
+    {
+      "full_root_free": 256,
+      "id": 44,
+      "moment_count": 101,
+      "pair_count": 1317,
+      "pinned_r03_branch": "cheap-00044.json.gz",
+      "pinned_r03_branch_sha256": "f104b600b7eabf23f2401a800c08f99b096bc3ffd1a1433473608f077d8b1fda",
+      "ranks": [
+        1317,
+        101,
+        256,
+        44
+      ],
+      "words": [
+        "001122222222222222222100",
+        "00122222222222222222200"
+      ]
+    }
+  ],
+  "eligible": [
+    14,
+    20,
+    21,
+    24,
+    25,
+    30,
+    31,
+    34,
+    43,
+    44,
+    45,
+    46,
+    47,
+    50,
+    51,
+    52,
+    54,
+    55,
+    58,
+    64,
+    66,
+    69,
+    70,
+    71,
+    74,
+    75,
+    78,
+    80,
+    84,
+    92,
+    104,
+    114,
+    127,
+    128,
+    130,
+    136,
+    138,
+    160,
+    163,
+    164,
+    169,
+    170,
+    172,
+    185,
+    188,
+    192,
+    193,
+    195,
+    201,
+    228,
+    234,
+    235,
+    238,
+    239,
+    242,
+    252,
+    266,
+    268,
+    274,
+    276,
+    290
+  ],
+  "prior_commit": "fc3f069c1d463d3c3fd73ce4fdc28a1904b10443",
+  "rule": [
+    "joint exact-cover residue-tag pairs",
+    "exact vacancy-moment nodes",
+    "root available after inherited cuts",
+    "profile ID"
+  ],
+  "selected": 274,
+  "y": 4
+}

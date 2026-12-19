@@ -1,0 +1,268 @@
+{
+  "complete_profile": true,
+  "counts": {
+    "closed": 16,
+    "total": 16
+  },
+  "initial_integer_moment_cuts": 7,
+  "new_fully_excluded_moment_nodes": [
+    [
+      4,
+      2164
+    ],
+    [
+      4,
+      2176
+    ],
+    [
+      4,
+      2180
+    ],
+    [
+      6,
+      2166
+    ],
+    [
+      6,
+      2170
+    ],
+    [
+      6,
+      2174
+    ],
+    [
+      6,
+      2178
+    ],
+    [
+      6,
+      2186
+    ],
+    [
+      6,
+      2190
+    ]
+  ],
+  "new_moments": {
+    "(4, 2164)": {
+      "complete_moment": true,
+      "moment": [
+        4,
+        2164
+      ],
+      "results": [],
+      "total_exact_tags": 4,
+      "unentered_tags": [],
+      "weighted_integer_tag_cuts": 4
+    },
+    "(4, 2176)": {
+      "complete_moment": true,
+      "moment": [
+        4,
+        2176
+      ],
+      "results": [],
+      "total_exact_tags": 4,
+      "unentered_tags": [],
+      "weighted_integer_tag_cuts": 4
+    },
+    "(4, 2180)": {
+      "complete_moment": true,
+      "moment": [
+        4,
+        2180
+      ],
+      "results": [
+        {
+          "broad": "DRAT",
+          "leaves": [],
+          "line": null,
+          "tag": [
+            3,
+            4,
+            3,
+            5,
+            5,
+            4,
+            4,
+            4,
+            5,
+            10,
+            14,
+            13,
+            12,
+            13,
+            12
+          ],
+          "unexcluded": []
+        }
+      ],
+      "total_exact_tags": 2,
+      "unentered_tags": [],
+      "weighted_integer_tag_cuts": 1
+    },
+    "(6, 2166)": {
+      "complete_moment": true,
+      "moment": [
+        6,
+        2166
+      ],
+      "results": [],
+      "total_exact_tags": 6,
+      "unentered_tags": [],
+      "weighted_integer_tag_cuts": 6
+    },
+    "(6, 2170)": {
+      "complete_moment": true,
+      "moment": [
+        6,
+        2170
+      ],
+      "results": [
+        {
+          "broad": "DRAT",
+          "leaves": [],
+          "line": null,
+          "tag": [
+            3,
+            5,
+            4,
+            4,
+            5,
+            4,
+            3,
+            4,
+            5,
+            12,
+            13,
+            12,
+            10,
+            14,
+            13
+          ],
+          "unexcluded": []
+        }
+      ],
+      "total_exact_tags": 3,
+      "unentered_tags": [],
+      "weighted_integer_tag_cuts": 2
+    },
+    "(6, 2174)": {
+      "complete_moment": true,
+      "moment": [
+        6,
+        2174
+      ],
+      "results": [],
+      "total_exact_tags": 3,
+      "unentered_tags": [],
+      "weighted_integer_tag_cuts": 3
+    },
+    "(6, 2178)": {
+      "complete_moment": true,
+      "moment": [
+        6,
+        2178
+      ],
+      "results": [],
+      "total_exact_tags": 6,
+      "unentered_tags": [],
+      "weighted_integer_tag_cuts": 6
+    },
+    "(6, 2186)": {
+      "complete_moment": true,
+      "moment": [
+        6,
+        2186
+      ],
+      "results": [],
+      "total_exact_tags": 3,
+      "unentered_tags": [],
+      "weighted_integer_tag_cuts": 3
+    },
+    "(6, 2190)": {
+      "complete_moment": true,
+      "moment": [
+        6,
+        2190
+      ],
+      "results": [],
+      "total_exact_tags": 3,
+      "unentered_tags": [],
+      "weighted_integer_tag_cuts": 3
+    }
+  },
+  "prior_commit": "fc3f069c1d463d3c3fd73ce4fdc28a1904b10443",
+  "prior_profile_count": 61,
+  "profile": 274,
+  "remaining_y4_ids": [
+    14,
+    20,
+    21,
+    24,
+    25,
+    30,
+    31,
+    34,
+    43,
+    44,
+    45,
+    46,
+    47,
+    50,
+    51,
+    52,
+    54,
+    55,
+    58,
+    64,
+    66,
+    69,
+    70,
+    71,
+    74,
+    75,
+    78,
+    80,
+    84,
+    92,
+    104,
+    114,
+    127,
+    128,
+    130,
+    136,
+    138,
+    160,
+    163,
+    164,
+    169,
+    170,
+    172,
+    185,
+    188,
+    192,
+    193,
+    195,
+    201,
+    228,
+    234,
+    235,
+    238,
+    239,
+    242,
+    252,
+    266,
+    268,
+    276,
+    290
+  ],
+  "residual_moment_nodes": [],
+  "root_accepted_initial_cover": 16,
+  "stage": "complete R10 selected-profile sweep",
+  "whole_board_maximum_interval": [
+    36,
+    37
+  ],
+  "y": 4
+}
