@@ -145,3 +145,5 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - The complete 16-moment cover of #274 is now excluded: seven exact integer moment cuts, 32 further exact integer tag cuts and two independently checked DRAT traces. Cold proof and ranking replays passed. The other 60 y=4 profiles remain open; the whole-board maximum is unchanged at 36 or 37.
 
 - 2026-12-20: [Fixed-orientation triple unions](2026-12-20-fixed-triple-unions/REPORT.md). Four scoped exclusions, exact cover replay; overall bound still 36–37.
+
+- 2026-12-20: [Fixed four-witness pool hitting list and one-point extensions](2026-12-20-four-witness-hitting-list/REPORT.md). Exact scoped exclusions; 36–37 unchanged.
