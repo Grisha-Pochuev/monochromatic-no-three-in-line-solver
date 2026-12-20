@@ -143,3 +143,5 @@ This is the handoff index for the 24×24 problem. Keep one dated directory per r
 - [Replay archive](2026-12-19-astra-team-r10-singleton-y4-min-cover/README.md) · [report](2026-12-19-astra-team-r10-singleton-y4-min-cover/REPORT.md) · [complete ranking](2026-12-19-astra-team-r10-singleton-y4-min-cover/RANKING.json) · [continuation frontier](2026-12-19-astra-team-r10-singleton-y4-min-cover/FRONTIER.json).
 - Ranked all 61 prior profiles by their predicted exact moment/tag cover. #274 and #201 tied at 50 admissible pairs; #274 had 16 rather than 17 moments. Only #274 was examined for exclusion.
 - The complete 16-moment cover of #274 is now excluded: seven exact integer moment cuts, 32 further exact integer tag cuts and two independently checked DRAT traces. Cold proof and ranking replays passed. The other 60 y=4 profiles remain open; the whole-board maximum is unchanged at 36 or 37.
+
+- 2026-12-20: [Fixed-orientation triple unions](2026-12-20-fixed-triple-unions/REPORT.md). Four scoped exclusions, exact cover replay; overall bound still 36–37.
